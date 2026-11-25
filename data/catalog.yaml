@@ -686,3 +686,13 @@ entries:
     transport: [stdio]
     official: false
     tags: [markdown, pdf, documents, local]
+
+  - id: alphasift-mcp
+    name: AlphaSift
+    kind: server
+    category: data
+    url: https://github.com/ZhuLinsen/alphasift
+    description: Local STDIO MCP server with 14 read-only tools and 4 resources for multi-market quantitative stock screening, walk-forward K-line pattern replay, and paper track-record evaluation across 7 equity markets; no brokerage or order-execution tools.
+    transport: [stdio]
+    official: false
+    tags: [finance, quant, screening, equities, stocks]
