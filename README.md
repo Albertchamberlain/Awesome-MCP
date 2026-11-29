@@ -218,6 +218,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 
 ### Media Creation
 
+- [Kite](https://kite.new) ✅ `remote` — Hosted MCP server for the Kite design tool, letting agents create and edit real layers (frames, text, components, auto layout) in a design file the team edits live, and copy frames as HTML, React or Tailwind. — `design`, `ui`, `canvas`, `figma-alternative`
 - [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) `stdio` — Local-first MCP toolkit for agent-authored video composition, editing, generation, and plan-based assembly. — `video`, `editing`, `composition`, `agents`
 
 ### Productivity
