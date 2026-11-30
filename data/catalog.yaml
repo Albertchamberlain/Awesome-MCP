@@ -449,6 +449,16 @@ entries:
     official: false
     tags: [search, travel, rental]
 
+  - id: widejoin
+    name: Widejoin
+    kind: server
+    category: web
+    url: https://widejoin.com/docs/connect/
+    description: WordPress MCP server with typed tools for page builders, WooCommerce and SEO plugins; every change is recorded and most can be undone. Remote streamable HTTP at https://widejoin.com/mcp.
+    transport: [remote]
+    official: true
+    tags: [wordpress, cms, ecommerce]
+
   - id: readyagents-core
     name: ReadyAgents
     kind: server
