@@ -628,6 +628,16 @@ entries:
     official: true
     tags: [knowledge, automation, self-hosted, typescript]
 
+  - id: assetfeed
+    name: AssetFeed
+    kind: server
+    category: data
+    url: https://github.com/assetfeed/assetfeed-mcp
+    description: Official AssetFeed remote MCP server with read-only market data for crypto, stocks, ETFs, forex and commodities, plus AI text detection for English.
+    transport: [remote]
+    official: true
+    tags: [finance, crypto, stocks, market-data, ai-detection]
+
   - id: bestprice
     name: BestPrice Shopping
     kind: server
