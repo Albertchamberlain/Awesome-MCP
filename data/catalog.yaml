@@ -647,3 +647,13 @@ entries:
     transport: [stdio]
     official: false
     tags: [debugging, replay, tracing]
+
+  - id: arteon-tools
+    name: Arteon Tools
+    kind: server
+    category: productivity
+    url: https://arteontools.com/ai-assistants
+    description: Free hosted Streamable HTTP MCP with eight read-only tools for unit conversion, word and character counts, readability scores, WCAG contrast checks and color and Roman numeral conversion; no account or API key.
+    transport: [remote]
+    official: true
+    tags: [unit-conversion, text-analysis, accessibility, color]
