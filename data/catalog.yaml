@@ -249,6 +249,16 @@ entries:
     official: false
     tags: [seo, google-ads, meta-ads, marketing, claude-code]
 
+  - id: eventtia
+    name: Eventtia MCP Server
+    kind: server
+    category: productivity
+    url: https://github.com/Eventtia/connect-mcp-server
+    description: Eventtia's official hosted server for managing events, attendees, registrations, agendas, check-ins and payments on Eventtia (51 tools) over Streamable HTTP with OAuth 2.1 sign-in.
+    transport: [remote]
+    official: true
+    tags: [events, registration, productivity, business]
+
   - id: posteverywhere
     name: PostEverywhere
     kind: server
