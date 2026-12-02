@@ -284,10 +284,10 @@ entries:
     kind: server
     category: developer-tools
     url: https://mcp.sandscale.dev/mcp
-    description: Hosted Streamable HTTP server (OAuth 2.1) at https://mcp.sandscale.dev/mcp that creates a Firecracker microVM sandbox per task, runs commands and moves files in it, with every call recorded in an audit log.
+    description: Hosted remote MCP at https://mcp.sandscale.dev/mcp (Streamable HTTP, OAuth 2.1). Moves coding-agent work off the laptop. Each developer gets up to 30 environments, each with up to 16 cores and 32 GB of memory.
     transport: [remote]
     official: true
-    tags: [sandbox, code-execution, microvm, developer-tools]
+    tags: [developer-tools, cloud, mcp, official]
 
   - id: cursor
     name: Cursor
