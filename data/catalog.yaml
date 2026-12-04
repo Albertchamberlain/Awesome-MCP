@@ -249,6 +249,16 @@ entries:
     official: false
     tags: [seo, google-ads, meta-ads, marketing, claude-code]
 
+  - id: mimikflow
+    name: MimikFlow
+    kind: server
+    category: marketing
+    url: https://mimikflow.com/features/mcp
+    description: Hosted MCP for sales prospecting — work hot leads (dated buying signals, post engagers, profile visitors), multichannel follow-up across LinkedIn, email and WhatsApp, who to call first, replies to approve and booked meetings.
+    transport: [remote]
+    official: true
+    tags: [sales, lead-generation, crm, outreach, remote]
+
   - id: posteverywhere
     name: PostEverywhere
     kind: server
