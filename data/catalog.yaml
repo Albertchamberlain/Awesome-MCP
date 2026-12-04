@@ -519,6 +519,16 @@ entries:
     official: false
     tags: [video, editing, composition, agents]
 
+  - id: mint
+    name: Mint MCP Server
+    kind: server
+    category: media-creation
+    url: https://mcp.mint.gg/
+    description: Hosted Streamable HTTP MCP server (https://mcp.mint.gg/mcp) for generating and revising static 3D models from text or reference images and downloading GLB files; tool discovery is public, account operations require Mint OAuth, and generation uses paid Mint Credits.
+    transport: [remote]
+    official: true
+    tags: [3d, glb, text-to-3d, image-to-3d, oauth]
+
   - id: llm-pulse
     name: LLM Pulse MCP Server
     kind: server
