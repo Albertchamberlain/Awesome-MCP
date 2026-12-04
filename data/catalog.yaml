@@ -519,6 +519,16 @@ entries:
     official: false
     tags: [video, editing, composition, agents]
 
+  - id: kite
+    name: Kite
+    kind: server
+    category: media-creation
+    url: https://kite.new
+    description: Hosted MCP server for the Kite design tool, letting agents create and edit real layers (frames, text, components, auto layout) in a design file the team edits live, and copy frames as HTML, React or Tailwind.
+    transport: [remote]
+    official: true
+    tags: [design, ui, canvas, figma-alternative, remote]
+
   - id: llm-pulse
     name: LLM Pulse MCP Server
     kind: server
