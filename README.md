@@ -221,6 +221,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 
 ### Marketing
 
+- [MimikFlow](https://mimikflow.com/features/mcp) ✅ `remote` — Hosted MCP for sales prospecting — work hot leads (dated buying signals, post engagers, profile visitors), multichannel follow-up across LinkedIn, email, WhatsApp and phone, replies to approve and booked meetings. — `sales`, `lead-generation`, `crm`, `outreach`
 - [NotFair](https://github.com/nowork-studio/NotFair) `stdio` — Open-source Claude Code skills for SEO, GEO, and paid ads — connects to Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP for live account data. — `seo`, `google-ads`, `meta-ads`, `marketing`
 
 ### Media Creation
