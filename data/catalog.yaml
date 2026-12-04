@@ -647,3 +647,13 @@ entries:
     transport: [stdio]
     official: false
     tags: [debugging, replay, tracing]
+
+  - id: viralforge
+    name: ViralForge
+    kind: server
+    category: media-creation
+    url: https://github.com/fendouai/ViralForge
+    description: Stdio MCP tools for local video structure analysis and editable project export.
+    transport: [stdio]
+    official: true
+    tags: [video, analysis, local]
