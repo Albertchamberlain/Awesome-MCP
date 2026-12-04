@@ -19,6 +19,20 @@ categories:
     description: Libraries for building MCP servers and clients
 
 entries:
+  - id: revenue-scout
+    name: Revenue Scout
+    kind: server
+    category: productivity
+    url: https://revenuescout.ai/product/agents
+    description: Review sales opportunities from public social conversations with the original posts, supporting evidence and reply drafts. Uses a scoped Revenue Scout API key.
+    transport:
+    - remote
+    official: true
+    tags:
+    - sales
+    - prospecting
+    - lead-research
+
   - id: communicate-developer-docs
     name: Communicate Developer Docs MCP
     kind: server
