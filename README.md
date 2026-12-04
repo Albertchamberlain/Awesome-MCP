@@ -172,6 +172,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 
 ### Analytics
 
+- [gizmoanalytics-mcp](https://github.com/sudomichael/gizmoanalytics-mcp) `remote` — Cookieless web analytics for AI coding agents.
 - [LLM Pulse MCP Server](https://github.com/LLM-Pulse/llmpulse-mcp) `stdio`, `remote` — Access LLM Pulse brand visibility, citations, sentiment, share of voice, recommendations, tracked prompts, and AI traffic analytics. — `analytics`, `ai-visibility`, `brand-monitoring`
 
 ### Browser
