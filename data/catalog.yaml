@@ -647,3 +647,13 @@ entries:
     transport: [stdio]
     official: false
     tags: [debugging, replay, tracing]
+
+  - id: brainy-48
+    name: Brainy 48
+    kind: server
+    category: productivity
+    url: https://48.brainy.ae/developers
+    description: "Browse fixed-price business automations and estimate a free 48-hour team diagnosis for the UAE and Spain."
+    transport: [remote]
+    official: true
+    tags: [automation, read-only, no-auth]
