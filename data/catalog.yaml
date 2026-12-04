@@ -279,6 +279,16 @@ entries:
     official: false
     tags: [sports, odds, player-props]
 
+  - id: sandscale
+    name: Sandscale
+    kind: server
+    category: developer-tools
+    url: https://mcp.sandscale.dev/mcp
+    description: Hosted remote MCP at https://mcp.sandscale.dev/mcp (Streamable HTTP, OAuth 2.1). Moves coding-agent work off the laptop. Each developer gets up to 30 environments, each with up to 16 cores and 32 GB of memory.
+    transport: [remote]
+    official: true
+    tags: [developer-tools, cloud, mcp, official]
+
   - id: cursor
     name: Cursor
     kind: client
