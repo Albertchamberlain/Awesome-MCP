@@ -696,3 +696,13 @@ entries:
     transport: [stdio]
     official: false
     tags: [finance, quant, screening, equities, stocks]
+
+  - id: viewlify
+    name: Viewlify
+    kind: server
+    category: social
+    url: https://viewlify.app/tiktok-data-api
+    description: Find TikTok videos that beat their creator's usual views, plus rising videos, hashtags and sounds by niche, from public TikTok data.
+    transport: [remote]
+    official: true
+    tags: [social, tiktok, analytics, research, remote]

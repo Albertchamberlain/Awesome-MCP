@@ -243,6 +243,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 ### Social
 
 - [ContHunt](https://conthunt.app) `remote` — Discover and research viral social content on TikTok, Instagram Reels, and YouTube Shorts. — `social`, `content`, `research`, `remote`
+- [Viewlify](https://viewlify.app/tiktok-data-api) ✅ `remote` — Find TikTok videos that beat their creator's usual views, plus rising videos, hashtags and sounds by niche, from public TikTok data. — `social`, `tiktok`, `analytics`, `research`
 - [Xquik MCP](https://docs.xquik.com/mcp/overview) `remote` — Remote X data MCP server for search, profiles, timelines, monitoring, webhooks, and confirmation-gated writes. Not affiliated with X Corp. — `x`, `twitter`, `social`, `api`
 
 ### Social Media
