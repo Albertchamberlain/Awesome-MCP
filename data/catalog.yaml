@@ -696,3 +696,13 @@ entries:
     transport: [stdio]
     official: false
     tags: [finance, quant, screening, equities, stocks]
+
+  - id: osmo-phone-calls
+    name: OsmO Phone Calls
+    kind: server
+    category: communication
+    url: https://github.com/getosmo/osmo-ai-plugins
+    description: Makes confirmed calls to businesses and eligible personal numbers and returns summaries of calls answered by a connected OsmO AI receptionist.
+    transport: [remote]
+    official: true
+    tags: [phone-calls, voice, telephony]

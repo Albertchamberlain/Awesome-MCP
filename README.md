@@ -187,6 +187,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 ### Communication
 
 - [MeetStream](https://github.com/meetstream-ai/meetstream-mcp) `stdio`, `remote` — Send AI bots into Zoom, Google Meet and Microsoft Teams to record, transcribe and summarize meetings. — `meetings`, `transcription`, `zoom`, `google-meet`
+- [OsmO Phone Calls](https://github.com/getosmo/osmo-ai-plugins) ✅ `remote` — Makes confirmed calls to businesses and eligible personal numbers and returns summaries of calls answered by a connected OsmO AI receptionist. — `phone-calls`, `voice`, `telephony`
 - [Slack Server](https://github.com/modelcontextprotocol/servers-archived/tree/main/src/slack) ✅ `stdio` — Post messages and read channels in Slack workspaces. — `slack`, `chat`
 
 ### Data
