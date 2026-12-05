@@ -696,3 +696,13 @@ entries:
     transport: [stdio]
     official: false
     tags: [finance, quant, screening, equities, stocks]
+
+  - id: vaneform-mcp
+    name: Vaneform MCP
+    kind: server
+    category: data
+    url: https://github.com/vaneform/vaneform-mcp
+    description: Hosted MCP server for website traffic estimates and domain comparisons, with API-key access and 100 free credits per month.
+    transport: [remote]
+    official: false
+    tags: [analytics, traffic, seo, marketing, remote]
