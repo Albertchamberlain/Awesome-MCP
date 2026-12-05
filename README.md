@@ -180,15 +180,21 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) `stdio` — Browser automation via Playwright — navigate, click, screenshot, extract content. — `browser`, `automation`, `microsoft`
 - [Puppeteer Server](https://github.com/modelcontextprotocol/servers-archived/tree/main/src/puppeteer) ✅ `stdio` — Headless Chrome automation for scraping and interaction. — `browser`, `chrome`
 
+### Commerce
+
+- [PlushSource MCP](https://github.com/quickman924/plushsource-mcp) `stdio` — Local stdio server for the PlushSource directory of custom plush manufacturers; search and compare published MOQ, lead times, OEM/ODM and certifications. Facts are recorded as stated by the manufacturers, and a listing is not an endorsement. No API key or network calls. — `plush`, `manufacturing`, `sourcing`, `directory`
+
 ### Communication
 
 - [MeetStream](https://github.com/meetstream-ai/meetstream-mcp) `stdio`, `remote` — Send AI bots into Zoom, Google Meet and Microsoft Teams to record, transcribe and summarize meetings. — `meetings`, `transcription`, `zoom`, `google-meet`
-- [OsmO Phone Calls](https://github.com/Mountainheads-Private-limited/osmo-ai-plugins) ✅ `remote` — Places real phone calls to businesses and helplines after the user confirms, and returns the outcome, summary and transcript. — `phone-calls`, `voice`, `telephony`
+- [OsmO Phone Calls](https://github.com/getosmo/osmo-ai-plugins) ✅ `remote` — Makes confirmed calls to businesses and eligible personal numbers and returns summaries of calls answered by a connected OsmO AI receptionist. — `phone-calls`, `voice`, `telephony`
 - [Slack Server](https://github.com/modelcontextprotocol/servers-archived/tree/main/src/slack) ✅ `stdio` — Post messages and read channels in Slack workspaces. — `slack`, `chat`
 
 ### Data
 
+- [AlphaSift](https://github.com/ZhuLinsen/alphasift) `stdio` — Local STDIO MCP server with 14 read-only tools and 4 resources for multi-market quantitative stock screening, walk-forward K-line pattern replay, and paper track-record evaluation across 7 equity markets; no brokerage or order-execution tools. — `finance`, `quant`, `screening`, `equities`
 - [CompanyScope](https://github.com/Stewyboy1990/companyscope-mcp) `stdio`, `remote` — Company intelligence from 12 free public sources — full company profiles via a single tool call. — `companies`, `data`, `research`
+- [doc2md-lite](https://github.com/tidybytetools/doc2md-lite) `stdio` — Local MCP server and CLI that turns PDFs and saved web pages into clean Markdown, keeping tables as real Markdown tables. No API key. Files stay on your computer. — `markdown`, `pdf`, `documents`, `local`
 - [Statsnet](https://github.com/usenetstate/statsnet-mcp) `remote` — Background check any company in the world via remote MCP — registration, executives, courts and finances. — `companies`, `osint`, `background-check`, `remote`
 
 ### Database
@@ -207,6 +213,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 - [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) `stdio` — Serves a local trace library of recorded agent/provider traffic over stdio MCP — list, inspect, diff and replay past runs. Traces can hold prompts, tool arguments and shell/file content including secrets; replay re-executes recorded tool calls and is not a sandbox; live and remote modes send data off-device. — `debugging`, `replay`, `tracing`
 - [ReadyAgents](https://github.com/readyagentsdev/readyagents-core) `stdio` — ReadyAgents is a free, self-hosted Apache-2.0 local one-shot agent workflow engine plus MCP toolkit: git clone + pip install -e . (or see https://readyagents.dev); bring your own keys; always-on packs are waitlisted and not for sale. — `python`, `workflow`, `local`, `byok`
 - [SandBase Harness](https://github.com/sandbaseai/sandbase-harness) `stdio` — Self-hosted agent runtime exposing durable sessions, sandboxed execution, approvals, artifacts, audit, and replay through a local stdio MCP bridge. — `agents`, `runtime`, `sandbox`, `sessions`
+- [usb-rea](https://github.com/emirmrkaljevic/usb-rea) `stdio` — Local stdio MCP server and CLI that infers a USB device protocol from a vendor-app capture and writes a pyusb driver, with packet-level evidence. — `usb`, `reverse-engineering`, `drivers`, `hardware`
 
 ### Health
 
@@ -232,6 +239,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 ### Security
 
 - [DarkMoon](https://github.com/ASCIT31/Dark-Moon) — Open-source autonomous AI penetration testing platform — 50 specialist agents orchestrated over MCP, shipping as both MCP host and server. — `security`, `pentesting`, `agents`, `docker`
+- [Ironheights](https://github.com/Frank-Masciopinto/ironheights) `stdio` — Local, rule-based pre-install scanner for agent skills and MCP configs; check_skill grades a skill A-F for prompt injection, credential reads, remote-exec installs and persistence, and tool_manifest_check flags MCP tool-description drift. — `security`, `agent-skills`, `scanner`, `supply-chain`
 
 ### Social
 
