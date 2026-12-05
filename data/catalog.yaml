@@ -696,3 +696,53 @@ entries:
     transport: [stdio]
     official: false
     tags: [finance, quant, screening, equities, stocks]
+
+  - id: learn-ai-tzedek
+    name: Learn AI with Yaakov Tzedek
+    kind: server
+    category: ai
+    url: https://github.com/YaakovTzedek/tzedek-ai-mcp
+    description: Official public, no-auth, read-only hosted MCP for practical AI guides, courses, learning paths and latest AI news from tzedek.me.
+    transport: [remote]
+    official: true
+    tags: [learning, guides, documentation, ai]
+
+  - id: okdoc-ai
+    name: OKDOC AI
+    kind: server
+    category: productivity
+    url: https://okdocai.com/
+    description: Official hosted MCP for e-signature and document automation; create, send, track and sign documents with payments. OAuth or API key required.
+    transport: [remote]
+    official: true
+    tags: [esignature, documents, payments]
+
+  - id: reelsi
+    name: Reelsi
+    kind: server
+    category: media-creation
+    url: https://reelsi.ai/api
+    description: Official hosted MCP to create reels, check status and request changes. OAuth 2.1 or API key required; first reel is free, then usage is billed at $1 per credit.
+    transport: [remote]
+    official: true
+    tags: [video, reels, media]
+
+  - id: dm-magnet-ai
+    name: DM Magnet AI
+    kind: server
+    category: social-media
+    url: https://dmmagnetai.com/mcp
+    description: Official hosted MCP for Facebook and Instagram comment automation (public reply, private message with a link, captured lead). OAuth 2.1 or API key required.
+    transport: [remote]
+    official: true
+    tags: [facebook, instagram, social, automation]
+
+  - id: balmas-ai
+    name: BALMAS AI
+    kind: server
+    category: security
+    url: https://github.com/YaakovTzedek/balmas-mcp
+    description: Official local read-only MCP that anonymizes files on the machine before an AI agent reads them; content does not leave the machine. API key required; free tier included.
+    transport: [stdio]
+    official: true
+    tags: [anonymization, privacy, files, local]
