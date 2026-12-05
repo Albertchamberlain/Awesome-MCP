@@ -696,3 +696,13 @@ entries:
     transport: [stdio]
     official: false
     tags: [finance, quant, screening, equities, stocks]
+
+  - id: threenative-sculpt-mcp
+    name: threenative-sculpt-mcp
+    kind: server
+    category: developer-tools
+    url: https://github.com/ThreeNativeHQ/threenative-sculpt-mcp
+    description: Local stdio MCP server with twelve fail-closed tools that turn a reference image into user-owned procedural Three.js source; it validates plans, specs and capture comparisons and never generates source or launches a browser.
+    transport: [stdio]
+    official: false
+    tags: [threejs, 3d, sculpting, procedural, image-to-3d]
