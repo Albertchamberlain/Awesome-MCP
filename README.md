@@ -163,6 +163,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 
 - [ContextStream](https://github.com/contextstream/mcp-server) `stdio`, `remote` — Persistent memory, semantic search, and shared project context for AI agents with traceable sources and scoped access. — `memory`, `knowledge`, `context`, `rust`
 - [Hyperconsciousness](https://github.com/louis030195/hyperconsciousness) `stdio` — Developer-alpha encrypted knowledge store with MCP search and retrieval through scoped, expiring grants. — `memory`, `knowledge`, `encryption`
+- [Learn AI with Yaakov Tzedek](https://github.com/YaakovTzedek/tzedek-ai-mcp) ✅ `remote` — Official public, no-auth, read-only hosted MCP for practical AI guides, courses, learning paths and latest AI news from tzedek.me. — `learning`, `guides`, `documentation`, `ai`
 - [Magic Hour](https://github.com/magichourhq/magic-hour-mcp) `remote` — Hosted MCP server for generating and editing video, images, and audio with Magic Hour. — `ai`, `video`, `images`, `audio`
 - [Memory Server](https://github.com/modelcontextprotocol/servers/tree/main/src/memory) ✅ `stdio` — Persistent knowledge-graph memory across conversations. — `memory`, `graph`
 - [Neither](https://github.com/stonianua/neither-mcp) `stdio` — Project context your AI can query through MCP — selected notes/docs for Cursor or Claude Desktop, related retrieval with source evidence. Local stdio, Node 20+. — `memory`, `knowledge`, `cursor`, `claude-desktop`
@@ -226,10 +227,12 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 ### Media Creation
 
 - [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) `stdio` — Local-first MCP toolkit for agent-authored video composition, editing, generation, and plan-based assembly. — `video`, `editing`, `composition`, `agents`
+- [Reelsi](https://reelsi.ai/api) ✅ `remote` — Official hosted MCP to create reels, check status and request changes. OAuth 2.1 or API key required; first reel is free, then usage is billed at $1 per credit. — `video`, `reels`, `media`
 
 ### Productivity
 
 - [Google Drive Server](https://github.com/modelcontextprotocol/servers-archived/tree/main/src/gdrive) ✅ `stdio` — List, read, and search files in Google Drive. — `google`, `files`
+- [OKDOC AI](https://okdocai.com/) ✅ `remote` — Official hosted MCP for e-signature and document automation; create, send, track and sign documents with payments. OAuth or API key required. — `esignature`, `documents`, `payments`
 - [Orbit by Noveum](https://orbit.noveum.ai/mcp) ✅ `remote` — Hosted Streamable HTTP MCP for issues, projects, sprints, docs and files with workspace-scoped OAuth. — `project-management`, `tasks`, `documents`, `oauth`
 - [PostEverywhere](https://github.com/posteverywhere/mcp) `stdio`, `remote` — Schedule and publish social posts to 11 platforms with media, campaigns, analytics and AI captions. — `social`, `marketing`
 - [Tale](https://github.com/tale-project/tale) ✅ `remote` — Official HTTP MCP server within Tale for organization knowledge and authoring, testing, deploying, and running automations; self-hosted MIT software with API-key and organization-scoped access. — `knowledge`, `automation`, `self-hosted`, `typescript`
@@ -237,6 +240,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 
 ### Security
 
+- [BALMAS AI](https://github.com/YaakovTzedek/balmas-mcp) ✅ `stdio` — Official local read-only MCP that anonymizes files on the machine before an AI agent reads them; content does not leave the machine. API key required; free tier included. — `anonymization`, `privacy`, `files`, `local`
 - [DarkMoon](https://github.com/ASCIT31/Dark-Moon) — Open-source autonomous AI penetration testing platform — 50 specialist agents orchestrated over MCP, shipping as both MCP host and server. — `security`, `pentesting`, `agents`, `docker`
 - [Ironheights](https://github.com/Frank-Masciopinto/ironheights) `stdio` — Local, rule-based pre-install scanner for agent skills and MCP configs; check_skill grades a skill A-F for prompt injection, credential reads, remote-exec installs and persistence, and tool_manifest_check flags MCP tool-description drift. — `security`, `agent-skills`, `scanner`, `supply-chain`
 
@@ -248,6 +252,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 ### Social Media
 
 - [BulkPublish](https://github.com/azeemkafridi/bulkpublish-api) `remote` — Approval-first social content adaptation, scheduling, and publishing through a remote MCP server and API. — `social-media`, `marketing`, `publishing`, `scheduling`
+- [DM Magnet AI](https://dmmagnetai.com/mcp) ✅ `remote` — Official hosted MCP for Facebook and Instagram comment automation (public reply, private message with a link, captured lead). OAuth 2.1 or API key required. — `facebook`, `instagram`, `social`, `automation`
 
 ### Sports
 
