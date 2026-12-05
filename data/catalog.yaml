@@ -696,3 +696,13 @@ entries:
     transport: [stdio]
     official: false
     tags: [finance, quant, screening, equities, stocks]
+
+  - id: gmapsscraper-mcp
+    name: GMapsScraper MCP
+    kind: server
+    category: web
+    url: https://github.com/gmapsscraper/gmapsscraper-mcp
+    description: Extract Google Maps business names, phones, emails, websites, and ratings from any MCP client.
+    transport: [stdio]
+    official: true
+    tags: [scraping, maps, leads, search]
