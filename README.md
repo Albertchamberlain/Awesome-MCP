@@ -222,6 +222,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 ### Marketing
 
 - [NotFair](https://github.com/nowork-studio/NotFair) `stdio` — Open-source Claude Code skills for SEO, GEO, and paid ads — connects to Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP for live account data. — `seo`, `google-ads`, `meta-ads`, `marketing`
+- [Sprites](https://github.com/sprites-ai/ads-mcp-servers) `remote` — Hosted MCP server for Google, Meta, LinkedIn, TikTok, Reddit, Microsoft and Apple Ads plus SEO and AI visibility; every change is proposed for approval before it runs. — `google-ads`, `meta-ads`, `linkedin-ads`, `seo`
 
 ### Media Creation
 

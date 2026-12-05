@@ -249,6 +249,16 @@ entries:
     official: false
     tags: [seo, google-ads, meta-ads, marketing, claude-code]
 
+  - id: sprites
+    name: Sprites
+    kind: server
+    category: marketing
+    url: https://github.com/sprites-ai/ads-mcp-servers
+    description: Hosted MCP server for Google, Meta, LinkedIn, TikTok, Reddit, Microsoft and Apple Ads plus SEO and AI visibility; every change is proposed for approval before it runs.
+    transport: [remote]
+    official: false
+    tags: [google-ads, meta-ads, linkedin-ads, seo, marketing]
+
   - id: posteverywhere
     name: PostEverywhere
     kind: server
