@@ -706,3 +706,53 @@ entries:
     transport: [stdio]
     official: false
     tags: [stadiums, arenas, concerts, sports, 3d-seating, open-data]
+
+  - id: craftcamp1-ats-career-jobs-mcp
+    name: Multi-ATS Career Jobs MCP
+    kind: server
+    category: data
+    url: https://craftcamp1.github.io/apify-mcp-servers/servers/ats-career-jobs-mcp.html
+    description: Hosted read-only Streamable HTTP MCP server on Apify that auto-detects ATS boards (Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Recruitee, Teamtailor) and extracts live open job postings. Apify OAuth or Bearer token ($5/mo free credit, pay-per-event above).
+    transport: [remote, stdio]
+    official: false
+    tags: [jobs, ats, recruiting, remote, apify]
+
+  - id: craftcamp1-domain-contact-tech-enricher
+    name: Domain Contact & Tech Stack Enricher
+    kind: server
+    category: data
+    url: https://craftcamp1.github.io/apify-mcp-servers/servers/domain-contact-tech-enricher.html
+    description: Hosted read-only Streamable HTTP MCP server on Apify for pure-HTTP domain enrichment that extracts emails, phones, socials, DNS MX/SPF/DMARC deliverability hygiene, and 70+ website tech-stack signatures. Apify OAuth or Bearer token ($5/mo free credit, pay-per-event above).
+    transport: [remote, stdio]
+    official: false
+    tags: [enrichment, dns, dmarc, tech-stack, apify]
+
+  - id: craftcamp1-shopify-store-intel
+    name: Shopify Store Intel
+    kind: server
+    category: data
+    url: https://craftcamp1.github.io/apify-mcp-servers/servers/shopify-store-intel.html
+    description: Hosted read-only Streamable HTTP MCP server on Apify that verifies Shopify storefronts, detects 120+ installed apps and pixels, computes catalog pricing and inventory analytics, and exports normalized products. Apify OAuth or Bearer token ($5/mo free credit, pay-per-event above).
+    transport: [remote, stdio]
+    official: false
+    tags: [shopify, ecommerce, catalog, remote, apify]
+
+  - id: craftcamp1-seo-llms-auditor
+    name: Technical SEO & llms.txt AI Auditor
+    kind: server
+    category: developer-tools
+    url: https://craftcamp1.github.io/apify-mcp-servers/servers/seo-llms-auditor.html
+    description: Hosted read-only Streamable HTTP MCP server on Apify for technical SEO page audits, recursive XML/gzip sitemap extraction, robots.txt AI crawler checks (GPTBot, ClaudeBot, PerplexityBot), and llms.txt validation. Apify OAuth or Bearer token ($5/mo free credit, pay-per-event above).
+    transport: [remote, stdio]
+    official: false
+    tags: [seo, llms-txt, sitemaps, remote, apify]
+
+  - id: craftcamp1-mobile-app-store-intel
+    name: Mobile App Store Intel
+    kind: server
+    category: data
+    url: https://craftcamp1.github.io/apify-mcp-servers/servers/mobile-app-store-intel.html
+    description: Hosted read-only Streamable HTTP MCP server on Apify for Apple App Store and Google Play keyword search, app profiles, star-filtered paginated user reviews, and country leaderboards. Apify OAuth or Bearer token ($5/mo free credit, pay-per-event above).
+    transport: [remote, stdio]
+    official: false
+    tags: [app-store, google-play, aso, reviews, apify]
