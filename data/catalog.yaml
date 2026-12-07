@@ -756,3 +756,13 @@ entries:
     transport: [remote, stdio]
     official: false
     tags: [app-store, google-play, aso, reviews, apify]
+
+  - id: threenative-asset-mcp
+    name: threenative-asset-mcp
+    kind: server
+    category: media-creation
+    url: https://github.com/ThreeNativeHQ/threenative-asset-mcp
+    description: Local stdio MCP server to search, inspect and download game-ready 3D models, textures, HDRIs, animations and audio, and convert owned Unreal/Fab and Unity packs to GLB. Experimental.
+    transport: [stdio]
+    official: false
+    tags: [3d, game-assets, gltf, audio, threejs]
