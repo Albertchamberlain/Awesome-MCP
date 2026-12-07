@@ -836,3 +836,13 @@ entries:
     transport: [remote, stdio]
     official: true
     tags: [defi, crypto, trading, perpetuals, bnb-chain]
+
+  - id: gaugedb
+    name: GaugeDB
+    kind: server
+    category: gaming
+    url: https://gaugedb.com/chatgpt
+    description: Hosted Streamable HTTP server (https://gaugedb.com/integrations/public-games/mcp, no auth, free, read-only) with Steam live player counts, reviews, regional prices with historical lows, deals, top and upcoming games, and player and price history.
+    transport: [remote]
+    official: true
+    tags: [steam, games, prices, player-counts, deals]
