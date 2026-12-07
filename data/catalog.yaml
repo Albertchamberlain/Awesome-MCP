@@ -696,3 +696,13 @@ entries:
     transport: [stdio]
     official: false
     tags: [finance, quant, screening, equities, stocks]
+
+  - id: seatvp-mcp
+    name: Seat Viewpoint MCP
+    kind: server
+    category: data
+    url: https://seatvp.com/
+    description: Offline read-only stdio MCP server for searching 269+ global stadiums, arenas, and domes in 12 languages and generating direct 3D seat-view and side-by-side comparison links (source at github.com/boh5/seatvp-mcp, npx -y seatvp-mcp).
+    transport: [stdio]
+    official: false
+    tags: [stadiums, arenas, concerts, sports, 3d-seating, open-data]
