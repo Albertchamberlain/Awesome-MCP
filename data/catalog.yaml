@@ -786,3 +786,13 @@ entries:
     transport: [stdio]
     official: false
     tags: [llm, api, free-tier]
+
+  - id: eu-bess-grid-mcp
+    name: EU C&I BESS Grid MCP
+    kind: server
+    category: data
+    url: https://github.com/Linker-Technology-GmbH/eu-bess-grid-mcp
+    description: Hosted read-only Streamable HTTP MCP and OpenAPI reference server for European commercial battery storage grid connection codes and 50 kWh–5 MWh engineering boundaries.
+    transport: [remote]
+    official: false
+    tags: [energy, grid-compliance, europe, open-data]
