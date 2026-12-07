@@ -653,7 +653,7 @@ entries:
     kind: server
     category: ai
     url: https://github.com/openanysi/openany-mcp
-    description: "The B2A (business to agent) marketplace. One MCP endpoint for 3,200+ APIs and 168+ AI models. Browse free; pay per call. https://mcp.openany.si"
+    description: "The B2A Gateway: give your agent access to models, data APIs, and tools to get real work done. 168+ models and 4,200+ APIs, one key, pay per use, no subscriptions. Hosted MCP server at https://mcp.openany.si/ (no key needed to connect)."
     transport: [remote]
     official: false
-    tags: [apis, models, remote, marketplace]
+    tags: [apis, models, remote, gateway]
