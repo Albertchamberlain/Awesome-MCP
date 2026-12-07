@@ -252,6 +252,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 
 - [DarkMoon](https://github.com/ASCIT31/Dark-Moon) — Open-source autonomous AI penetration testing platform — 50 specialist agents orchestrated over MCP, shipping as both MCP host and server. — `security`, `pentesting`, `agents`, `docker`
 - [Ironheights](https://github.com/Frank-Masciopinto/ironheights) `stdio` — Local, rule-based pre-install scanner for agent skills and MCP configs; check_skill grades a skill A-F for prompt injection, credential reads, remote-exec installs and persistence, and tool_manifest_check flags MCP tool-description drift. — `security`, `agent-skills`, `scanner`, `supply-chain`
+- [Sovereign Verify MCP](https://github.com/pjrpjr/sovereign-verify-mcp) `stdio` — Pure Python 3 stdlib MCP server providing 14 deterministic offline compliance and security verifiers for EU AI Act Annex IV, EU DORA RoI, EU NIS2, US SEC Cyber 8-K, EU CRA SBOM, HIPAA Safe Harbor, and Datadog-to-MetricsQL with Ed25519 + RFC 3161 receipts. — `security`, `compliance`, `sbom`, `eu-ai-act`
 
 ### Social
 

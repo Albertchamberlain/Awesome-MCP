@@ -657,6 +657,16 @@ entries:
     official: false
     tags: [security, agent-skills, scanner, supply-chain]
 
+  - id: sovereign-verify-mcp
+    name: Sovereign Verify MCP
+    kind: server
+    category: security
+    url: https://github.com/pjrpjr/sovereign-verify-mcp
+    description: Pure Python 3 stdlib MCP server providing 14 deterministic offline compliance and security verifiers for EU AI Act Annex IV, EU DORA RoI, EU NIS2, US SEC Cyber 8-K, EU CRA SBOM, HIPAA Safe Harbor, and Datadog-to-MetricsQL with Ed25519 + RFC 3161 receipts.
+    transport: [stdio]
+    official: false
+    tags: [security, compliance, sbom, eu-ai-act, dora, audit]
+
   - id: plushsource-mcp
     name: PlushSource MCP
     kind: server
