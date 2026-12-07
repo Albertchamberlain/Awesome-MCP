@@ -796,3 +796,13 @@ entries:
     transport: [remote]
     official: false
     tags: [energy, grid-compliance, europe, open-data]
+
+  - id: ip2location-io-mcp
+    name: IP2Location.io
+    kind: server
+    category: data
+    url: https://github.com/ip2location/mcp-ip2location-io
+    description: Look up IPv4 and IPv6 geolocation, ASN and network details through the IP2Location.io API, with a local stdio server or a hosted endpoint. Proxy and threat fields depend on the API plan.
+    transport: [stdio, remote]
+    official: true
+    tags: [ip-geolocation, asn, ip-lookup, network]
