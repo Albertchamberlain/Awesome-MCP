@@ -826,3 +826,13 @@ entries:
     transport: [stdio]
     official: false
     tags: [social-data, research, request-planning, offline]
+
+  - id: oursmeme
+    name: OursMeme Perpetual DEX MCP
+    kind: server
+    category: data
+    url: https://github.com/muranwirebaugh-cmyk/ours-mcp
+    description: Hosted remote MCP server and MIT stdio bridge for BNB Chain perpetual futures on BTC, ETH, BNB, and 24/7 Gold with Pyth oracle reads, funding rates, unsigned EVM calldata, and an optional 50-tool Binance Agentic Wallet endpoint with no private keys handled.
+    transport: [remote, stdio]
+    official: true
+    tags: [defi, crypto, trading, perpetuals, bnb-chain]
