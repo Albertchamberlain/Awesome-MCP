@@ -816,3 +816,13 @@ entries:
     transport: [remote]
     official: false
     tags: [forms, pdf, irs, uscis, government]
+
+  - id: socialmediascraper-mcp
+    name: SocialMediaScraper MCP
+    kind: server
+    category: web
+    url: https://github.com/aistudio12/socialmediascraper-mcp-node
+    description: MIT Node.js stdio adapter to inspect a dated 197-operation social-data catalog and preview unsent requests offline; live retrieval needs a prepaid customer key and opt-in ([documentation](https://socialmediascraper.org/docs/)).
+    transport: [stdio]
+    official: false
+    tags: [social-data, research, request-planning, offline]
