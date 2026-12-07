@@ -776,3 +776,13 @@ entries:
     transport: [stdio]
     official: false
     tags: [threejs, 3d, sculpting, procedural, image-to-3d]
+
+  - id: free-llm-api-hub-mcp
+    name: Free LLM API Hub MCP
+    kind: server
+    category: ai
+    url: https://github.com/pacocartones/free-llm-api-hub/tree/main/packages/mcp
+    description: Look up free LLM API providers, limits and OpenAI client configs from a dated dataset.
+    transport: [stdio]
+    official: false
+    tags: [llm, api, free-tier]
