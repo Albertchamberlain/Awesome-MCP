@@ -204,6 +204,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 - [Seat Viewpoint MCP](https://seatvp.com/) `stdio` — Offline read-only stdio MCP server for searching 269+ global stadiums, arenas, and domes in 12 languages and generating direct 3D seat-view and side-by-side comparison links (source at github.com/boh5/seatvp-mcp, npx -y seatvp-mcp). — `stadiums`, `arenas`, `concerts`, `sports`
 - [Shopify Store Intel](https://craftcamp1.github.io/apify-mcp-servers/servers/shopify-store-intel.html) `remote`, `stdio` — Hosted read-only Streamable HTTP MCP server on Apify that verifies Shopify storefronts, detects 120+ installed apps and pixels, computes catalog pricing and inventory analytics, and exports normalized products. Apify OAuth or Bearer token ($5/mo free credit, pay-per-event above). — `shopify`, `ecommerce`, `catalog`, `remote`
 - [Statsnet](https://github.com/usenetstate/statsnet-mcp) `remote` — Background check any company in the world via remote MCP — registration, executives, courts and finances. — `companies`, `osint`, `background-check`, `remote`
+- [Vaneform MCP](https://github.com/vaneform/vaneform-mcp) `remote` — Hosted MCP server for website traffic estimates and domain comparisons, with API-key access and 100 free credits per month. — `analytics`, `traffic`, `seo`, `marketing`
 
 ### Database
 
