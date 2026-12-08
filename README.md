@@ -236,6 +236,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 
 ### Media Creation
 
+- [Kleo](https://kleooai.com/video-generation-mcp/) ✅ `remote` — Hosted Streamable HTTP MCP (https://mcp.kleooai.com/mcp, OAuth 2.1) that makes AI videos with Seedance 2.5, Kling 4.0 and Wan 3.0, pictures, voiceovers, music and narrated 4K films; each generation returns its credit price before it runs (paid credits, packs from EUR 5). — `video`, `image-generation`, `media-generation`, `voice`
 - [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) `stdio` — Local-first MCP toolkit for agent-authored video composition, editing, generation, and plan-based assembly. — `video`, `editing`, `composition`, `agents`
 - [threenative-asset-mcp](https://github.com/ThreeNativeHQ/threenative-asset-mcp) `stdio` — Local stdio MCP server to search, inspect and download game-ready 3D models, textures, HDRIs, animations and audio, and convert owned Unreal/Fab and Unity packs to GLB. Experimental. — `3d`, `game-assets`, `gltf`, `audio`
 

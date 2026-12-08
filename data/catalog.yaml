@@ -836,3 +836,13 @@ entries:
     transport: [remote, stdio]
     official: true
     tags: [defi, crypto, trading, perpetuals, bnb-chain]
+
+  - id: kleo
+    name: Kleo
+    kind: server
+    category: media-creation
+    url: https://kleooai.com/video-generation-mcp/
+    description: Hosted Streamable HTTP MCP (https://mcp.kleooai.com/mcp, OAuth 2.1) that makes AI videos with Seedance 2.5, Kling 4.0 and Wan 3.0, pictures, voiceovers, music and narrated 4K films; each generation returns its credit price before it runs (paid credits, packs from EUR 5).
+    transport: [remote]
+    official: true
+    tags: [video, image-generation, media-generation, voice, music]
