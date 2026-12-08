@@ -29,6 +29,16 @@ entries:
     official: true
     tags: [documentation, api, developer-tools]
 
+  - id: logbrew
+    name: LogBrew MCP
+    kind: server
+    category: developer-tools
+    url: https://github.com/LogBrewCo/mcp
+    description: Hosted Streamable HTTP server for LogBrew error tracking that lets agents search production issues and read the stack trace, logs, trace, and release behind each one; OAuth sign-in, with a separate write scope for resolving or assigning issues.
+    transport: [remote]
+    official: true
+    tags: [error-tracking, observability, logs, debugging]
+
   - id: mcp-official-servers
     name: Official MCP Reference Servers
     kind: server
