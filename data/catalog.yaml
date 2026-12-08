@@ -657,6 +657,16 @@ entries:
     official: false
     tags: [security, agent-skills, scanner, supply-chain]
 
+  - id: imba-wallet-agent-mcp
+    name: IMBA Wallet Agent MCP
+    kind: server
+    category: commerce
+    url: https://github.com/IMBAwallet/agent-mcp
+    description: Ed25519 request-signed prepaid spend-only MCP servers and OpenAPI integration for virtual Visa/Mastercard cards, travel eSIMs (150+ countries), and ~20,000 gift cards with no crypto-withdrawal endpoints. Hosted keyless read-only docs endpoint at imbawallet.com/mcp/docs and prepaid spend endpoint at imbawallet.com/mcp/spend.
+    transport: [stdio, remote]
+    official: true
+    tags: [payments, virtual-cards, esim, gift-cards]
+
   - id: plushsource-mcp
     name: PlushSource MCP
     kind: server
