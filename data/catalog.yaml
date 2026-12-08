@@ -836,3 +836,13 @@ entries:
     transport: [remote, stdio]
     official: true
     tags: [defi, crypto, trading, perpetuals, bnb-chain]
+
+  - id: marches-du-maroc
+    name: Marchés du Maroc
+    kind: server
+    category: data
+    url: https://github.com/walidboulanouar/marches-du-maroc-mcp
+    description: Hosted read-only Streamable HTTP MCP server for Moroccan public procurement, with tools to search tenders and purchase orders, profile buyers and winning companies, and get price benchmarks by sector. Free, no account or API key.
+    transport: [remote]
+    official: false
+    tags: [morocco, public-procurement, tenders, public-data]
