@@ -836,3 +836,13 @@ entries:
     transport: [remote, stdio]
     official: true
     tags: [defi, crypto, trading, perpetuals, bnb-chain]
+
+  - id: scavenger-security-labs
+    name: Scavenger Security Labs
+    kind: server
+    category: security
+    url: https://api.leanupjs.org/
+    description: Hosted read-only Streamable HTTP MCP server (https://api.leanupjs.org/mcp, no auth for initialize/tools/list) providing live EVM bytecode and EIP-3009 hook audits ($0.02 Base USDC via x402 v2) and Solana SPL rug-pull concentration risk audits ($0.05 Base USDC via x402 v2). Official MCP Registry org.leanupjs.api/scavenger-security-labs.
+    transport: [remote]
+    official: true
+    tags: [security, web3, evm, solana, x402]
