@@ -836,3 +836,13 @@ entries:
     transport: [remote, stdio]
     official: true
     tags: [defi, crypto, trading, perpetuals, bnb-chain]
+
+  - id: openany
+    name: OpenAny
+    kind: server
+    category: ai
+    url: https://github.com/siopenany/openany-mcp
+    description: "The B2A Gateway: give your agent access to models, data APIs, and tools to get real work done. One key, pay per use, no subscriptions. Hosted MCP server at https://mcp.openany.si/ (no key needed to connect)."
+    transport: [remote]
+    official: false
+    tags: [apis, models, remote, gateway]
