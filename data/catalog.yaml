@@ -836,3 +836,13 @@ entries:
     transport: [remote, stdio]
     official: true
     tags: [defi, crypto, trading, perpetuals, bnb-chain]
+
+  - id: leantab
+    name: LeanTab
+    kind: server
+    category: browser
+    url: https://github.com/AlexanderEstrella/leantab
+    description: Lets an agent use your real, logged-in Chrome through a compact text view of the page, including cross-origin iframes; each action returns only what changed. Needs the LeanTab Chrome extension plus a local server (free, MIT).
+    transport: [stdio]
+    official: false
+    tags: [browser, chrome, automation, iframes]
