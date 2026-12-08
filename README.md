@@ -183,6 +183,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 
 ### Commerce
 
+- [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) ✅ `stdio`, `remote` — Ed25519 request-signed prepaid spend-only MCP servers and OpenAPI integration for virtual Visa/Mastercard cards, travel eSIMs (150+ countries), and ~20,000 gift cards with no crypto-withdrawal endpoints. Hosted keyless read-only docs endpoint at imbawallet.com/mcp/docs and prepaid spend endpoint at imbawallet.com/mcp/spend. — `payments`, `virtual-cards`, `esim`, `gift-cards`
 - [PlushSource MCP](https://github.com/quickman924/plushsource-mcp) `stdio` — Local stdio server for the PlushSource directory of custom plush manufacturers; search and compare published MOQ, lead times, OEM/ODM and certifications. Facts are recorded as stated by the manufacturers, and a listing is not an endorsement. No API key or network calls. — `plush`, `manufacturing`, `sourcing`, `directory`
 
 ### Communication
