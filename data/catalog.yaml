@@ -379,6 +379,16 @@ entries:
     official: false
     tags: [directory, uptime]
 
+  - id: plugmcp
+    name: PlugMCP
+    kind: registry
+    category: directory
+    url: https://plugmcp.ai
+    description: Directory of MCP servers and agent skills, with its own MCP server for searching, comparing and getting client install configs.
+    transport: [remote]
+    official: false
+    tags: [directory, agent-skills]
+
   - id: glama
     name: Glama MCP Directory
     kind: registry
