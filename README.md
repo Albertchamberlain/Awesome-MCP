@@ -309,6 +309,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 - [Library of Alexandria MCP](https://github.com/ltvspot/library-of-alexandria-mcp) `remote` — Hosted remote MCP server (Streamable HTTP, no auth, no key) to search 200,000+ classic books in 25 languages, with a free preview of every book; read-only tools, no user data. — `books`, `search`, `literature`, `classics`
 - [Pocket Drives](https://github.com/RevList/pocket-drives-mcp) `remote` — Search peer-to-peer luxury, exotic, and EV rentals from independent hosts. Booking finishes in the iOS app. Remote streamable HTTP at https://pocketdrives.ai/mcp. — `search`, `travel`, `rental`
 - [SocialMediaScraper MCP](https://github.com/aistudio12/socialmediascraper-mcp-node) `stdio` — MIT Node.js stdio adapter to inspect a dated 197-operation social-data catalog and preview unsent requests offline; live retrieval needs a prepaid customer key and opt-in ([documentation](https://socialmediascraper.org/docs/)). — `social-data`, `research`, `request-planning`, `offline`
+- [WebRouter](https://github.com/Nimbleway/webrouter) `stdio` — Open-source stdio MCP server for keyless web search and page extraction. Discovers provider credentials at startup, which can enable billed calls without a default spend cap. The optional full profile adds browser controls, live data and vendor API access ([configuration and safeguards](https://docs.webrouter.net/mcp-server)). — `search`, `extract`, `scraping`, `keyless`
 
 <!-- CATALOG:SERVERS:END -->
 
