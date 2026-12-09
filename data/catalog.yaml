@@ -836,3 +836,13 @@ entries:
     transport: [remote, stdio]
     official: true
     tags: [defi, crypto, trading, perpetuals, bnb-chain]
+
+  - id: keenable
+    name: Keenable
+    kind: server
+    category: web
+    url: https://github.com/keenableai/keenable-mcp
+    description: Hosted MCP server for live web search and page fetch as clean markdown for AI agents, with an npx stdio bridge (@keenable/mcp).
+    transport: [remote, stdio]
+    official: true
+    tags: [search, web-search, fetch, markdown]
