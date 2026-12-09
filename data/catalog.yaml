@@ -836,3 +836,13 @@ entries:
     transport: [remote, stdio]
     official: true
     tags: [defi, crypto, trading, perpetuals, bnb-chain]
+
+  - id: justraised
+    name: JustRaised
+    kind: server
+    category: data
+    url: https://github.com/854Labs/justraised
+    description: Hosted Streamable HTTP MCP server (https://justraisedfunding.com/mcp) exposing 12 tools for 4,500+ freshly funded startups, 1,310+ unannounced SEC EDGAR Form D quiet raises, 24 live buying triggers, Client-VC warm-proof ICP matching, zero-credit department contact search, and fresh VC dry powder filings, with OAuth 2.1 PKCE sign-in and 1,000 free requests/month.
+    transport: [remote]
+    official: true
+    tags: [startups, sec-form-d, venture-capital, buying-signals, oauth]
