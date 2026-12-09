@@ -836,3 +836,13 @@ entries:
     transport: [remote, stdio]
     official: true
     tags: [defi, crypto, trading, perpetuals, bnb-chain]
+
+  - id: webrouter
+    name: WebRouter
+    kind: server
+    category: web
+    url: https://github.com/Nimbleway/webrouter
+    description: Open-source stdio MCP server for web search and page extraction that works with no API key, falling back across free search and extract backends when one is rate-limited; optional provider keys add research, answers and cloud browsers. Runs from PyPI with uvx.
+    transport: [stdio]
+    official: false
+    tags: [search, extract, scraping, keyless]
