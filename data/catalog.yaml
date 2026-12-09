@@ -836,3 +836,13 @@ entries:
     transport: [remote, stdio]
     official: true
     tags: [defi, crypto, trading, perpetuals, bnb-chain]
+
+  - id: noderings-mcp
+    name: NodeRings MCP
+    kind: server
+    category: developer-tools
+    url: https://github.com/noderings/mcp
+    description: Apache-2.0 Go MCP server for NodeRings, a marketplace for VPS providers; searches marketplace plans and manages virtual machines, DNS zones and records, and tickets, with a hosted Streamable HTTP endpoint at https://mcp.noderings.com/mcp (OAuth sign-in with a NodeRings account).
+    transport: [remote, stdio]
+    official: true
+    tags: [vps, hosting, dns, infrastructure, marketplace]
