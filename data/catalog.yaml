@@ -29,6 +29,16 @@ entries:
     official: true
     tags: [documentation, api, developer-tools]
 
+  - id: dotslug
+    name: Dotslug
+    kind: server
+    category: developer-tools
+    url: https://github.com/dotslug/dotslug
+    description: Hosted Streamable HTTP MCP server (https://dotslug.com/mcp) and CLI for checking 30 curated TLDs (or any ICANN TLD), neutral 7-registrar renewal & 3-year pricing with zero affiliate links, and 30 developer/social handles with honest 3-state verdicts.
+    transport: [remote]
+    official: false
+    tags: [domains, usernames, registrar-pricing, remote]
+
   - id: mcp-official-servers
     name: Official MCP Reference Servers
     kind: server
