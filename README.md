@@ -256,6 +256,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 ### Social
 
 - [ContHunt](https://conthunt.app) `remote` — Discover and research viral social content on TikTok, Instagram Reels, and YouTube Shorts. — `social`, `content`, `research`, `remote`
+- [ScrapeAtlas MCP](https://scrapeatlas.com/) `remote` — Hosted Streamable HTTP server that returns public social media data (profiles, posts, videos, comments) as JSON across 60 platforms and 435 documented endpoints. — `social-media`, `scraping`, `data`, `api`
 - [Xquik MCP](https://docs.xquik.com/mcp/overview) `remote` — Remote X data MCP server for search, profiles, timelines, monitoring, webhooks, and confirmation-gated writes. Not affiliated with X Corp. — `x`, `twitter`, `social`, `api`
 
 ### Social Media

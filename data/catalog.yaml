@@ -836,3 +836,13 @@ entries:
     transport: [remote, stdio]
     official: true
     tags: [defi, crypto, trading, perpetuals, bnb-chain]
+
+  - id: scrapeatlas
+    name: ScrapeAtlas MCP
+    kind: server
+    category: social
+    url: https://scrapeatlas.com/
+    description: Hosted Streamable HTTP server that returns public social media data (profiles, posts, videos, comments) as JSON across 60 platforms and 435 documented endpoints.
+    transport: [remote]
+    official: false
+    tags: [social-media, scraping, data, api]
