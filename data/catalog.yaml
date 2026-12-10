@@ -856,3 +856,13 @@ entries:
     transport: [remote]
     official: false
     tags: [books, search, literature, classics, audiobooks]
+
+  - id: pipeyield
+    name: Pipeyield
+    kind: server
+    category: marketing
+    url: https://pipeyield.com/claude?utm_source=directory&utm_content=albertchamberlain
+    description: Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews your Google Ads search terms and shows the spend on searches it suggests excluding. Hosted MCP server. Requires Pipeyield sign-in.
+    transport: [remote]
+    official: false
+    tags: [google-ads, ppc, marketing, search-terms]
