@@ -836,3 +836,13 @@ entries:
     transport: [remote, stdio]
     official: true
     tags: [defi, crypto, trading, perpetuals, bnb-chain]
+
+  - id: shotguard-mcp
+    name: ShotGuard MCP Server
+    kind: server
+    category: media-creation
+    url: https://github.com/287523023qq-hue/camera-prompt-quickcheck
+    description: Zero-dependency local Python stdio MCP server that audits AI video camera prompts against 10 deterministic physics rules (C01-C10) in 5ms, rewrites broken prompts into 6-slot Motion Contracts, searches bilingual cinema camera moves, and generates character consistency lock sheets for Kling, Runway, Sora, Veo, Hailuo & Jimeng.
+    transport: [stdio]
+    official: false
+    tags: [ai-video, prompt-engineering, kling, runway, local]
