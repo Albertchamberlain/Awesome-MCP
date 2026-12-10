@@ -279,6 +279,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 - [Fetch Server](https://github.com/modelcontextprotocol/servers/tree/main/src/fetch) ✅ `stdio` — Fetch and convert web pages to markdown for LLM consumption. — `http`, `scraping`
 - [Library of Alexandria MCP](https://github.com/ltvspot/library-of-alexandria-mcp) `remote` — Hosted remote MCP server (Streamable HTTP, no auth, no key) to search 200,000+ classic books in 25 languages, with a free preview of every book; read-only tools, no user data. — `books`, `search`, `literature`, `classics`
 - [Pocket Drives](https://github.com/RevList/pocket-drives-mcp) `remote` — Search peer-to-peer luxury, exotic, and EV rentals from independent hosts. Booking finishes in the iOS app. Remote streamable HTTP at https://pocketdrives.ai/mcp. — `search`, `travel`, `rental`
+- [search-console-mcp](https://github.com/sudomichael/search-console-mcp) `stdio` — Google Search Console for any MCP client - 30-second login, no Google Cloud project.
 - [SocialMediaScraper MCP](https://github.com/aistudio12/socialmediascraper-mcp-node) `stdio` — MIT Node.js stdio adapter to inspect a dated 197-operation social-data catalog and preview unsent requests offline; live retrieval needs a prepaid customer key and opt-in ([documentation](https://socialmediascraper.org/docs/)). — `social-data`, `research`, `request-planning`, `offline`
 
 <!-- CATALOG:SERVERS:END -->
