@@ -19,6 +19,16 @@ categories:
     description: Libraries for building MCP servers and clients
 
 entries:
+  - id: getleads
+    name: GetLeads
+    kind: server
+    category: marketing
+    url: https://www.getleads.io/mcp/
+    description: Official hosted MCP server for AI agents to search and export B2B contacts and companies, count matches, find decision makers, and enrich records; OAuth 2.1 or API key authentication, with 1,000 free starter credits.
+    transport: [remote]
+    official: true
+    tags: [b2b-data, lead-generation, sales, enrichment, remote]
+
   - id: communicate-developer-docs
     name: Communicate Developer Docs MCP
     kind: server
