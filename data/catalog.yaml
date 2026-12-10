@@ -817,6 +817,16 @@ entries:
     official: false
     tags: [forms, pdf, irs, uscis, government]
 
+  - id: kuotia
+    name: Kuotia
+    kind: server
+    category: data
+    url: https://kuotia.com/servidor-mcp/
+    description: Hosted Streamable HTTP MCP (https://kuotia.com/mcp) of Kuotia, an online gestoría for the self-employed in Spain; read-only public tools need no account (Spanish tax calendar checked against the AEAT, cuota de autónomos and yearly IRPF and net income estimates, guides with official sources), clients of the gestoría connect with OAuth.
+    transport: [remote]
+    official: true
+    tags: [tax, spain, self-employed, accounting]
+
   - id: socialmediascraper-mcp
     name: SocialMediaScraper MCP
     kind: server
