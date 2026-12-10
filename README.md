@@ -237,9 +237,8 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 ### Media Creation
 
 - [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) `stdio` — Local-first MCP toolkit for agent-authored video composition, editing, generation, and plan-based assembly. — `video`, `editing`, `composition`, `agents`
+- [ShotGuard MCP Server](https://github.com/287523023qq-hue/camera-prompt-quickcheck) `stdio` — Zero-dependency local Python stdio MCP server that audits AI video camera prompts against 10 deterministic physics rules (C01-C10) in 5ms, rewrites broken prompts into 6-slot Motion Contracts, searches bilingual cinema camera moves, and generates character consistency lock sheets for Kling, Runway, Sora, Veo, Hailuo & Jimeng. — `ai-video`, `prompt-engineering`, `kling`, `runway`
 - [threenative-asset-mcp](https://github.com/ThreeNativeHQ/threenative-asset-mcp) `stdio` — Local stdio MCP server to search, inspect and download game-ready 3D models, textures, HDRIs, animations and audio, and convert owned Unreal/Fab and Unity packs to GLB. Experimental. — `3d`, `game-assets`, `gltf`, `audio`
-
-- [ShotGuard MCP Server](https://github.com/287523023qq-hue/camera-prompt-quickcheck) `stdio` — Zero-dependency local Python stdio MCP server that audits AI video camera prompts against 10 deterministic physics rules (C01-C10) in 5ms, rewrites broken prompts into 6-slot Motion Contracts, searches bilingual cinema camera moves, and generates character consistency lock sheets for Kling, Runway, Sora, Veo, Hailuo & Jimeng. — `ai-video`, `prompt-engineering`, `kling`, `runway`, `local`
 
 ### Productivity
 
