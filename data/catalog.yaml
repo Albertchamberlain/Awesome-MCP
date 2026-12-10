@@ -836,3 +836,13 @@ entries:
     transport: [remote, stdio]
     official: true
     tags: [defi, crypto, trading, perpetuals, bnb-chain]
+
+  - id: linkedcamp
+    name: LinkedCamp
+    kind: server
+    category: marketing
+    url: https://github.com/LinkedCamp/linkedcamp-mcp
+    description: Official hosted remote MCP server for LinkedCamp (LinkedIn and email outreach) with 133 tools for campaigns, unified inbox, leads and reports; OAuth 2.1 with PKCE or API key, needs a LinkedCamp plan with API access ([documentation](https://docs.linkedcamp.com/mcp/overview)).
+    transport: [remote]
+    official: true
+    tags: [linkedin, outreach, sales, email, crm]
