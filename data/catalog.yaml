@@ -876,3 +876,13 @@ entries:
     transport: [stdio]
     official: false
     tags: [storefront, catalog, ai-membership, read-only]
+
+  - id: all-ai-data-api
+    name: All AI Data API
+    kind: server
+    category: productivity
+    url: https://github.com/aifusionone/allai-mcp
+    description: Hosted remote MCP server and REST API from All AI LLC for invoice and quote PDFs, template fill, fillable PDF and Word business documents, and calculators. 3 free trial calls a day, then one-time prepaid credit packs from $0.99 (no subscription) or per-call USDC on Base via x402.
+    transport: [remote]
+    official: false
+    tags: [documents, invoices, pdf, calculators, x402]
