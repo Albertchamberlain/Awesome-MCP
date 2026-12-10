@@ -244,6 +244,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 
 ### Productivity
 
+- [All AI Data API](https://github.com/aifusionone/allai-mcp) `remote` — Hosted remote MCP server and REST API from All AI LLC for invoice and quote PDFs, template fill, fillable PDF and Word business documents, and calculators. 3 free trial calls a day, then one-time prepaid credit packs from $0.99 (no subscription) or per-call USDC on Base via x402. — `documents`, `invoices`, `pdf`, `calculators`
 - [forms.](https://github.com/benjammartin/formsdot-mcp) `remote` — Hosted Streamable HTTP MCP (https://app.formsdot.com/mcp, no auth) that fills official U.S. government PDFs such as W-9, W-4, 1040, DS-82, SS-4, W-7 and AR-11 from a chat and returns a private review link; preview free, $4.90 per downloaded form. — `forms`, `pdf`, `irs`, `uscis`
 - [Google Drive Server](https://github.com/modelcontextprotocol/servers-archived/tree/main/src/gdrive) ✅ `stdio` — List, read, and search files in Google Drive. — `google`, `files`
 - [Orbit by Noveum](https://orbit.noveum.ai/mcp) ✅ `remote` — Hosted Streamable HTTP MCP for issues, projects, sprints, docs and files with workspace-scoped OAuth. — `project-management`, `tasks`, `documents`, `oauth`
