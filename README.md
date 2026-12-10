@@ -233,6 +233,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 ### Marketing
 
 - [NotFair](https://github.com/nowork-studio/NotFair) `stdio` — Open-source Claude Code skills for SEO, GEO, and paid ads — connects to Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP for live account data. — `seo`, `google-ads`, `meta-ads`, `marketing`
+- [Pipeyield](https://pipeyield.com/claude?utm_source=directory&utm_content=albertchamberlain) `remote` — Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews your Google Ads search terms and shows the spend on searches it suggests excluding. Hosted MCP server. Requires Pipeyield sign-in. — `google-ads`, `ppc`, `marketing`, `search-terms`
 
 ### Media Creation
 
