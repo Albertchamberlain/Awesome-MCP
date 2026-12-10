@@ -846,3 +846,13 @@ entries:
     transport: [remote]
     official: true
     tags: [music, sheet-music, midi, stems, transcription]
+
+  - id: library-of-alexandria
+    name: Library of Alexandria MCP
+    kind: server
+    category: web
+    url: https://github.com/ltvspot/library-of-alexandria-mcp
+    description: Hosted remote MCP server (Streamable HTTP, no auth, no key) to search 200,000+ classic books in 25 languages, with a free preview of every book; read-only tools, no user data.
+    transport: [remote]
+    official: false
+    tags: [books, search, literature, classics, audiobooks]
