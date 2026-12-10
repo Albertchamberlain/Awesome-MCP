@@ -886,3 +886,13 @@ entries:
     transport: [remote]
     official: false
     tags: [documents, invoices, pdf, calculators, x402]
+
+  - id: bereach
+    name: BeReach
+    kind: server
+    category: marketing
+    url: https://github.com/bereach-ai/bereach-claude-plugin
+    description: Hosted MCP server (https://mcp.bereach.ai/mcp, OAuth) for B2B prospecting; describe your ideal customer in one sentence or paste a LinkedIn post to find matching people and companies, buying signals and work emails, and prepare first messages. 14-day free trial, then pay as you go from 20 EUR or Pro at 99 EUR a month.
+    transport: [remote]
+    official: true
+    tags: [sales, lead-generation, prospecting, outreach, linkedin]
