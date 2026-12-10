@@ -886,3 +886,13 @@ entries:
     transport: [remote]
     official: false
     tags: [documents, invoices, pdf, calculators, x402]
+
+  - id: sovsales-radar
+    name: SovSales Radar
+    kind: server
+    category: data
+    url: https://sovereignsalesswarm.de/verbinden/
+    description: Read German public tenders and available evidence for your SovSales Radar profile. Hosted read-only Streamable HTTP MCP server at https://api.sovereignsalesswarm.de/mcp with OAuth 2.1 sign-in (Official MCP Registry de.sovereignsalesswarm/sovsales-radar).
+    transport: [remote]
+    official: true
+    tags: [procurement, tenders, germany, public-data, b2b]
