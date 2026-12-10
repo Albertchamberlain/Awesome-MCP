@@ -232,6 +232,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 
 ### Marketing
 
+- [LinkedCamp](https://github.com/LinkedCamp/linkedcamp-mcp) ✅ `remote` — Official hosted remote MCP server for LinkedCamp (LinkedIn and email outreach) with 133 tools for campaigns, unified inbox, leads and reports; OAuth 2.1 with PKCE or API key, needs a LinkedCamp plan with API access ([documentation](https://docs.linkedcamp.com/mcp/overview)). — `linkedin`, `outreach`, `sales`, `email`
 - [NotFair](https://github.com/nowork-studio/NotFair) `stdio` — Open-source Claude Code skills for SEO, GEO, and paid ads — connects to Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP for live account data. — `seo`, `google-ads`, `meta-ads`, `marketing`
 
 ### Media Creation
