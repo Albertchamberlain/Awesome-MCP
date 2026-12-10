@@ -886,3 +886,12 @@ entries:
     transport: [remote]
     official: false
     tags: [documents, invoices, pdf, calculators, x402]
+  - id: ultra
+    name: Ultra
+    kind: server
+    category: productivity
+    url: https://github.com/ultramcp/ultra-plugins
+    description: Official remote Streamable HTTP MCP server (https://www.ultramcp.com/mcp) with per-user OAuth for a team's Ultra workspace; search and update team knowledge, find and run shared skills, and create or find work cards, within each person's workspace permissions.
+    transport: [remote]
+    official: true
+    tags: [knowledge, knowledge-base, skills, team, oauth]
