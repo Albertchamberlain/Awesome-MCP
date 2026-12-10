@@ -259,6 +259,16 @@ entries:
     official: false
     tags: [social, marketing]
 
+  - id: stenografista
+    name: Stenografista
+    kind: server
+    category: productivity
+    url: https://github.com/pantafive/stenografista
+    description: Local HTTP MCP server inside a macOS call recorder; agents list, search and read on-device call transcripts, speaker labels and summaries, and write back corrections.
+    transport: [remote]
+    official: true
+    tags: [transcription, meetings, macos]
+
   - id: live-tennis-api
     name: Live Tennis API
     kind: server
