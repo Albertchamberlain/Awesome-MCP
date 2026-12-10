@@ -236,6 +236,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 
 ### Media Creation
 
+- [GrooveSheet](https://github.com/groovesheet/groovesheet-mcp) ✅ `remote` — Hosted Streamable HTTP MCP for sheet music, MIDI and isolated stems of songs; search GrooveSheet's library of AI transcriptions and get score, PDF and Guitar Pro links. The public endpoint needs no auth and has 3 read-only tools, the account endpoint uses OAuth 2.1 and has 8 tools. — `music`, `sheet-music`, `midi`, `stems`
 - [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) `stdio` — Local-first MCP toolkit for agent-authored video composition, editing, generation, and plan-based assembly. — `video`, `editing`, `composition`, `agents`
 - [threenative-asset-mcp](https://github.com/ThreeNativeHQ/threenative-asset-mcp) `stdio` — Local stdio MCP server to search, inspect and download game-ready 3D models, textures, HDRIs, animations and audio, and convert owned Unreal/Fab and Unity packs to GLB. Experimental. — `3d`, `game-assets`, `gltf`, `audio`
 

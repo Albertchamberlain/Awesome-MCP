@@ -836,3 +836,13 @@ entries:
     transport: [remote, stdio]
     official: true
     tags: [defi, crypto, trading, perpetuals, bnb-chain]
+
+  - id: groovesheet
+    name: GrooveSheet
+    kind: server
+    category: media-creation
+    url: https://github.com/groovesheet/groovesheet-mcp
+    description: Hosted Streamable HTTP MCP for sheet music, MIDI and isolated stems of songs; search GrooveSheet's library of AI transcriptions and get score, PDF and Guitar Pro links. The public endpoint needs no auth and has 3 read-only tools, the account endpoint uses OAuth 2.1 and has 8 tools.
+    transport: [remote]
+    official: true
+    tags: [music, sheet-music, midi, stems, transcription]
