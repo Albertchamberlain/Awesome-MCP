@@ -213,6 +213,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 
 ### Developer Tools
 
+- [500Toolbox MCP](https://www.500toolbox.com/api/mcp) ✅ `remote`, `stdio` — Hosted MCP server with 30 tools for network checks, SEO checks, hashing, PDF tasks and image utilities. Remote endpoint https://api.500toolbox.com/api/v1/mcp and npm package @500toolbox/mcp. Free tier 100 credits per month plus 200 welcome credits, then pay per successful call with no subscription. — `network`, `seo`, `hashing`, `pdf`, `image`, `dns`, `ssl`
 - [Agentlas OS](https://github.com/agentlas-ai/Agentlas-OS) `stdio` — Local-first agent OS for portable agent and team packages over MCP. — `coding`, `agents`, `runtime`
 - [ax](https://github.com/Necmttn/ax) `stdio` — Local-first telemetry and memory graph for AI coding agents. — `coding`, `telemetry`, `local-first`
 - [Communicate Developer Docs MCP](https://communicate.so/developers) ✅ `remote` — Hosted Streamable HTTP server with three read-only tools for Communicate developer documentation, OpenAPI summaries, and support contact information; no account or API key required and no customer data access. — `documentation`, `api`, `developer-tools`
