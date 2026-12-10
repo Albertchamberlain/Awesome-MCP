@@ -233,6 +233,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 
 ### Marketing
 
+- [BeReach](https://github.com/bereach-ai/bereach-claude-plugin) ✅ `remote` — Hosted MCP server (https://mcp.bereach.ai/mcp, OAuth) for B2B prospecting; describe your ideal customer in one sentence or paste a LinkedIn post to find matching people and companies, buying signals and work emails, and prepare first messages. 14-day free trial, then pay as you go from 20 EUR or Pro at 99 EUR a month. — `sales`, `lead-generation`, `prospecting`, `outreach`
 - [NotFair](https://github.com/nowork-studio/NotFair) `stdio` — Open-source Claude Code skills for SEO, GEO, and paid ads — connects to Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP for live account data. — `seo`, `google-ads`, `meta-ads`, `marketing`
 - [Pipeyield](https://pipeyield.com/claude?utm_source=directory&utm_content=albertchamberlain) `remote` — Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews your Google Ads search terms and shows the spend on searches it suggests excluding. Hosted MCP server. Requires Pipeyield sign-in. — `google-ads`, `ppc`, `marketing`, `search-terms`
 
