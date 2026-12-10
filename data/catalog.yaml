@@ -886,3 +886,13 @@ entries:
     transport: [remote]
     official: false
     tags: [documents, invoices, pdf, calculators, x402]
+
+- id: 500toolbox-mcp
+  name: 500Toolbox MCP
+  kind: server
+  category: developer-tools
+  url: https://www.500toolbox.com/api/mcp
+  description: Hosted MCP server with 30 tools for network checks, SEO checks, hashing, PDF tasks and image utilities. Remote endpoint https://api.500toolbox.com/api/v1/mcp and npm package @500toolbox/mcp. Free tier 100 credits per month plus 200 welcome credits, then pay per successful call with no subscription.
+  transport: [remote, stdio]
+  official: true
+  tags: [network, seo, hashing, pdf, image, dns, ssl]
