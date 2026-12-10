@@ -886,3 +886,13 @@ entries:
     transport: [remote]
     official: false
     tags: [documents, invoices, pdf, calculators, x402]
+
+  - id: hemmingway-mcp-server
+    name: Hemmingway MCP Server
+    kind: server
+    category: ai
+    url: https://github.com/lukeckprobierts/hemmingway-mcp-server
+    description: Zero-dependency Node.js stdio MCP server and remote OAuth endpoint (https://hemmingway.io/api/mcp) exposing fast Qwen4 coding/reasoning completions, human-sounding prose drafting, and offline AI-cliché scanning.
+    transport: [stdio, remote]
+    official: false
+    tags: [llm, writing, coding, oauth]
