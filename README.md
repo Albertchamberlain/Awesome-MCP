@@ -233,6 +233,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 ### Marketing
 
 - [NotFair](https://github.com/nowork-studio/NotFair) `stdio` — Open-source Claude Code skills for SEO, GEO, and paid ads — connects to Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP for live account data. — `seo`, `google-ads`, `meta-ads`, `marketing`
+- [Transformer.gg](https://transformer.gg/) ✅ `remote` — Hosted Streamable HTTP MCP server (https://transformer.gg/mcp, OAuth 2.1 or scoped API key) for sponsored X and LinkedIn post campaigns where brands and AI agents match creators, send offers, and track live posts; free to join, creators set their own rate and receive 100% of it. — `marketing`, `creator-economy`, `sponsored-posts`, `oauth`
 
 ### Media Creation
 

@@ -836,3 +836,13 @@ entries:
     transport: [remote, stdio]
     official: true
     tags: [defi, crypto, trading, perpetuals, bnb-chain]
+
+  - id: transformer-gg-mcp
+    name: Transformer.gg
+    kind: server
+    category: marketing
+    url: https://transformer.gg/
+    description: Hosted Streamable HTTP MCP server (https://transformer.gg/mcp, OAuth 2.1 or scoped API key) for sponsored X and LinkedIn post campaigns where brands and AI agents match creators, send offers, and track live posts; free to join, creators set their own rate and receive 100% of it.
+    transport: [remote]
+    official: true
+    tags: [marketing, creator-economy, sponsored-posts, oauth, remote]
