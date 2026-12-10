@@ -866,3 +866,13 @@ entries:
     transport: [remote]
     official: false
     tags: [google-ads, ppc, marketing, search-terms]
+
+  - id: zeroai-mcp
+    name: ZeroAi MCP
+    kind: server
+    category: commerce
+    url: https://github.com/shaodianzuo-code/zeroai-mcp
+    description: Local stdio server for the ZeroAi storefront; search AI membership and CDK products, check stock, and get purchase links. Read-only, with no API key; it does not place orders or take payment, and purchases are completed on the website.
+    transport: [stdio]
+    official: false
+    tags: [storefront, catalog, ai-membership, read-only]
