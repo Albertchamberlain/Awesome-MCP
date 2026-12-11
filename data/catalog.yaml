@@ -209,6 +209,16 @@ entries:
     official: true
     tags: [google, files]
 
+  - id: humanpen-mcp
+    name: HumanPen MCP
+    kind: server
+    category: productivity
+    url: https://github.com/humanpen/humanpen-mcp
+    description: Document-level rewriting for .docx/.pptx (whole file, selected passages, or Turnitin/iThenticate-flagged text) while preserving formatting, tables, images, citations, and formulas; install via npx -y humanpen-mcp with HUMANPEN_API_KEY (free credits for new accounts).
+    transport: [stdio]
+    official: false
+    tags: [documents, docx, pptx, productivity, writing]
+
   - id: slack
     name: Slack Server
     kind: server
