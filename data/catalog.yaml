@@ -837,6 +837,56 @@ entries:
     official: true
     tags: [defi, crypto, trading, perpetuals, bnb-chain]
 
+  - id: groovesheet
+    name: GrooveSheet
+    kind: server
+    category: media-creation
+    url: https://github.com/groovesheet/groovesheet-mcp
+    description: Hosted Streamable HTTP MCP for sheet music, MIDI and isolated stems of songs; search GrooveSheet's library of AI transcriptions and get score, PDF and Guitar Pro links. The public endpoint needs no auth and has 3 read-only tools, the account endpoint uses OAuth 2.1 and has 8 tools.
+    transport: [remote]
+    official: true
+    tags: [music, sheet-music, midi, stems, transcription]
+
+  - id: library-of-alexandria
+    name: Library of Alexandria MCP
+    kind: server
+    category: web
+    url: https://github.com/ltvspot/library-of-alexandria-mcp
+    description: Hosted remote MCP server (Streamable HTTP, no auth, no key) to search 200,000+ classic books in 25 languages, with a free preview of every book; read-only tools, no user data.
+    transport: [remote]
+    official: false
+    tags: [books, search, literature, classics, audiobooks]
+
+  - id: pipeyield
+    name: Pipeyield
+    kind: server
+    category: marketing
+    url: https://pipeyield.com/claude?utm_source=directory&utm_content=albertchamberlain
+    description: Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews your Google Ads search terms and shows the spend on searches it suggests excluding. Hosted MCP server. Requires Pipeyield sign-in.
+    transport: [remote]
+    official: false
+    tags: [google-ads, ppc, marketing, search-terms]
+
+  - id: zeroai-mcp
+    name: ZeroAi MCP
+    kind: server
+    category: commerce
+    url: https://github.com/shaodianzuo-code/zeroai-mcp
+    description: Local stdio server for the ZeroAi storefront; search AI membership and CDK products, check stock, and get purchase links. Read-only, with no API key; it does not place orders or take payment, and purchases are completed on the website.
+    transport: [stdio]
+    official: false
+    tags: [storefront, catalog, ai-membership, read-only]
+
+  - id: all-ai-data-api
+    name: All AI Data API
+    kind: server
+    category: productivity
+    url: https://github.com/aifusionone/allai-mcp
+    description: Hosted remote MCP server and REST API from All AI LLC for invoice and quote PDFs, template fill, fillable PDF and Word business documents, and calculators. 3 free trial calls a day, then one-time prepaid credit packs from $0.99 (no subscription) or per-call USDC on Base via x402.
+    transport: [remote]
+    official: false
+    tags: [documents, invoices, pdf, calculators, x402]
+
   - id: eu-nordic-open-data-mcp
     name: EU & Nordic Open Data
     kind: server
