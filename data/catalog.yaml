@@ -886,3 +886,13 @@ entries:
     transport: [remote]
     official: false
     tags: [documents, invoices, pdf, calculators, x402]
+
+  - id: lead-scorer
+    name: Lead Scorer
+    kind: server
+    category: marketing
+    url: https://lead-scorer.com/docs/mcp
+    description: Hosted OAuth server for qualifying companies against product criteria, organizing CRM lists, and drafting outreach in a Lead Scorer workspace.
+    transport: [remote]
+    official: true
+    tags: [crm, lead-scoring, outreach]
