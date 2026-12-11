@@ -226,6 +226,10 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 - [threenative-sculpt-mcp](https://github.com/ThreeNativeHQ/threenative-sculpt-mcp) `stdio` — Local stdio MCP server with twelve fail-closed tools that turn a reference image into user-owned procedural Three.js source; it validates plans, specs and capture comparisons and never generates source or launches a browser. — `threejs`, `3d`, `sculpting`, `procedural`
 - [usb-rea](https://github.com/emirmrkaljevic/usb-rea) `stdio` — Local stdio MCP server and CLI that infers a USB device protocol from a vendor-app capture and writes a pyusb driver, with packet-level evidence. — `usb`, `reverse-engineering`, `drivers`, `hardware`
 
+### Finance
+
+- [Unhidea Research MCP](https://unhidea.com/en/mcp) `remote` — Hosted Streamable HTTP server (https://mcp.unhidea.com/mcp, OAuth 2.0 or Bearer key) for Wall Street sell-side equity research, cross-bank company packs, sourced target-price histories, and live market gauges; read-only tools require an Unhidea membership ($59/30 days or $498/365 days), while web research summaries and market desks are free. — `finance`, `equity-research`, `wall-street`, `market-data`
+
 ### Health
 
 - [CareClinic Health Tracker](https://careclinic.io/careclinic-mcp/) `remote` — Remote MCP server for symptom, mood, medication, and wellness tracking with caregiver support. — `health`, `tracking`, `wellness`, `remote`
