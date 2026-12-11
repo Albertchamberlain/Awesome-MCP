@@ -886,3 +886,13 @@ entries:
     transport: [remote]
     official: false
     tags: [documents, invoices, pdf, calculators, x402]
+
+  - id: aidrivelab-ai-news-mcp
+    name: AIDriveLab AI News MCP
+    kind: server
+    category: news
+    url: https://github.com/aidrivelab/ai-news-mcp
+    description: "Hosted Streamable HTTP MCP for AI industry news: 8 read-only tools (latest, search, hot topics, story, daily, weekly, monthly, pictures); no auth required, MIT-licensed."
+    transport: [remote]
+    official: false
+    tags: [news, ai-industry, hosted, streamable-http]
