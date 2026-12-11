@@ -886,3 +886,12 @@ entries:
     transport: [remote]
     official: false
     tags: [documents, invoices, pdf, calculators, x402]
+  - id: unhidea-research-mcp
+    name: Unhidea Research MCP
+    kind: server
+    category: finance
+    url: https://unhidea.com/en/mcp
+    description: Hosted Streamable HTTP server (https://mcp.unhidea.com/mcp, OAuth 2.0 or Bearer key) for Wall Street sell-side equity research, cross-bank company packs, sourced target-price histories, and live market gauges; read-only tools require an Unhidea membership ($59/30 days or $498/365 days), while web research summaries and market desks are free.
+    transport: [remote]
+    official: false
+    tags: [finance, equity-research, wall-street, market-data]
