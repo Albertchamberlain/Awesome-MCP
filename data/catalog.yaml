@@ -886,3 +886,13 @@ entries:
     transport: [remote]
     official: false
     tags: [documents, invoices, pdf, calculators, x402]
+
+  - id: evlease
+    name: EVLease.net MCP
+    kind: server
+    category: commerce
+    url: https://github.com/founden-bot/evlease-mcp
+    description: Hosted remote MCP server (Streamable HTTP, no auth, no key) for electric car lease, UK salary sacrifice, EV loan and home charger offers in 14 countries ranked by effective monthly cost, plus each country's EV company-car tax rule; read-only tools.
+    transport: [remote]
+    official: true
+    tags: [electric-vehicles, leasing, price-comparison, tax]
