@@ -886,3 +886,13 @@ entries:
     transport: [remote]
     official: false
     tags: [documents, invoices, pdf, calculators, x402]
+
+  - id: bodymaxxing
+    name: BodyMaxxing
+    kind: server
+    category: health
+    url: https://github.com/FlicLabs/bodymaxxing-mcp
+    description: Zero-auth remote Streamable HTTP MCP server (https://bodymaxxing.org/api/mcp, 3 live tools) for Levine PhenoAge biological age calculation, V-taper and body composition estimation, and longevity stack cost comparison.
+    transport: [remote]
+    official: true
+    tags: [health, longevity, phenoage, biomarkers, remote]

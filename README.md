@@ -228,6 +228,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 
 ### Health
 
+- [BodyMaxxing](https://github.com/FlicLabs/bodymaxxing-mcp) ✅ `remote` — Zero-auth remote Streamable HTTP MCP server (https://bodymaxxing.org/api/mcp, 3 live tools) for Levine PhenoAge biological age calculation, V-taper and body composition estimation, and longevity stack cost comparison. — `health`, `longevity`, `phenoage`, `biomarkers`
 - [CareClinic Health Tracker](https://careclinic.io/careclinic-mcp/) `remote` — Remote MCP server for symptom, mood, medication, and wellness tracking with caregiver support. — `health`, `tracking`, `wellness`, `remote`
 - [CareJobs.Now](https://github.com/yumaheymans/carejobs-mcp) `remote` — Free read-only remote MCP server for US healthcare jobs, with search of open jobs read daily from hospital career sites, job details and posted pay by kind of job. — `health`, `jobs`, `careers`, `pay`
 
