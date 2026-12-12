@@ -129,6 +129,16 @@ entries:
     official: false
     tags: [ai, video, images, audio, media-generation]
 
+  - id: kunavo-mcp
+    name: Kunavo MCP
+    kind: server
+    category: ai
+    url: https://github.com/cooldk/kunavo-mcp
+    description: Check model prices and key usage, submit prepaid image, video or music jobs and poll by task ID using a Kunavo API key.
+    transport: [stdio, remote]
+    official: false
+    tags: [ai, media-generation, pricing, usage]
+
   - id: playwright-mcp
     name: Playwright MCP
     kind: server
