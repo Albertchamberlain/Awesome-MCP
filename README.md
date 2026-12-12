@@ -188,6 +188,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 
 ### Communication
 
+- [MCPMails](https://github.com/FlicLabs/mcpmails-mcp) ✅ `remote` — Remote Streamable HTTP MCP server (https://mcpmails.com/mcp, 85+ tools) for sending real physical USPS mail (4x6/6x9 photo postcards from $1.49, First-Class letters from $1.87, USPS Certified Mail + Electronic Return Receipt $12.99, MICR checks, bulk CSV, EDDM street drops) and managing bare-metal custom-domain email fleets with Stripe Checkout or HTTP x402 Base Mainnet USDC. — `physical-mail`, `usps`, `certified-mail`, `email`
 - [MeetStream](https://github.com/meetstream-ai/meetstream-mcp) `stdio`, `remote` — Send AI bots into Zoom, Google Meet and Microsoft Teams to record, transcribe and summarize meetings. — `meetings`, `transcription`, `zoom`, `google-meet`
 - [Slack Server](https://github.com/modelcontextprotocol/servers-archived/tree/main/src/slack) ✅ `stdio` — Post messages and read channels in Slack workspaces. — `slack`, `chat`
 
