@@ -657,6 +657,16 @@ entries:
     official: false
     tags: [security, agent-skills, scanner, supply-chain]
 
+  - id: secuveri
+    name: secuveri
+    kind: server
+    category: security
+    url: https://github.com/secuveri/claude-plugin
+    description: Hosted Streamable HTTP MCP server (https://mcp.secuveri.com/mcp, OAuth sign-in) with a Claude Code plugin for identity and age verification; creates verification links with document and selfie/liveness checks, reads results and runs sanctions/PEP screening.
+    transport: [remote]
+    official: true
+    tags: [identity-verification, age-verification, kyc, aml, compliance]
+
   - id: plushsource-mcp
     name: PlushSource MCP
     kind: server
