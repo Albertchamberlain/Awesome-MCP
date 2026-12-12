@@ -184,6 +184,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 ### Commerce
 
 - [PlushSource MCP](https://github.com/quickman924/plushsource-mcp) `stdio` — Local stdio server for the PlushSource directory of custom plush manufacturers; search and compare published MOQ, lead times, OEM/ODM and certifications. Facts are recorded as stated by the manufacturers, and a listing is not an endorsement. No API key or network calls. — `plush`, `manufacturing`, `sourcing`, `directory`
+- [SoldFetch](https://github.com/ecom-crawl/soldfetch-mcp) ✅ `remote` — Hosted read-only MCP server for searching public eBay sold and active listings, browsing categories, and retrieving item details with a SoldFetch API key. — `ecommerce`, `ebay`, `resale`, `read-only`
 - [ZeroAi MCP](https://github.com/shaodianzuo-code/zeroai-mcp) `stdio` — Local stdio server for the ZeroAi storefront; search AI membership and CDK products, check stock, and get purchase links. Read-only, with no API key; it does not place orders or take payment, and purchases are completed on the website. — `storefront`, `catalog`, `ai-membership`, `read-only`
 
 ### Communication
