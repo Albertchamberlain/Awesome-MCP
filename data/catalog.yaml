@@ -886,3 +886,13 @@ entries:
     transport: [remote]
     official: false
     tags: [documents, invoices, pdf, calculators, x402]
+
+  - id: soldfetch
+    name: SoldFetch
+    kind: server
+    category: commerce
+    url: https://github.com/ecom-crawl/soldfetch-mcp
+    description: Hosted read-only MCP server for searching public eBay sold and active listings, browsing categories, and retrieving item details with a SoldFetch API key.
+    transport: [remote]
+    official: true
+    tags: [ecommerce, ebay, resale, read-only]
