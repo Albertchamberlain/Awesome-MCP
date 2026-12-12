@@ -886,3 +886,13 @@ entries:
     transport: [remote]
     official: false
     tags: [documents, invoices, pdf, calculators, x402]
+
+  - id: klarr
+    name: Klarr
+    kind: server
+    category: productivity
+    url: https://www.klarr.net/en
+    description: Hosted remote MCP server (Streamable HTTP, OAuth) for independent restaurants to manage bookings, customers, menus and opening hours from an AI assistant.
+    transport: [remote]
+    official: true
+    tags: [restaurants, bookings, hospitality, oauth]
