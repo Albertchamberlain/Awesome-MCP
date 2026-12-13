@@ -29,6 +29,16 @@ entries:
     official: true
     tags: [documentation, api, developer-tools]
 
+  - id: coop
+    name: Coop
+    kind: server
+    category: developer-tools
+    url: https://github.com/coopwork-ai/coop
+    description: Self-hosted Streamable HTTP server that several people connect their own AI agents to, sharing one project's files, commands, tasks, notes and file-clash warnings.
+    transport: [remote]
+    official: false
+    tags: [collaboration, multi-agent, self-hosted, developer-tools]
+
   - id: mcp-official-servers
     name: Official MCP Reference Servers
     kind: server
