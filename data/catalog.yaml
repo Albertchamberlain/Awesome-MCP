@@ -279,6 +279,16 @@ entries:
     official: false
     tags: [tennis, sports, real-time, data, elo]
 
+  - id: sportsdatahq
+    name: SportsDataHQ
+    kind: server
+    category: sports
+    url: https://github.com/sports-data-hq/sports-data-mcp-server
+    description: "Hosted MCP server for NHL, NFL, NBA, MLB, soccer, tennis, golf, UFC and cricket: schedules, play-by-play, stats and ratings, with OAuth sign-in and free monthly credits."
+    transport: [remote]
+    official: false
+    tags: [sports, stats, play-by-play, remote]
+
   - id: parlayapi
     name: ParlayAPI
     kind: server
