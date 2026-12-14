@@ -916,3 +916,13 @@ entries:
     transport: [remote]
     official: false
     tags: [documents, invoices, pdf, calculators, x402]
+
+  - id: ekamula
+    name: Ekamula
+    kind: server
+    category: productivity
+    url: https://github.com/walkover-mcp/ekamula
+    description: Hosted MCP server for Ekamula, long-term memory for your AI, with tools to remember, search and forget personal and organization notes across AI chats.
+    transport: [remote]
+    official: true
+    tags: [memory, knowledge, organization, oauth]
