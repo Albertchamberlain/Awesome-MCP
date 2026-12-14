@@ -667,6 +667,16 @@ entries:
     official: false
     tags: [debugging, replay, tracing]
 
+  - id: shipready-metrics
+    name: ShipReady Metrics
+    kind: server
+    category: security
+    url: https://github.com/persooninc/shipreadymetrics-mcp
+    description: Hosted MCP server that scans AI-built and vibe-coded apps for security and vulnerability gaps and turns the results into one fix-first queue. Read-only; reads public repositories only.
+    transport: [remote]
+    official: true
+    tags: [security, vulnerability, code-scanning, vibe-coding, read-only]
+
   - id: ironheights
     name: Ironheights
     kind: server
