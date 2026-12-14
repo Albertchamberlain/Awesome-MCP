@@ -216,6 +216,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 - [Agentlas OS](https://github.com/agentlas-ai/Agentlas-OS) `stdio` — Local-first agent OS for portable agent and team packages over MCP. — `coding`, `agents`, `runtime`
 - [ax](https://github.com/Necmttn/ax) `stdio` — Local-first telemetry and memory graph for AI coding agents. — `coding`, `telemetry`, `local-first`
 - [Communicate Developer Docs MCP](https://communicate.so/developers) ✅ `remote` — Hosted Streamable HTTP server with three read-only tools for Communicate developer documentation, OpenAPI summaries, and support contact information; no account or API key required and no customer data access. — `documentation`, `api`, `developer-tools`
+- [Coop](https://github.com/coopwork-ai/coop) `remote` — Self-hosted Streamable HTTP server that several people connect their own AI agents to, sharing one project's files, commands, tasks, notes and file-clash warnings. — `collaboration`, `multi-agent`, `self-hosted`, `developer-tools`
 - [Filesystem Server](https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem) ✅ `stdio` — Secure local file read/write with configurable directory allowlists. — `files`, `local`
 - [GitHub MCP Server](https://github.com/github/github-mcp-server) ✅ `stdio`, `remote` — Official GitHub integration for repos, issues, PRs, and Actions. — `github`, `git`
 - [Official MCP Reference Servers](https://github.com/modelcontextprotocol/servers) ✅ `stdio` — Reference implementations maintained by the MCP steering group (filesystem, memory, fetch, git, and more). — `reference`, `anthropic`
@@ -226,10 +227,15 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 - [threenative-sculpt-mcp](https://github.com/ThreeNativeHQ/threenative-sculpt-mcp) `stdio` — Local stdio MCP server with twelve fail-closed tools that turn a reference image into user-owned procedural Three.js source; it validates plans, specs and capture comparisons and never generates source or launches a browser. — `threejs`, `3d`, `sculpting`, `procedural`
 - [usb-rea](https://github.com/emirmrkaljevic/usb-rea) `stdio` — Local stdio MCP server and CLI that infers a USB device protocol from a vendor-app capture and writes a pyusb driver, with packet-level evidence. — `usb`, `reverse-engineering`, `drivers`, `hardware`
 
+### Finance
+
+- [Creditable Research](https://github.com/FlicLabs/creditable-mcp) `stdio` — Search investor pitch routes, deck requirements and startup credit programs offline using a dated snapshot. — `fundraising`, `startup-credits`, `investors`
+
 ### Health
 
 - [CareClinic Health Tracker](https://careclinic.io/careclinic-mcp/) `remote` — Remote MCP server for symptom, mood, medication, and wellness tracking with caregiver support. — `health`, `tracking`, `wellness`, `remote`
 - [CareJobs.Now](https://github.com/yumaheymans/carejobs-mcp) `remote` — Free read-only remote MCP server for US healthcare jobs, with search of open jobs read daily from hospital career sites, job details and posted pay by kind of job. — `health`, `jobs`, `careers`, `pay`
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) ✅ `remote` — Hosted read-only Streamable HTTP MCP server at https://healthvietnam.com/mcp (no auth or API key required) providing 8-language medical reference search, 2-level clinical knowledge graph, and 13 WHO Asia-Pacific clinical calculators, alongside 5 SKILL.md agent skills and 16 web calculators. — `health`, `medical`, `clinical-calculators`, `nutrition`
 
 ### Marketing
 
@@ -256,6 +262,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 
 - [DarkMoon](https://github.com/ASCIT31/Dark-Moon) — Open-source autonomous AI penetration testing platform — 50 specialist agents orchestrated over MCP, shipping as both MCP host and server. — `security`, `pentesting`, `agents`, `docker`
 - [Ironheights](https://github.com/Frank-Masciopinto/ironheights) `stdio` — Local, rule-based pre-install scanner for agent skills and MCP configs; check_skill grades a skill A-F for prompt injection, credential reads, remote-exec installs and persistence, and tool_manifest_check flags MCP tool-description drift. — `security`, `agent-skills`, `scanner`, `supply-chain`
+- [ShipReady Metrics](https://github.com/persooninc/shipreadymetrics-mcp) ✅ `remote` — Hosted MCP server that scans AI-built and vibe-coded apps for security and vulnerability gaps and turns the results into one fix-first queue. Read-only; reads public repositories only. — `security`, `vulnerability`, `code-scanning`, `vibe-coding`
 
 ### Social
 
@@ -270,6 +277,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 
 - [Live Tennis API](https://github.com/livetennisapi/livetennisapi-mcp) `stdio` — Real-time tennis match state (score, server, three-valued break-point, retirement/walkover/completed) plus players, rankings, Elo, and fixtures. — `tennis`, `sports`, `real-time`, `data`
 - [ParlayAPI](https://github.com/JacobiusMakes/parlay-api-mcp) `stdio` — Sports odds, player props, public event discovery, and account usage; account data tools use each user's own API key and allowances, with free and paid API tiers. — `sports`, `odds`, `player-props`
+- [SportsDataHQ](https://github.com/sports-data-hq/sports-data-mcp-server) `remote` — Hosted MCP server for NHL, NFL, NBA, MLB, soccer, tennis, golf, UFC and cricket: schedules, play-by-play, stats and ratings, with OAuth sign-in and free monthly credits. — `sports`, `stats`, `play-by-play`, `remote`
 
 ### Web
 
