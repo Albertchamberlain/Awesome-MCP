@@ -916,3 +916,13 @@ entries:
     transport: [remote]
     official: false
     tags: [documents, invoices, pdf, calculators, x402]
+
+  - id: liliphant
+    name: Liliphant
+    kind: server
+    category: productivity
+    url: https://github.com/walkover-mcp/liliphant
+    description: Hosted MCP server for Liliphant, which joins your meetings and remembers the work across all of them, with tools to list meetings and ask questions answered with quotes from them.
+    transport: [remote]
+    official: true
+    tags: [meetings, transcripts, knowledge, oauth]
