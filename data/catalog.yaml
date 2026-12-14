@@ -916,3 +916,22 @@ entries:
     transport: [remote]
     official: false
     tags: [documents, invoices, pdf, calculators, x402]
+
+  - id: embarko
+    name: Embarko
+    kind: server
+    category: productivity
+    url: https://github.com/walkover-mcp/embarko
+    description: Hosted MCP server for Embarko, a shared workspace to publish, use and improve anything built with AI, with tools to deploy an app or page to a live URL and to read, update or delete it.
+    transport: [remote]
+    official: true
+    tags: [hosting, deployment, workspace, oauth]
+
+
+
+
+
+
+
+
+
