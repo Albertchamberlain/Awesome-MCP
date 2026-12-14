@@ -19,6 +19,15 @@ categories:
     description: Libraries for building MCP servers and clients
 
 entries:
+  - id: awe
+    name: awe
+    kind: server
+    category: productivity
+    url: https://github.com/awehq/awe-mcp
+    description: Personal assistant MCP with memory, calendar, mail, files, reminders, and browser errands. Hosted Streamable HTTP with OAuth.
+    transport: [remote]
+    official: true
+    tags: [personal-assistant, memory, calendar, mail, files, browser, oauth, remote]
   - id: communicate-developer-docs
     name: Communicate Developer Docs MCP
     kind: server
