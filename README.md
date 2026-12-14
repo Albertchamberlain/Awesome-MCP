@@ -189,6 +189,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 ### Communication
 
 - [MeetStream](https://github.com/meetstream-ai/meetstream-mcp) `stdio`, `remote` — Send AI bots into Zoom, Google Meet and Microsoft Teams to record, transcribe and summarize meetings. — `meetings`, `transcription`, `zoom`, `google-meet`
+- [MSG91](https://github.com/walkover-mcp/msg91) ✅ `remote` — Hosted MCP server for MSG91, a cloud communication platform, with tools to search MSG91 API docs and call its SMS, WhatsApp, email, voice and OTP APIs from the connected account. — `sms`, `whatsapp`, `email`, `otp`
 - [Slack Server](https://github.com/modelcontextprotocol/servers-archived/tree/main/src/slack) ✅ `stdio` — Post messages and read channels in Slack workspaces. — `slack`, `chat`
 
 ### Data
