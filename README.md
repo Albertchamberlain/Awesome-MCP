@@ -235,6 +235,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 
 - [CareClinic Health Tracker](https://careclinic.io/careclinic-mcp/) `remote` — Remote MCP server for symptom, mood, medication, and wellness tracking with caregiver support. — `health`, `tracking`, `wellness`, `remote`
 - [CareJobs.Now](https://github.com/yumaheymans/carejobs-mcp) `remote` — Free read-only remote MCP server for US healthcare jobs, with search of open jobs read daily from hospital career sites, job details and posted pay by kind of job. — `health`, `jobs`, `careers`, `pay`
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) ✅ `remote` — Hosted read-only Streamable HTTP MCP server at https://healthvietnam.com/mcp (no auth or API key required) providing 8-language medical reference search, 2-level clinical knowledge graph, and 13 WHO Asia-Pacific clinical calculators, alongside 5 SKILL.md agent skills and 16 web calculators. — `health`, `medical`, `clinical-calculators`, `nutrition`
 
 ### Marketing
 

@@ -926,3 +926,13 @@ entries:
     transport: [remote]
     official: false
     tags: [documents, invoices, pdf, calculators, x402]
+
+  - id: health-vietnam
+    name: Health Vietnam
+    kind: server
+    category: health
+    url: https://github.com/healthvietnam/healthvietnam.com
+    description: Hosted read-only Streamable HTTP MCP server at https://healthvietnam.com/mcp (no auth or API key required) providing 8-language medical reference search, 2-level clinical knowledge graph, and 13 WHO Asia-Pacific clinical calculators, alongside 5 SKILL.md agent skills and 16 web calculators.
+    transport: [remote]
+    official: true
+    tags: [health, medical, clinical-calculators, nutrition, multilingual, read-only]
