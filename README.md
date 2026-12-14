@@ -242,6 +242,10 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 - [NotFair](https://github.com/nowork-studio/NotFair) `stdio` — Open-source Claude Code skills for SEO, GEO, and paid ads — connects to Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP for live account data. — `seo`, `google-ads`, `meta-ads`, `marketing`
 - [Pipeyield](https://pipeyield.com/claude?utm_source=directory&utm_content=albertchamberlain) `remote` — Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews your Google Ads search terms and shows the spend on searches it suggests excluding. Hosted MCP server. Requires Pipeyield sign-in. — `google-ads`, `ppc`, `marketing`, `search-terms`
 
+### Media
+
+- [OpenClips MCP](https://openclips.ai/mcp/) ✅ `remote` — Official hosted server for OpenClips that generates AI videos, images and ads from a product link or photo, with the exact credit cost shown before each render. — `video`, `image-generation`, `marketing`, `media`
+
 ### Media Creation
 
 - [GrooveSheet](https://github.com/groovesheet/groovesheet-mcp) ✅ `remote` — Hosted Streamable HTTP MCP for sheet music, MIDI and isolated stems of songs; search GrooveSheet's library of AI transcriptions and get score, PDF and Guitar Pro links. The public endpoint needs no auth and has 3 read-only tools, the account endpoint uses OAuth 2.1 and has 8 tools. — `music`, `sheet-music`, `midi`, `stems`

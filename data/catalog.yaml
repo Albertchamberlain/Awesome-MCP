@@ -936,3 +936,12 @@ entries:
     transport: [remote]
     official: true
     tags: [health, medical, clinical-calculators, nutrition, multilingual, read-only]
+  - id: openclips-mcp
+    name: OpenClips MCP
+    kind: server
+    category: media
+    url: https://openclips.ai/mcp/
+    description: Official hosted server for OpenClips that generates AI videos, images and ads from a product link or photo, with the exact credit cost shown before each render.
+    transport: [remote]
+    official: true
+    tags: [video, image-generation, marketing, media]
