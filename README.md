@@ -227,6 +227,10 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 - [threenative-sculpt-mcp](https://github.com/ThreeNativeHQ/threenative-sculpt-mcp) `stdio` — Local stdio MCP server with twelve fail-closed tools that turn a reference image into user-owned procedural Three.js source; it validates plans, specs and capture comparisons and never generates source or launches a browser. — `threejs`, `3d`, `sculpting`, `procedural`
 - [usb-rea](https://github.com/emirmrkaljevic/usb-rea) `stdio` — Local stdio MCP server and CLI that infers a USB device protocol from a vendor-app capture and writes a pyusb driver, with packet-level evidence. — `usb`, `reverse-engineering`, `drivers`, `hardware`
 
+### Finance
+
+- [Creditable Research](https://github.com/FlicLabs/creditable-mcp) `stdio` — Search investor pitch routes, deck requirements and startup credit programs offline using a dated snapshot. — `fundraising`, `startup-credits`, `investors`
+
 ### Health
 
 - [CareClinic Health Tracker](https://careclinic.io/careclinic-mcp/) `remote` — Remote MCP server for symptom, mood, medication, and wellness tracking with caregiver support. — `health`, `tracking`, `wellness`, `remote`
