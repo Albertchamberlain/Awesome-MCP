@@ -916,3 +916,21 @@ entries:
     transport: [remote]
     official: false
     tags: [documents, invoices, pdf, calculators, x402]
+
+  - id: viasocket
+    name: viaSocket
+    kind: server
+    category: developer-tools
+    url: https://github.com/walkover-mcp/viasocket
+    description: Hosted MCP server for viaSocket, infrastructure for building apps and AI agents, with tools to search its docs, APIs and SDKs and to run authenticated actions across 2,300+ apps.
+    transport: [remote]
+    official: true
+    tags: [integrations, automation, api
+
+
+
+
+
+
+
+
