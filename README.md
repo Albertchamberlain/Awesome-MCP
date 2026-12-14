@@ -226,6 +226,8 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 - [Technical SEO & llms.txt AI Auditor](https://craftcamp1.github.io/apify-mcp-servers/servers/seo-llms-auditor.html) `remote`, `stdio` — Hosted read-only Streamable HTTP MCP server on Apify for technical SEO page audits, recursive XML/gzip sitemap extraction, robots.txt AI crawler checks (GPTBot, ClaudeBot, PerplexityBot), and llms.txt validation. Apify OAuth or Bearer token ($5/mo free credit, pay-per-event above). — `seo`, `llms-txt`, `sitemaps`, `remote`
 - [threenative-sculpt-mcp](https://github.com/ThreeNativeHQ/threenative-sculpt-mcp) `stdio` — Local stdio MCP server with twelve fail-closed tools that turn a reference image into user-owned procedural Three.js source; it validates plans, specs and capture comparisons and never generates source or launches a browser. — `threejs`, `3d`, `sculpting`, `procedural`
 - [usb-rea](https://github.com/emirmrkaljevic/usb-rea) `stdio` — Local stdio MCP server and CLI that infers a USB device protocol from a vendor-app capture and writes a pyusb driver, with packet-level evidence. — `usb`, `reverse-engineering`, `drivers`, `hardware`
+- [viaSocket](https://github.com/walkover-mcp/viasocket) ✅ `remote` — Hosted MCP server for viaSocket, infrastructure for building apps and AI agents, with tools to search its docs, APIs and SDKs and to run authenticated actions across 2,300+ apps. — `integrations`, `automation`, `api`, `oauth`
+
 
 ### Health
 
