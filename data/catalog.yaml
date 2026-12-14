@@ -916,3 +916,13 @@ entries:
     transport: [remote]
     official: false
     tags: [documents, invoices, pdf, calculators, x402]
+
+  - id: msg91
+    name: MSG91
+    kind: server
+    category: communication
+    url: https://github.com/walkover-mcp/msg91
+    description: Hosted MCP server for MSG91, a cloud communication platform, with tools to search MSG91 API docs and call its SMS, WhatsApp, email, voice and OTP APIs from the connected account.
+    transport: [remote]
+    official: true
+    tags: [sms, whatsapp, email, otp, oauth]
