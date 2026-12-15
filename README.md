@@ -240,6 +240,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 
 ### Marketing
 
+- [Adspy](https://www.adspy.sh) `remote` — Adspy (adspy.sh) is a hosted MCP server for ad research. Search brands' public Meta and Google ads (TikTok and Pinterest ads in some regions) and their organic TikTok, YouTube and Instagram posts, with counts and dates. It does not show spend or ROAS. Requires a paid plan from $19 a month (3-day trial, card required). — `ads`, `ad-research`, `meta-ads`, `creative-research`
 - [NotFair](https://github.com/nowork-studio/NotFair) `stdio` — Open-source Claude Code skills for SEO, GEO, and paid ads — connects to Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP for live account data. — `seo`, `google-ads`, `meta-ads`, `marketing`
 - [Pipeyield](https://pipeyield.com/claude?utm_source=directory&utm_content=albertchamberlain) `remote` — Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews your Google Ads search terms and shows the spend on searches it suggests excluding. Hosted MCP server. Requires Pipeyield sign-in. — `google-ads`, `ppc`, `marketing`, `search-terms`
 

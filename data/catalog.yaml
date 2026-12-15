@@ -956,3 +956,13 @@ entries:
     transport: [remote]
     official: true
     tags: [calculators, math, finance, unit-conversion]
+
+  - id: adspy
+    name: Adspy
+    kind: server
+    category: marketing
+    url: https://www.adspy.sh
+    description: Adspy (adspy.sh) is a hosted MCP server for ad research. Search brands' public Meta and Google ads (TikTok and Pinterest ads in some regions) and their organic TikTok, YouTube and Instagram posts, with counts and dates. It does not show spend or ROAS. Requires a paid plan from $19 a month (3-day trial, card required).
+    transport: [remote]
+    official: false
+    tags: [ads, ad-research, meta-ads, creative-research]
