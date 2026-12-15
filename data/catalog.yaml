@@ -956,3 +956,13 @@ entries:
     transport: [remote]
     official: true
     tags: [calculators, math, finance, unit-conversion]
+
+  - id: seobyagents
+    name: SeoByAgents
+    kind: server
+    category: marketing
+    url: https://seobyagents.com/docs
+    description: Hosted keyword, SERP, backlink and AI-visibility research for agents with OAuth or API key authentication and paid data credits.
+    transport: [remote]
+    official: true
+    tags: [seo, marketing, analytics]
