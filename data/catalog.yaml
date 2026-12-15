@@ -169,6 +169,16 @@ entries:
     official: false
     tags: [testing, automation, web, mobile, android, ios, typescript]
 
+  - id: moltskin-browser
+    name: Moltskin Browser
+    kind: server
+    category: browser
+    url: https://github.com/yushui2022/Moltskin-Browser
+    description: Operate isolated local Chromium profiles to inspect pages and test multi-user workflows.
+    transport: [stdio]
+    official: false
+    tags: [browser, chromium, automation, testing]
+
   - id: sqlite
     name: SQLite Server
     kind: server
