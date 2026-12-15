@@ -231,6 +231,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 
 - [AutoCat Solana Token Scanner](https://github.com/ij8055563-wq/Autocat-mec) `stdio` — Scans a Solana token's price, authorities, holders and RugCheck risk, and decodes 50 common Solana errors. — `solana`, `crypto`, `token-safety`, `read-only`
 - [Creditable Research](https://github.com/FlicLabs/creditable-mcp) `stdio` — Search investor pitch routes, deck requirements and startup credit programs offline using a dated snapshot. — `fundraising`, `startup-credits`, `investors`
+- [Warden MCP](https://github.com/warden-protocol/warden-mcp) ✅ `remote` — Official remote MCP server for Warden Token Terminal on Base, BNB Chain, Robinhood Chain, Arc and Solana. Market data and quotes need no sign-in. Swaps are signed by the wallet owner, or run inside an expiring session with daily and per-trade caps. — `crypto`, `trading`, `defi`, `onchain`
 
 ### Health
 

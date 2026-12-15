@@ -956,3 +956,13 @@ entries:
     transport: [remote]
     official: true
     tags: [calculators, math, finance, unit-conversion]
+
+  - id: warden-mcp
+    name: Warden MCP
+    kind: server
+    category: finance
+    url: https://github.com/warden-protocol/warden-mcp
+    description: Official remote MCP server for Warden Token Terminal on Base, BNB Chain, Robinhood Chain, Arc and Solana. Market data and quotes need no sign-in. Swaps are signed by the wallet owner, or run inside an expiring session with daily and per-trade caps.
+    transport: [remote]
+    official: true
+    tags: [crypto, trading, defi, onchain, oauth]
