@@ -937,6 +937,26 @@ entries:
     official: true
     tags: [health, medical, clinical-calculators, nutrition, multilingual, read-only]
 
+  - id: autocat-solana-scanner
+    name: AutoCat Solana Token Scanner
+    kind: server
+    category: finance
+    url: https://github.com/ij8055563-wq/Autocat-mec
+    description: Scans a Solana token's price, authorities, holders and RugCheck risk, and decodes 50 common Solana errors.
+    transport: [stdio]
+    official: false
+    tags: [solana, crypto, token-safety, read-only]
+
+  - id: calculatorlib
+    name: CalculatorLib
+    kind: server
+    category: productivity
+    url: https://calculatorlib.com/mcp/docs
+    description: Hosted Streamable HTTP server with read-only tools to search and run 8,000+ calculators (finance, tax, health, math), convert units across 67 categories and solve math step by step; no account or API key required.
+    transport: [remote]
+    official: true
+    tags: [calculators, math, finance, unit-conversion]
+
   - id: warden-mcp
     name: Warden MCP
     kind: server

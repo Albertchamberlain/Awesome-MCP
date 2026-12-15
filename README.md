@@ -229,6 +229,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 
 ### Finance
 
+- [AutoCat Solana Token Scanner](https://github.com/ij8055563-wq/Autocat-mec) `stdio` — Scans a Solana token's price, authorities, holders and RugCheck risk, and decodes 50 common Solana errors. — `solana`, `crypto`, `token-safety`, `read-only`
 - [Creditable Research](https://github.com/FlicLabs/creditable-mcp) `stdio` — Search investor pitch routes, deck requirements and startup credit programs offline using a dated snapshot. — `fundraising`, `startup-credits`, `investors`
 - [Warden MCP](https://github.com/warden-protocol/warden-mcp) ✅ `remote` — Official remote MCP server for Warden Token Terminal on Base, BNB Chain, Robinhood Chain, Arc and Solana. Market data and quotes need no sign-in. Swaps are signed by the wallet owner, or run inside an expiring session with daily and per-trade caps. — `crypto`, `trading`, `defi`, `onchain`
 
@@ -252,6 +253,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 ### Productivity
 
 - [All AI Data API](https://github.com/aifusionone/allai-mcp) `remote` — Hosted remote MCP server and REST API from All AI LLC for invoice and quote PDFs, template fill, fillable PDF and Word business documents, and calculators. 3 free trial calls a day, then one-time prepaid credit packs from $0.99 (no subscription) or per-call USDC on Base via x402. — `documents`, `invoices`, `pdf`, `calculators`
+- [CalculatorLib](https://calculatorlib.com/mcp/docs) ✅ `remote` — Hosted Streamable HTTP server with read-only tools to search and run 8,000+ calculators (finance, tax, health, math), convert units across 67 categories and solve math step by step; no account or API key required. — `calculators`, `math`, `finance`, `unit-conversion`
 - [forms.](https://github.com/benjammartin/formsdot-mcp) `remote` — Hosted Streamable HTTP MCP (https://app.formsdot.com/mcp, no auth) that fills official U.S. government PDFs such as W-9, W-4, 1040, DS-82, SS-4, W-7 and AR-11 from a chat and returns a private review link; preview free, $4.90 per downloaded form. — `forms`, `pdf`, `irs`, `uscis`
 - [Google Drive Server](https://github.com/modelcontextprotocol/servers-archived/tree/main/src/gdrive) ✅ `stdio` — List, read, and search files in Google Drive. — `google`, `files`
 - [Orbit by Noveum](https://orbit.noveum.ai/mcp) ✅ `remote` — Hosted Streamable HTTP MCP for issues, projects, sprints, docs and files with workspace-scoped OAuth. — `project-management`, `tasks`, `documents`, `oauth`
