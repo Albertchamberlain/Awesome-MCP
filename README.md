@@ -240,12 +240,14 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 
 ### Marketing
 
+- [Car Listing Check](https://github.com/TRW123123/car-listing-check-mcp) `remote` — Remote MCP server (no auth) that checks dealer vehicle listing text and metadata for completeness and returns a score with prioritised fixes; photo URLs are never fetched. — `automotive`, `listings`, `checklist`, `remote`
 - [NotFair](https://github.com/nowork-studio/NotFair) `stdio` — Open-source Claude Code skills for SEO, GEO, and paid ads — connects to Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP for live account data. — `seo`, `google-ads`, `meta-ads`, `marketing`
 - [Pipeyield](https://pipeyield.com/claude?utm_source=directory&utm_content=albertchamberlain) `remote` — Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews your Google Ads search terms and shows the spend on searches it suggests excluding. Hosted MCP server. Requires Pipeyield sign-in. — `google-ads`, `ppc`, `marketing`, `search-terms`
 
 ### Media Creation
 
 - [GrooveSheet](https://github.com/groovesheet/groovesheet-mcp) ✅ `remote` — Hosted Streamable HTTP MCP for sheet music, MIDI and isolated stems of songs; search GrooveSheet's library of AI transcriptions and get score, PDF and Guitar Pro links. The public endpoint needs no auth and has 3 read-only tools, the account endpoint uses OAuth 2.1 and has 8 tools. — `music`, `sheet-music`, `midi`, `stems`
+- [Headshot Photo Check](https://github.com/TRW123123/bewerbungsfoto-check-mcp) `remote` — Remote MCP server (no auth) that technically checks profile and job-application headshot photos (resolution, aspect ratio, brightness, contrast, sharpness) and returns a score, prioritised tips and crop recommendations; no face or identity judgements. — `image`, `photo`, `linkedin`, `xing`
 - [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) `stdio` — Local-first MCP toolkit for agent-authored video composition, editing, generation, and plan-based assembly. — `video`, `editing`, `composition`, `agents`
 - [threenative-asset-mcp](https://github.com/ThreeNativeHQ/threenative-asset-mcp) `stdio` — Local stdio MCP server to search, inspect and download game-ready 3D models, textures, HDRIs, animations and audio, and convert owned Unreal/Fab and Unity packs to GLB. Experimental. — `3d`, `game-assets`, `gltf`, `audio`
 
