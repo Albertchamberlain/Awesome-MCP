@@ -966,3 +966,23 @@ entries:
     transport: [remote]
     official: true
     tags: [finance, sec-filings, market-data, web-reading, pay-per-call]
+
+  - id: sendaro
+    name: Sendaro
+    kind: server
+    category: communication
+    url: https://sendaro.email/agents
+    description: Send transactional email and read message status, with a person approving every send; Pro plan required.
+    transport: [stdio, remote]
+    official: true
+    tags: [email, transactional-email]
+
+  - id: nordtally
+    name: Nordtally
+    kind: server
+    category: analytics
+    url: https://nordtally.com/docs/mcp
+    description: Read-only cookieless web analytics for assistants, listing sites and reading totals, time series and breakdowns; available on all plans.
+    transport: [remote]
+    official: true
+    tags: [analytics, web-analytics]

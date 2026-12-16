@@ -174,6 +174,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 ### Analytics
 
 - [LLM Pulse MCP Server](https://github.com/LLM-Pulse/llmpulse-mcp) `stdio`, `remote` — Access LLM Pulse brand visibility, citations, sentiment, share of voice, recommendations, tracked prompts, and AI traffic analytics. — `analytics`, `ai-visibility`, `brand-monitoring`
+- [Nordtally](https://nordtally.com/docs/mcp) ✅ `remote` — Read-only cookieless web analytics for assistants, listing sites and reading totals, time series and breakdowns; available on all plans. — `analytics`, `web-analytics`
 
 ### Browser
 
@@ -189,6 +190,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 ### Communication
 
 - [MeetStream](https://github.com/meetstream-ai/meetstream-mcp) `stdio`, `remote` — Send AI bots into Zoom, Google Meet and Microsoft Teams to record, transcribe and summarize meetings. — `meetings`, `transcription`, `zoom`, `google-meet`
+- [Sendaro](https://sendaro.email/agents) ✅ `stdio`, `remote` — Send transactional email and read message status, with a person approving every send; Pro plan required. — `email`, `transactional-email`
 - [Slack Server](https://github.com/modelcontextprotocol/servers-archived/tree/main/src/slack) ✅ `stdio` — Post messages and read channels in Slack workspaces. — `slack`, `chat`
 
 ### Data
