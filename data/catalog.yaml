@@ -867,6 +867,16 @@ entries:
     official: false
     tags: [social-data, research, request-planning, offline]
 
+  - id: celery-agent
+    name: Celery Agent
+    kind: server
+    category: data
+    url: https://github.com/celery-pub/celery-agent
+    description: Local server to check BNB Chain card game fees and inventories, find missing cards for fusion and prepare unsigned actions for a separate wallet such as Binance Agentic Wallet.
+    transport: [stdio]
+    official: false
+    tags: [bnb-chain, card-game, inventory, simulation, agent-id]
+
   - id: oursmeme
     name: OursMeme Perpetual DEX MCP
     kind: server
