@@ -966,3 +966,13 @@ entries:
     transport: [remote]
     official: true
     tags: [finance, sec-filings, market-data, web-reading, pay-per-call]
+
+  - id: axivault-mcp-toolkit
+    name: AxiVault Security & DeFi MCP
+    kind: server
+    category: security
+    url: https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit
+    description: "Zero-dependency local Cancun/Pectra EVM & EIP-7702 bytecode disassembler, offline MCP tool-poisoning scanner, and keyless OSV+EPSS CVE gate, paired with 17 Streamable HTTP x402 DeFi/BTCfi/ERC-8004 feeds at https://x402.0xyyf.com/mcp."
+    transport: [stdio, remote]
+    official: false
+    tags: [security, evm, defi, supply-chain, x402, read-only]
