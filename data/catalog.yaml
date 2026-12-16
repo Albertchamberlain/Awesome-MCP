@@ -957,6 +957,15 @@ entries:
     official: true
     tags: [calculators, math, finance, unit-conversion]
 
+  - id: zaptoll
+    name: ZapToll
+    kind: server
+    category: finance
+    url: https://zaptoll.com
+    description: Hosted pay-per-call server with 26 read-only tools for AI agents (web pages, stock and crypto prices, SEC filings, economic data and US property risk). $5 free starter credit.
+    transport: [remote]
+    official: true
+    tags: [finance, sec-filings, market-data, web-reading, pay-per-call]
   - id: keenable
     name: Keenable
     kind: server
