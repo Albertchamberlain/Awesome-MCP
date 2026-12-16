@@ -966,3 +966,13 @@ entries:
     transport: [remote]
     official: true
     tags: [finance, sec-filings, market-data, web-reading, pay-per-call]
+
+  - id: buddy
+    name: Buddy MCP Server
+    kind: server
+    category: developer-tools
+    url: https://buddy.works/docs/ai-agents/mcp
+    description: Official remote server for Buddy.Works with over 90 tools for pipelines and their runs, sandboxes, deployment targets, environments, artifacts, Git repositories, domains and variables; OAuth or personal access token, US/EU/Asia endpoints, tool set narrowed with ?tools=, and bdy mcp as a local stdio proxy. Needs a Buddy account.
+    transport: [remote, stdio]
+    official: true
+    tags: [pipelines, deployment, sandboxes, devops]
