@@ -687,6 +687,15 @@ entries:
     official: true
     tags: [security, vulnerability, code-scanning, vibe-coding, read-only]
 
+  - id: gizmoanalytics-mcp
+    name: gizmoanalytics-mcp
+    kind: server
+    category: analytics
+    url: https://github.com/sudomichael/gizmoanalytics-mcp
+    description: Cookieless web analytics for AI coding agents.
+    transport: [remote]
+    official: false
+
   - id: ironheights
     name: Ironheights
     kind: server
