@@ -499,6 +499,16 @@ entries:
     official: false
     tags: [social-media, marketing, publishing, scheduling]
 
+  - id: postgale
+    name: Postgale
+    kind: server
+    category: social-media
+    url: https://github.com/postgale/postgale-mcp
+    description: Lets AI agents publish and schedule posts to Instagram, Facebook Pages, Threads, TikTok, LinkedIn, Bluesky, Mastodon, Telegram and Discord, and send WhatsApp Business messages, with optional human approval.
+    transport: [remote]
+    official: true
+    tags: [social-media, publishing, scheduling, whatsapp]
+
   - id: zovo-mcp-servers
     name: Zovo MCP Servers
     kind: server

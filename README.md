@@ -275,6 +275,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 ### Social Media
 
 - [BulkPublish](https://github.com/azeemkafridi/bulkpublish-api) `remote` — Approval-first social content adaptation, scheduling, and publishing through a remote MCP server and API. — `social-media`, `marketing`, `publishing`, `scheduling`
+- [Postgale](https://github.com/postgale/postgale-mcp) ✅ `remote` — Lets AI agents publish and schedule posts to Instagram, Facebook Pages, Threads, TikTok, LinkedIn, Bluesky, Mastodon, Telegram and Discord, and send WhatsApp Business messages, with optional human approval. — `social-media`, `publishing`, `scheduling`, `whatsapp`
 
 ### Sports
 
