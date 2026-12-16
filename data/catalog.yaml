@@ -966,3 +966,13 @@ entries:
     transport: [remote]
     official: true
     tags: [finance, sec-filings, market-data, web-reading, pay-per-call]
+
+  - id: knovum
+    name: Knovum
+    kind: server
+    category: productivity
+    url: https://github.com/madebyzan/knovum
+    description: Loopback-only MCP server built into a local-first desktop knowledge workspace for macOS and Windows, searching notes, PDFs, images, audio and video indexed on the machine and returning passages whose citation ids resolve to a page, paragraph or audio timestamp.
+    transport: [remote]
+    official: false
+    tags: [knowledge-base, local-first, citations, transcription, ocr]
