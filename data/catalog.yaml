@@ -976,3 +976,13 @@ entries:
     transport: [remote]
     official: true
     tags: [finance, sec-filings, market-data, web-reading, pay-per-call]
+
+  - id: inbox-esim
+    name: Inbox eSIM
+    kind: server
+    category: commerce
+    url: https://inboxesim.com/mcp-docs
+    description: Hosted Streamable HTTP server (https://inboxesim.com/mcp, no sign-in) to compare dated travel eSIM prices across 100+ brands, find data plans for about 200 destinations, check a phone's eSIM support and get a payment link for an eSIM; the QR code is emailed after the customer pays.
+    transport: [remote]
+    official: true
+    tags: [esim, travel, mobile-data, price-comparison]
