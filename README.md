@@ -266,6 +266,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 
 ### Security
 
+- [AxiVault Security & DeFi MCP](https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit) `stdio`, `remote` — Zero-dependency local Cancun/Pectra EVM & EIP-7702 bytecode disassembler, offline MCP tool-poisoning scanner, and keyless OSV+EPSS CVE gate, paired with 17 Streamable HTTP x402 DeFi/BTCfi/ERC-8004 feeds at https://x402.0xyyf.com/mcp. — `security`, `evm`, `defi`, `supply-chain`
 - [DarkMoon](https://github.com/ASCIT31/Dark-Moon) — Open-source autonomous AI penetration testing platform — 50 specialist agents orchestrated over MCP, shipping as both MCP host and server. — `security`, `pentesting`, `agents`, `docker`
 - [Ironheights](https://github.com/Frank-Masciopinto/ironheights) `stdio` — Local, rule-based pre-install scanner for agent skills and MCP configs; check_skill grades a skill A-F for prompt injection, credential reads, remote-exec installs and persistence, and tool_manifest_check flags MCP tool-description drift. — `security`, `agent-skills`, `scanner`, `supply-chain`
 - [ShipReady Metrics](https://github.com/persooninc/shipreadymetrics-mcp) ✅ `remote` — Hosted MCP server that scans AI-built and vibe-coded apps for security and vulnerability gaps and turns the results into one fix-first queue. Read-only; reads public repositories only. — `security`, `vulnerability`, `code-scanning`, `vibe-coding`
