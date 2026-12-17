@@ -229,7 +229,6 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 
 ### Finance
 
-- [AutoCat Solana Token Scanner](https://github.com/ij8055563-wq/Autocat-mec) `stdio` — Scans a Solana token's price, authorities, holders and RugCheck risk, and decodes 50 common Solana errors. — `solana`, `crypto`, `token-safety`, `read-only`
 - [Creditable Research](https://github.com/FlicLabs/creditable-mcp) `stdio` — Search investor pitch routes, deck requirements and startup credit programs offline using a dated snapshot. — `fundraising`, `startup-credits`, `investors`
 - [ZapToll](https://zaptoll.com) ✅ `remote` — Hosted pay-per-call server with 26 read-only tools for AI agents (web pages, stock and crypto prices, SEC filings, economic data and US property risk). $5 free starter credit. — `finance`, `sec-filings`, `market-data`, `web-reading`
 
