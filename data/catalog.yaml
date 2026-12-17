@@ -996,3 +996,13 @@ entries:
     transport: [remote]
     official: true
     tags: [finance, sec-filings, market-data, web-reading, pay-per-call]
+
+  - id: points-and-stays
+    name: Points & Stays
+    kind: server
+    category: data
+    url: https://github.com/DPWonder/pointsandstays-mcp
+    description: Hosted read-only Streamable HTTP server with 6 tools for daily-verified CC BY 4.0 travel fine-print data (credit card transfer bonuses, US airline bag & DOT refund rules, hotel resort-fee waivers, Q1 2027 resort rates, and Mexico/Caribbean tourist taxes & all-inclusive true-cost math).
+    transport: [remote]
+    official: true
+    tags: [travel, open-data, read-only, remote, calculators]
