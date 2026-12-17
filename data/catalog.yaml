@@ -559,6 +559,16 @@ entries:
     official: false
     tags: [video, editing, composition, agents]
 
+  - id: agnost-ai
+    name: Agnost AI MCP Server
+    kind: server
+    category: analytics
+    url: https://docs.agnost.ai/agnost-mcp-server
+    description: Query Agnost AI agent conversations, tool calls, patterns and eval results, and make changes in the account. It can create organizations and projects, create, update and delete patterns, manage datasets, create, test and activate evaluators and their alerts, and run experiments.
+    transport: [remote]
+    official: true
+    tags: [analytics, observability, evals, ai-agents]
+
   - id: llm-pulse
     name: LLM Pulse MCP Server
     kind: server
