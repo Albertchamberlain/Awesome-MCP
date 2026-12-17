@@ -173,6 +173,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 
 ### Analytics
 
+- [Apex Platform Genome Radar](https://github.com/pjrpjr/apex-platform-genome-radar) `stdio`, `remote` — Pure external reverse-engineering radar across Top 116 Agent-Native platforms & YC25/26 standouts: S/A/B launches, X launch video hooks, and monotonic diff_feed. — `analytics`, `market-intelligence`, `x402`, `python`
 - [LLM Pulse MCP Server](https://github.com/LLM-Pulse/llmpulse-mcp) `stdio`, `remote` — Access LLM Pulse brand visibility, citations, sentiment, share of voice, recommendations, tracked prompts, and AI traffic analytics. — `analytics`, `ai-visibility`, `brand-monitoring`
 
 ### Browser
