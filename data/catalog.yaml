@@ -996,3 +996,13 @@ entries:
     transport: [remote]
     official: true
     tags: [finance, sec-filings, market-data, web-reading, pay-per-call]
+
+  - id: anyshare
+    name: AnyShare
+    kind: server
+    category: productivity
+    url: https://anyshare.ai
+    description: Hosted Streamable HTTP server that turns a file, folder or zip into a shareable page and returns the link; no account or API key required.
+    transport: [remote]
+    official: false
+    tags: [file-sharing, publishing, hosting, productivity]
