@@ -976,6 +976,16 @@ entries:
     official: true
     tags: [calculators, math, finance, unit-conversion]
 
+  - id: aidrivelab-ai-news-mcp
+    name: AIDriveLab AI News MCP
+    kind: server
+    category: news
+    url: https://github.com/aidrivelab/ai-news-mcp
+    description: "Hosted Streamable HTTP MCP for AI industry news, with tools for latest headlines, keyword search, hot topics, story detail, and daily/weekly/monthly digests, plus article pictures; no auth required, MIT-licensed."
+    transport: [remote]
+    official: false
+    tags: [news, ai-industry, hosted, streamable-http]
+
   - id: zaptoll
     name: ZapToll
     kind: server

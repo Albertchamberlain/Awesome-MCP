@@ -250,6 +250,10 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 - [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) `stdio` — Local-first MCP toolkit for agent-authored video composition, editing, generation, and plan-based assembly. — `video`, `editing`, `composition`, `agents`
 - [threenative-asset-mcp](https://github.com/ThreeNativeHQ/threenative-asset-mcp) `stdio` — Local stdio MCP server to search, inspect and download game-ready 3D models, textures, HDRIs, animations and audio, and convert owned Unreal/Fab and Unity packs to GLB. Experimental. — `3d`, `game-assets`, `gltf`, `audio`
 
+### News
+
+- [AIDriveLab AI News MCP](https://github.com/aidrivelab/ai-news-mcp) `remote` — Hosted Streamable HTTP MCP for AI industry news, with tools for latest headlines, keyword search, hot topics, story detail, and daily/weekly/monthly digests, plus article pictures; no auth required, MIT-licensed. — `news`, `ai-industry`, `hosted`, `streamable-http`
+
 ### Productivity
 
 - [All AI Data API](https://github.com/aifusionone/allai-mcp) `remote` — Hosted remote MCP server and REST API from All AI LLC for invoice and quote PDFs, template fill, fillable PDF and Word business documents, and calculators. 3 free trial calls a day, then one-time prepaid credit packs from $0.99 (no subscription) or per-call USDC on Base via x402. — `documents`, `invoices`, `pdf`, `calculators`
