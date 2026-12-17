@@ -173,6 +173,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 
 ### Analytics
 
+- [Agnost AI MCP Server](https://docs.agnost.ai/agnost-mcp-server) ✅ `remote` — Query Agnost AI agent conversations, tool calls, patterns and eval results, and make changes in the account. It can create organizations and projects, create, update and delete patterns, manage datasets, create, test and activate evaluators and their alerts, and run experiments. — `analytics`, `observability`, `evals`, `ai-agents`
 - [LLM Pulse MCP Server](https://github.com/LLM-Pulse/llmpulse-mcp) `stdio`, `remote` — Access LLM Pulse brand visibility, citations, sentiment, share of voice, recommendations, tracked prompts, and AI traffic analytics. — `analytics`, `ai-visibility`, `brand-monitoring`
 
 ### Browser
@@ -194,10 +195,11 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 ### Data
 
 - [AlphaSift](https://github.com/ZhuLinsen/alphasift) `stdio` — Local STDIO MCP server with 14 read-only tools and 4 resources for multi-market quantitative stock screening, walk-forward K-line pattern replay, and paper track-record evaluation across 7 equity markets; no brokerage or order-execution tools. — `finance`, `quant`, `screening`, `equities`
+- [Celery Agent](https://github.com/celery-pub/celery-agent) `stdio` — Local server to check BNB Chain card game fees and inventories, find missing cards for fusion and prepare unsigned actions for a separate wallet such as Binance Agentic Wallet. — `bnb-chain`, `card-game`, `inventory`, `simulation`
 - [CompanyScope](https://github.com/Stewyboy1990/companyscope-mcp) `stdio`, `remote` — Company intelligence from 12 free public sources — full company profiles via a single tool call. — `companies`, `data`, `research`
 - [doc2md-lite](https://github.com/tidybytetools/doc2md-lite) `stdio` — Local MCP server and CLI that turns PDFs and saved web pages into clean Markdown, keeping tables as real Markdown tables. No API key. Files stay on your computer. — `markdown`, `pdf`, `documents`, `local`
 - [Domain Contact & Tech Stack Enricher](https://craftcamp1.github.io/apify-mcp-servers/servers/domain-contact-tech-enricher.html) `remote`, `stdio` — Hosted read-only Streamable HTTP MCP server on Apify for pure-HTTP domain enrichment that extracts emails, phones, socials, DNS MX/SPF/DMARC deliverability hygiene, and 70+ website tech-stack signatures. Apify OAuth or Bearer token ($5/mo free credit, pay-per-event above). — `enrichment`, `dns`, `dmarc`, `tech-stack`
-- [EU & Nordic Open Data](https://github.com/itulo/eu-nordic-open-data-mcp) `stdio` — Local stdio server (npx -y eu-nordic-open-data-mcp) with 49 tools for live official EU and Nordic open data — EU sanctions, TED tenders, VIES VAT, GLEIF LEI, Finnish and Norwegian company registers, EU Safety Gate, ENISA EUVD, ECB, FMI, Fingrid and Digitraffic — with the data licence cited in every response; no API key except an optional free Fingrid key. — `open-data`, `government`, `companies`, `sanctions`
+- [EU & Nordic Open Data](https://github.com/itulo/eu-nordic-open-data-mcp) `stdio` — Local stdio server (npx -y eu-nordic-open-data-mcp) with 52 tools for live official EU, UK and Nordic open data — EU sanctions, TED and UK public procurement tenders, VIES VAT, GLEIF LEI, Finnish and Norwegian company registers, EU Safety Gate, ENISA EUVD, ECB, FMI, Fingrid and Digitraffic — with the data licence cited in every response; no API key except an optional free Fingrid key. — `open-data`, `government`, `companies`, `sanctions`
 - [EU C&I BESS Grid MCP](https://github.com/Linker-Technology-GmbH/eu-bess-grid-mcp) `remote` — Hosted read-only Streamable HTTP MCP and OpenAPI reference server for European commercial battery storage grid connection codes and 50 kWh–5 MWh engineering boundaries. — `energy`, `grid-compliance`, `europe`, `open-data`
 - [IP2Location.io](https://github.com/ip2location/mcp-ip2location-io) ✅ `stdio`, `remote` — Look up IPv4 and IPv6 geolocation, ASN and network details through the IP2Location.io API, with a local stdio server or a hosted endpoint. Proxy and threat fields depend on the API plan. — `ip-geolocation`, `asn`, `ip-lookup`, `network`
 - [Mobile App Store Intel](https://craftcamp1.github.io/apify-mcp-servers/servers/mobile-app-store-intel.html) `remote`, `stdio` — Hosted read-only Streamable HTTP MCP server on Apify for Apple App Store and Google Play keyword search, app profiles, star-filtered paginated user reviews, and country leaderboards. Apify OAuth or Bearer token ($5/mo free credit, pay-per-event above). — `app-store`, `google-play`, `aso`, `reviews`
@@ -230,7 +232,6 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 
 ### Finance
 
-- [AutoCat Solana Token Scanner](https://github.com/ij8055563-wq/Autocat-mec) `stdio` — Scans a Solana token's price, authorities, holders and RugCheck risk, and decodes 50 common Solana errors. — `solana`, `crypto`, `token-safety`, `read-only`
 - [Creditable Research](https://github.com/FlicLabs/creditable-mcp) `stdio` — Search investor pitch routes, deck requirements and startup credit programs offline using a dated snapshot. — `fundraising`, `startup-credits`, `investors`
 - [ZapToll](https://zaptoll.com) ✅ `remote` — Hosted pay-per-call server with 26 read-only tools for AI agents (web pages, stock and crypto prices, SEC filings, economic data and US property risk). $5 free starter credit. — `finance`, `sec-filings`, `market-data`, `web-reading`
 
