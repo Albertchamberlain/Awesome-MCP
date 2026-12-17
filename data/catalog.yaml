@@ -996,3 +996,13 @@ entries:
     transport: [remote]
     official: true
     tags: [finance, sec-filings, market-data, web-reading, pay-per-call]
+
+  - id: alfred-please
+    name: Alfred Please MCP Server
+    kind: server
+    category: productivity
+    url: https://alfredplease.app/guides/connect-saved-posts-to-claude-and-chatgpt-mcp
+    description: Search, read, and triage saved X threads, web articles, and spoken Instagram Reel transcripts from a personal vault via 5 Streamable HTTP Remote MCP tools.
+    transport: [remote]
+    official: true
+    tags: [bookmarks, memory, social-media, transcripts, remote]
