@@ -173,6 +173,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 
 ### Analytics
 
+- [Agnost AI MCP Server](https://docs.agnost.ai/agnost-mcp-server) ✅ `remote` — Query Agnost AI agent conversations, tool calls, patterns and eval results, and make changes in the account. It can create organizations and projects, create, update and delete patterns, manage datasets, create, test and activate evaluators and their alerts, and run experiments. — `analytics`, `observability`, `evals`, `ai-agents`
 - [LLM Pulse MCP Server](https://github.com/LLM-Pulse/llmpulse-mcp) `stdio`, `remote` — Access LLM Pulse brand visibility, citations, sentiment, share of voice, recommendations, tracked prompts, and AI traffic analytics. — `analytics`, `ai-visibility`, `brand-monitoring`
 
 ### Browser
