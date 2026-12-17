@@ -257,6 +257,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 
 ### Productivity
 
+- [Alfred Please MCP Server](https://alfredplease.app/guides/connect-saved-posts-to-claude-and-chatgpt-mcp) ✅ `remote` — Search, read, and triage saved X threads, web articles, and spoken Instagram Reel transcripts from a personal vault via 5 Streamable HTTP Remote MCP tools. — `bookmarks`, `memory`, `social-media`, `transcripts`
 - [All AI Data API](https://github.com/aifusionone/allai-mcp) `remote` — Hosted remote MCP server and REST API from All AI LLC for invoice and quote PDFs, template fill, fillable PDF and Word business documents, and calculators. 3 free trial calls a day, then one-time prepaid credit packs from $0.99 (no subscription) or per-call USDC on Base via x402. — `documents`, `invoices`, `pdf`, `calculators`
 - [CalculatorLib](https://calculatorlib.com/mcp/docs) ✅ `remote` — Hosted Streamable HTTP server with read-only tools to search and run 8,000+ calculators (finance, tax, health, math), convert units across 67 categories and solve math step by step; no account or API key required. — `calculators`, `math`, `finance`, `unit-conversion`
 - [forms.](https://github.com/benjammartin/formsdot-mcp) `remote` — Hosted Streamable HTTP MCP (https://app.formsdot.com/mcp, no auth) that fills official U.S. government PDFs such as W-9, W-4, 1040, DS-82, SS-4, W-7 and AR-11 from a chat and returns a private review link; preview free, $4.90 per downloaded form. — `forms`, `pdf`, `irs`, `uscis`
