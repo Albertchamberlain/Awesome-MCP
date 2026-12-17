@@ -996,3 +996,13 @@ entries:
     transport: [remote]
     official: true
     tags: [finance, sec-filings, market-data, web-reading, pay-per-call]
+
+  - id: testmu-embody
+    name: TestMu Embody
+    kind: server
+    category: developer-tools
+    url: https://github.com/LambdaTest/embody
+    description: Hosted server that leases machines to AI agents by the minute (real iPhones, real Android phones, Android emulators, iOS Simulators, macOS VMs, Linux desktops and a cloud Chrome over CDP) so they can see the screen, tap, type, run commands and read device logs. OAuth sign-in; free plan with 500 credits.
+    transport: [remote]
+    official: true
+    tags: [devices, mobile, android, ios, macos, linux, computer-use, remote]
