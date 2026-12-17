@@ -224,6 +224,7 @@ Fill out the [catalog PR template](.github/PULL_REQUEST_TEMPLATE.md) with authen
 
 - [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) — official reference servers
 - [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) — large community list
+- [open-lists/awesome-mcp-servers](https://github.com/open-lists/awesome-mcp-servers) — open-source servers grouped by what they give an AI client access to
 - [MCP Registry](https://registry.modelcontextprotocol.io) — official MCP registry
 
 ---
