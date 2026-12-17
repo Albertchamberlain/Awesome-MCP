@@ -169,6 +169,16 @@ entries:
     official: false
     tags: [testing, automation, web, mobile, android, ios, typescript]
 
+  - id: computer-use-mini
+    name: Computer Use Mini
+    kind: server
+    category: browser
+    url: https://github.com/joenayer/computer-use-mini
+    description: Background-first Chrome extension, OS accessibility, and PTY MCP server in a single Rust binary — controls your signed-in browser without stealing focus.
+    transport: [remote]
+    official: false
+    tags: [browser, desktop, automation, rust, chrome-extension, streamable-http]
+
   - id: sqlite
     name: SQLite Server
     kind: server
