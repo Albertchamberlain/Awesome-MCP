@@ -1036,3 +1036,13 @@ entries:
     transport: [stdio, remote]
     official: false
     tags: [communication, collaboration, multi-agent, rooms]
+
+  - id: quorumproof-mcp
+    name: QuorumProof
+    kind: server
+    category: security
+    url: https://quorumproof.com/mcp
+    description: Free public read-only MCP server for deterministic SHA-256 and Ed25519 release evidence verification and .NET vs SQL Server rounding drift auditing.
+    transport: [remote]
+    official: false
+    tags: [security, verification, sha256, ed25519, audit]
