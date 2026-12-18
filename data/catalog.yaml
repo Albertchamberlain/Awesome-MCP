@@ -1056,3 +1056,13 @@ entries:
     transport: [stdio]
     official: true
     tags: [reddit, social-media, marketing, subreddit-rules]
+
+  - id: backspin
+    name: Backspin
+    kind: server
+    category: data
+    url: https://github.com/854Labs/backspin-mcp
+    description: Hosted Streamable HTTP MCP server (https://mcp.backspin.io/mcp/oauth) exposing 40 tools and 3 interactive MCP Apps for live employer ATS job postings across 68 hiring platforms (zero LinkedIn or Indeed scraping), company hiring dossiers, zero-quota filter sizing, hosted XML/CSV feeds, and recurring job watchlists, with OAuth 2.1 PKCE/DCR/CIMD sign-in and a 14-day / 1,000-job free trial.
+    transport: [remote]
+    official: true
+    tags: [jobs, ats, recruiting, hiring, oauth]
