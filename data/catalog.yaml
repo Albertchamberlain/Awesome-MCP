@@ -907,6 +907,16 @@ entries:
     official: true
     tags: [defi, crypto, trading, perpetuals, bnb-chain]
 
+  - id: recall-kitchen
+    name: Recall Kitchen
+    kind: server
+    category: data
+    url: https://github.com/Recall-Kitchen/rk-mcp
+    description: "Hosted Streamable HTTP MCP server at https://app.recallkitchen.com/mcp for searching public food, product and vehicle recall notices from government sources (CPSC, FDA, USDA, NHTSA, Health Canada) by keyword, UPC, or make and model; free API key, a few free anonymous searches per IP, or x402 pay-per-call. Results can be incomplete, and the official notice controls."
+    transport: [remote]
+    official: true
+    tags: [recalls, food-safety, consumer-safety, open-data, remote]
+
   - id: groovesheet
     name: GrooveSheet
     kind: server
