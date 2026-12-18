@@ -161,6 +161,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 
 ### AI
 
+- [ClickHouse Loom](https://github.com/ClickHouse/loom) ✅ `remote` — Self-hosted, Apache-2.0 MCP server for shared coding-agent memory linked to code, where lessons follow renamed symbols and are flagged when the code changes, plus a code index, document search and decision records, stored in your own ClickHouse. — `memory`, `coding-agents`, `code-index`, `self-hosted`
 - [ContextStream](https://github.com/contextstream/mcp-server) `stdio`, `remote` — Persistent memory, semantic search, and shared project context for AI agents with traceable sources and scoped access. — `memory`, `knowledge`, `context`, `rust`
 - [Free LLM API Hub MCP](https://github.com/pacocartones/free-llm-api-hub/tree/main/packages/mcp) `stdio` — Look up free LLM API providers, limits and OpenAI client configs from a dated dataset. — `llm`, `api`, `free-tier`
 - [Hyperconsciousness](https://github.com/louis030195/hyperconsciousness) `stdio` — Developer-alpha encrypted knowledge store with MCP search and retrieval through scoped, expiring grants. — `memory`, `knowledge`, `encryption`

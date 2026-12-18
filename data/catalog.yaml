@@ -99,6 +99,16 @@ entries:
     official: true
     tags: [memory, context, recall, screen, audio]
 
+  - id: clickhouse-loom
+    name: ClickHouse Loom
+    kind: server
+    category: ai
+    url: https://github.com/ClickHouse/loom
+    description: Self-hosted, Apache-2.0 MCP server for shared coding-agent memory linked to code, where lessons follow renamed symbols and are flagged when the code changes, plus a code index, document search and decision records, stored in your own ClickHouse.
+    transport: [remote]
+    official: true
+    tags: [memory, coding-agents, code-index, self-hosted, clickhouse]
+
   - id: github-mcp-server
     name: GitHub MCP Server
     kind: server
