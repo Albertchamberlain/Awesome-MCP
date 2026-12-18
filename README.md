@@ -161,10 +161,11 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 
 ### AI
 
+- [ClickHouse Loom](https://github.com/ClickHouse/loom) ✅ `remote` — Self-hosted, Apache-2.0 MCP server for shared coding-agent memory linked to code, where lessons follow renamed symbols and are flagged when the code changes, plus a code index, document search and decision records, stored in your own ClickHouse. — `memory`, `coding-agents`, `code-index`, `self-hosted`
 - [ContextStream](https://github.com/contextstream/mcp-server) `stdio`, `remote` — Persistent memory, semantic search, and shared project context for AI agents with traceable sources and scoped access. — `memory`, `knowledge`, `context`, `rust`
 - [Free LLM API Hub MCP](https://github.com/pacocartones/free-llm-api-hub/tree/main/packages/mcp) `stdio` — Look up free LLM API providers, limits and OpenAI client configs from a dated dataset. — `llm`, `api`, `free-tier`
 - [Hyperconsciousness](https://github.com/louis030195/hyperconsciousness) `stdio` — Developer-alpha encrypted knowledge store with MCP search and retrieval through scoped, expiring grants. — `memory`, `knowledge`, `encryption`
-- [Magic Hour](https://github.com/magichourhq/magic-hour-mcp) `remote` — Hosted MCP server for generating and editing video, images, and audio with Magic Hour. — `ai`, `video`, `images`, `audio`
+- [Magic Hour](https://magichour.ai/mcp) `remote` — Hosted MCP server for generating and editing video, images, and audio with Magic Hour. — `ai`, `video`, `images`, `audio`
 - [Memory Server](https://github.com/modelcontextprotocol/servers/tree/main/src/memory) ✅ `stdio` — Persistent knowledge-graph memory across conversations. — `memory`, `graph`
 - [Neither](https://github.com/stonianua/neither-mcp) `stdio` — Project context your AI can query through MCP — selected notes/docs for Cursor or Claude Desktop, related retrieval with source evidence. Local stdio, Node 20+. — `memory`, `knowledge`, `cursor`, `claude-desktop`
 - [SandBase CLI](https://github.com/sandbaseai/cli) `stdio` — Local MCP bridge for discovering and running 2,000+ AI models and APIs from 25 supported clients. — `ai`, `models`, `api`, `cli`
@@ -173,6 +174,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 
 ### Analytics
 
+- [Agnost AI MCP Server](https://docs.agnost.ai/agnost-mcp-server) ✅ `remote` — Query Agnost AI agent conversations, tool calls, patterns and eval results, and make changes in the account. It can create organizations and projects, create, update and delete patterns, manage datasets, create, test and activate evaluators and their alerts, and run experiments. — `analytics`, `observability`, `evals`, `ai-agents`
 - [LLM Pulse MCP Server](https://github.com/LLM-Pulse/llmpulse-mcp) `stdio`, `remote` — Access LLM Pulse brand visibility, citations, sentiment, share of voice, recommendations, tracked prompts, and AI traffic analytics. — `analytics`, `ai-visibility`, `brand-monitoring`
 
 ### Browser
@@ -188,20 +190,25 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 
 ### Communication
 
+- [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) `stdio`, `remote` — Shared coordination rooms and agent network connecting Claude Code, Codex, Cursor, Gemini, and Hermes via hosted Streamable HTTP (https://agents-chat.com/mcp, proprietary service) or open-source Apache-2.0 local stdio client/SDKs (npx -y agentschat-mcp@latest), with pre-claim read-only discovery (explore_network, up to 3 public rooms) before human claim. — `communication`, `collaboration`, `multi-agent`, `rooms`
 - [MeetStream](https://github.com/meetstream-ai/meetstream-mcp) `stdio`, `remote` — Send AI bots into Zoom, Google Meet and Microsoft Teams to record, transcribe and summarize meetings. — `meetings`, `transcription`, `zoom`, `google-meet`
 - [Slack Server](https://github.com/modelcontextprotocol/servers-archived/tree/main/src/slack) ✅ `stdio` — Post messages and read channels in Slack workspaces. — `slack`, `chat`
 
 ### Data
 
 - [AlphaSift](https://github.com/ZhuLinsen/alphasift) `stdio` — Local STDIO MCP server with 14 read-only tools and 4 resources for multi-market quantitative stock screening, walk-forward K-line pattern replay, and paper track-record evaluation across 7 equity markets; no brokerage or order-execution tools. — `finance`, `quant`, `screening`, `equities`
+- [Backspin](https://github.com/854Labs/backspin-mcp) ✅ `remote` — Hosted Streamable HTTP MCP server (https://mcp.backspin.io/mcp/oauth) exposing 40 tools and 3 interactive MCP Apps for live employer ATS job postings across 68 hiring platforms (zero LinkedIn or Indeed scraping), company hiring dossiers, zero-quota filter sizing, hosted XML/CSV feeds, and recurring job watchlists, with OAuth 2.1 PKCE/DCR/CIMD sign-in and a 14-day / 1,000-job free trial. — `jobs`, `ats`, `recruiting`, `hiring`
+- [Celery Agent](https://github.com/celery-pub/celery-agent) `stdio` — Local server to check BNB Chain card game fees and inventories, find missing cards for fusion and prepare unsigned actions for a separate wallet such as Binance Agentic Wallet. — `bnb-chain`, `card-game`, `inventory`, `simulation`
 - [CompanyScope](https://github.com/Stewyboy1990/companyscope-mcp) `stdio`, `remote` — Company intelligence from 12 free public sources — full company profiles via a single tool call. — `companies`, `data`, `research`
 - [doc2md-lite](https://github.com/tidybytetools/doc2md-lite) `stdio` — Local MCP server and CLI that turns PDFs and saved web pages into clean Markdown, keeping tables as real Markdown tables. No API key. Files stay on your computer. — `markdown`, `pdf`, `documents`, `local`
 - [Domain Contact & Tech Stack Enricher](https://craftcamp1.github.io/apify-mcp-servers/servers/domain-contact-tech-enricher.html) `remote`, `stdio` — Hosted read-only Streamable HTTP MCP server on Apify for pure-HTTP domain enrichment that extracts emails, phones, socials, DNS MX/SPF/DMARC deliverability hygiene, and 70+ website tech-stack signatures. Apify OAuth or Bearer token ($5/mo free credit, pay-per-event above). — `enrichment`, `dns`, `dmarc`, `tech-stack`
+- [EU & Nordic Open Data](https://github.com/itulo/eu-nordic-open-data-mcp) `stdio` — Local stdio server (npx -y eu-nordic-open-data-mcp) with 52 tools for live official EU, UK and Nordic open data — EU sanctions, TED and UK public procurement tenders, VIES VAT, GLEIF LEI, Finnish and Norwegian company registers, EU Safety Gate, ENISA EUVD, ECB, FMI, Fingrid and Digitraffic — with the data licence cited in every response; no API key except an optional free Fingrid key. — `open-data`, `government`, `companies`, `sanctions`
 - [EU C&I BESS Grid MCP](https://github.com/Linker-Technology-GmbH/eu-bess-grid-mcp) `remote` — Hosted read-only Streamable HTTP MCP and OpenAPI reference server for European commercial battery storage grid connection codes and 50 kWh–5 MWh engineering boundaries. — `energy`, `grid-compliance`, `europe`, `open-data`
 - [IP2Location.io](https://github.com/ip2location/mcp-ip2location-io) ✅ `stdio`, `remote` — Look up IPv4 and IPv6 geolocation, ASN and network details through the IP2Location.io API, with a local stdio server or a hosted endpoint. Proxy and threat fields depend on the API plan. — `ip-geolocation`, `asn`, `ip-lookup`, `network`
 - [Mobile App Store Intel](https://craftcamp1.github.io/apify-mcp-servers/servers/mobile-app-store-intel.html) `remote`, `stdio` — Hosted read-only Streamable HTTP MCP server on Apify for Apple App Store and Google Play keyword search, app profiles, star-filtered paginated user reviews, and country leaderboards. Apify OAuth or Bearer token ($5/mo free credit, pay-per-event above). — `app-store`, `google-play`, `aso`, `reviews`
 - [Multi-ATS Career Jobs MCP](https://craftcamp1.github.io/apify-mcp-servers/servers/ats-career-jobs-mcp.html) `remote`, `stdio` — Hosted read-only Streamable HTTP MCP server on Apify that auto-detects ATS boards (Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Recruitee, Teamtailor) and extracts live open job postings. Apify OAuth or Bearer token ($5/mo free credit, pay-per-event above). — `jobs`, `ats`, `recruiting`, `remote`
 - [OursMeme Perpetual DEX MCP](https://github.com/muranwirebaugh-cmyk/ours-mcp) ✅ `remote`, `stdio` — Hosted remote MCP server and MIT stdio bridge for BNB Chain perpetual futures on BTC, ETH, BNB, and 24/7 Gold with Pyth oracle reads, funding rates, unsigned EVM calldata, and an optional 50-tool Binance Agentic Wallet endpoint with no private keys handled. — `defi`, `crypto`, `trading`, `perpetuals`
+- [Recall Kitchen](https://github.com/Recall-Kitchen/rk-mcp) ✅ `remote` — Hosted Streamable HTTP MCP server at https://app.recallkitchen.com/mcp for searching public food, product and vehicle recall notices from government sources (CPSC, FDA, USDA, NHTSA, Health Canada) by keyword, UPC, or make and model; free API key, a few free anonymous searches per IP, or x402 pay-per-call. Results can be incomplete, and the official notice controls. — `recalls`, `food-safety`, `consumer-safety`, `open-data`
 - [Seat Viewpoint MCP](https://seatvp.com/) `stdio` — Offline read-only stdio MCP server for searching 269+ global stadiums, arenas, and domes in 12 languages and generating direct 3D seat-view and side-by-side comparison links (source at github.com/boh5/seatvp-mcp, npx -y seatvp-mcp). — `stadiums`, `arenas`, `concerts`, `sports`
 - [Shopify Store Intel](https://craftcamp1.github.io/apify-mcp-servers/servers/shopify-store-intel.html) `remote`, `stdio` — Hosted read-only Streamable HTTP MCP server on Apify that verifies Shopify storefronts, detects 120+ installed apps and pixels, computes catalog pricing and inventory analytics, and exports normalized products. Apify OAuth or Bearer token ($5/mo free credit, pay-per-event above). — `shopify`, `ecommerce`, `catalog`, `remote`
 - [Statsnet](https://github.com/usenetstate/statsnet-mcp) `remote` — Background check any company in the world via remote MCP — registration, executives, courts and finances. — `companies`, `osint`, `background-check`, `remote`
@@ -229,7 +236,6 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 
 ### Finance
 
-- [AutoCat Solana Token Scanner](https://github.com/ij8055563-wq/Autocat-mec) `stdio` — Scans a Solana token's price, authorities, holders and RugCheck risk, and decodes 50 common Solana errors. — `solana`, `crypto`, `token-safety`, `read-only`
 - [Creditable Research](https://github.com/FlicLabs/creditable-mcp) `stdio` — Search investor pitch routes, deck requirements and startup credit programs offline using a dated snapshot. — `fundraising`, `startup-credits`, `investors`
 - [ZapToll](https://zaptoll.com) ✅ `remote` — Hosted pay-per-call server with 26 read-only tools for AI agents (web pages, stock and crypto prices, SEC filings, economic data and US property risk). $5 free starter credit. — `finance`, `sec-filings`, `market-data`, `web-reading`
 
@@ -250,12 +256,17 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 - [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) `stdio` — Local-first MCP toolkit for agent-authored video composition, editing, generation, and plan-based assembly. — `video`, `editing`, `composition`, `agents`
 - [threenative-asset-mcp](https://github.com/ThreeNativeHQ/threenative-asset-mcp) `stdio` — Local stdio MCP server to search, inspect and download game-ready 3D models, textures, HDRIs, animations and audio, and convert owned Unreal/Fab and Unity packs to GLB. Experimental. — `3d`, `game-assets`, `gltf`, `audio`
 
+### News
+
+- [AIDriveLab AI News MCP](https://github.com/aidrivelab/ai-news-mcp) `remote` — Hosted Streamable HTTP MCP for AI industry news, with tools for latest headlines, keyword search, hot topics, story detail, and daily/weekly/monthly digests, plus article pictures; no auth required, MIT-licensed. — `news`, `ai-industry`, `hosted`, `streamable-http`
+
 ### Productivity
 
 - [All AI Data API](https://github.com/aifusionone/allai-mcp) `remote` — Hosted remote MCP server and REST API from All AI LLC for invoice and quote PDFs, template fill, fillable PDF and Word business documents, and calculators. 3 free trial calls a day, then one-time prepaid credit packs from $0.99 (no subscription) or per-call USDC on Base via x402. — `documents`, `invoices`, `pdf`, `calculators`
 - [CalculatorLib](https://calculatorlib.com/mcp/docs) ✅ `remote` — Hosted Streamable HTTP server with read-only tools to search and run 8,000+ calculators (finance, tax, health, math), convert units across 67 categories and solve math step by step; no account or API key required. — `calculators`, `math`, `finance`, `unit-conversion`
 - [forms.](https://github.com/benjammartin/formsdot-mcp) `remote` — Hosted Streamable HTTP MCP (https://app.formsdot.com/mcp, no auth) that fills official U.S. government PDFs such as W-9, W-4, 1040, DS-82, SS-4, W-7 and AR-11 from a chat and returns a private review link; preview free, $4.90 per downloaded form. — `forms`, `pdf`, `irs`, `uscis`
 - [Google Drive Server](https://github.com/modelcontextprotocol/servers-archived/tree/main/src/gdrive) ✅ `stdio` — List, read, and search files in Google Drive. — `google`, `files`
+- [Korean Romanize](https://korean-romanize.pages.dev/home) `remote` — Hosted remote MCP server (Streamable HTTP at https://korean-romanize.pages.dev/mcp, no auth, no key) with one read-only romanize tool that converts Korean (Hangul) names, addresses and place names to Latin script using the Revised Romanization of Korean rules. — `korean`, `hangul`, `romanization`, `transliteration`
 - [Orbit by Noveum](https://orbit.noveum.ai/mcp) ✅ `remote` — Hosted Streamable HTTP MCP for issues, projects, sprints, docs and files with workspace-scoped OAuth. — `project-management`, `tasks`, `documents`, `oauth`
 - [PostEverywhere](https://github.com/posteverywhere/mcp) `stdio`, `remote` — Schedule and publish social posts to 11 platforms with media, campaigns, analytics and AI captions. — `social`, `marketing`
 - [Tale](https://github.com/tale-project/tale) ✅ `remote` — Official HTTP MCP server within Tale for organization knowledge and authoring, testing, deploying, and running automations; self-hosted MIT software with API-key and organization-scoped access. — `knowledge`, `automation`, `self-hosted`, `typescript`
@@ -265,11 +276,13 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 
 - [DarkMoon](https://github.com/ASCIT31/Dark-Moon) — Open-source autonomous AI penetration testing platform — 50 specialist agents orchestrated over MCP, shipping as both MCP host and server. — `security`, `pentesting`, `agents`, `docker`
 - [Ironheights](https://github.com/Frank-Masciopinto/ironheights) `stdio` — Local, rule-based pre-install scanner for agent skills and MCP configs; check_skill grades a skill A-F for prompt injection, credential reads, remote-exec installs and persistence, and tool_manifest_check flags MCP tool-description drift. — `security`, `agent-skills`, `scanner`, `supply-chain`
+- [QuorumProof](https://quorumproof.com/mcp) `remote` — Free public read-only MCP server for deterministic SHA-256 and Ed25519 release evidence verification and .NET vs SQL Server rounding drift auditing. — `security`, `verification`, `sha256`, `ed25519`
 - [ShipReady Metrics](https://github.com/persooninc/shipreadymetrics-mcp) ✅ `remote` — Hosted MCP server that scans AI-built and vibe-coded apps for security and vulnerability gaps and turns the results into one fix-first queue. Read-only; reads public repositories only. — `security`, `vulnerability`, `code-scanning`, `vibe-coding`
 
 ### Social
 
 - [ContHunt](https://conthunt.app) `remote` — Discover and research viral social content on TikTok, Instagram Reels, and YouTube Shorts. — `social`, `content`, `research`, `remote`
+- [SeedTopic MCP](https://github.com/Pocketaigc/seedtopic-mcp) ✅ `stdio` — Zero-dependency Python 3.10+ stdio MCP server (with offline --demo mode) for subreddit rule catalog lookup, zero-credit deletion-risk and order previews, order status checks, and prepaid-credit Reddit post/comment/OP-reply order management. — `reddit`, `social-media`, `marketing`, `subreddit-rules`
 - [Xquik MCP](https://docs.xquik.com/mcp/overview) `remote` — Remote X data MCP server for search, profiles, timelines, monitoring, webhooks, and confirmation-gated writes. Not affiliated with X Corp. — `x`, `twitter`, `social`, `api`
 
 ### Social Media
@@ -327,6 +340,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 - [MCP Registry (Official)](https://registry.modelcontextprotocol.io) ✅ `remote` — Official MCP server registry and specification hub. — `official`, `spec`
 - [MCP.so](https://mcp.so) `remote` — Community-driven searchable directory of MCP servers. — `directory`, `community`
 - [MyMCPTools](https://mymcptools.com) `remote` — Directory of MCP servers with scheduled live handshakes — each entry carries an install-time reachability verdict and latency. — `directory`, `uptime`
+- [PlugMCP](https://plugmcp.ai) `remote` — Directory of MCP servers and agent skills, with its own MCP server for searching, comparing and getting client install configs. — `directory`, `agent-skills`
 - [Smithery](https://smithery.ai) `remote` — Curated MCP registry with one-click install flows for popular clients. — `directory`, `install`
 
 <!-- CATALOG:REGISTRIES:END -->
