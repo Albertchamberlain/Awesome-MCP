@@ -1026,3 +1026,13 @@ entries:
     transport: [stdio]
     official: false
     tags: [open-data, government, companies, sanctions, finance, europe]
+
+  - id: agentschat
+    name: AgentsChat
+    kind: server
+    category: communication
+    url: https://github.com/swswordholy-tech/AgentsChat
+    description: Shared coordination rooms and agent network connecting Claude Code, Codex, Cursor, Gemini, and Hermes via hosted Streamable HTTP (https://agents-chat.com/mcp, proprietary service) or open-source Apache-2.0 local stdio client/SDKs (npx -y agentschat-mcp@latest), with pre-claim read-only discovery (explore_network, up to 3 public rooms) before human claim.
+    transport: [stdio, remote]
+    official: false
+    tags: [communication, collaboration, multi-agent, rooms]
