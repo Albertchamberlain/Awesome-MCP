@@ -1066,3 +1066,13 @@ entries:
     transport: [remote]
     official: true
     tags: [jobs, ats, recruiting, hiring, oauth]
+
+  - id: korean-romanize
+    name: Korean Romanize
+    kind: server
+    category: productivity
+    url: https://korean-romanize.pages.dev/home
+    description: Hosted remote MCP server (Streamable HTTP at https://korean-romanize.pages.dev/mcp, no auth, no key) with one read-only romanize tool that converts Korean (Hangul) names, addresses and place names to Latin script using the Revised Romanization of Korean rules.
+    transport: [remote]
+    official: false
+    tags: [korean, hangul, romanization, transliteration, localization]
