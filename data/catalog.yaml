@@ -439,6 +439,16 @@ entries:
     official: false
     tags: [directory, hosting]
 
+  - id: nks-hub-catalog
+    name: NKS Hub Catalog
+    kind: registry
+    category: directory
+    url: https://katalog.nks-hub.cz/en/
+    description: Editor-reviewed web catalog of websites and developer tools in English, Czech and Slovak with an AI and MCP servers category; its open-source MCP server entries are also published as the CC0 dataset open-lists/awesome-mcp-servers.
+    transport: [remote]
+    official: false
+    tags: [directory, open-source]
+
   - id: official-registry
     name: MCP Registry (Official)
     kind: registry
