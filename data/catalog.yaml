@@ -29,6 +29,26 @@ entries:
     official: true
     tags: [documentation, api, developer-tools]
 
+  - id: creditable-research
+    name: Creditable Research
+    kind: server
+    category: finance
+    url: https://github.com/FlicLabs/creditable-mcp
+    description: Search investor pitch routes, deck requirements and startup credit programs offline using a dated snapshot.
+    transport: [stdio]
+    official: false
+    tags: [fundraising, startup-credits, investors]
+
+  - id: coop
+    name: Coop
+    kind: server
+    category: developer-tools
+    url: https://github.com/coopwork-ai/coop
+    description: Self-hosted Streamable HTTP server that several people connect their own AI agents to, sharing one project's files, commands, tasks, notes and file-clash warnings.
+    transport: [remote]
+    official: false
+    tags: [collaboration, multi-agent, self-hosted, developer-tools]
+
   - id: mcp-official-servers
     name: Official MCP Reference Servers
     kind: server
@@ -79,6 +99,16 @@ entries:
     official: true
     tags: [memory, context, recall, screen, audio]
 
+  - id: clickhouse-loom
+    name: ClickHouse Loom
+    kind: server
+    category: ai
+    url: https://github.com/ClickHouse/loom
+    description: Self-hosted, Apache-2.0 MCP server for shared coding-agent memory linked to code, where lessons follow renamed symbols and are flagged when the code changes, plus a code index, document search and decision records, stored in your own ClickHouse.
+    transport: [remote]
+    official: true
+    tags: [memory, coding-agents, code-index, self-hosted, clickhouse]
+
   - id: github-mcp-server
     name: GitHub MCP Server
     kind: server
@@ -123,7 +153,7 @@ entries:
     name: Magic Hour
     kind: server
     category: ai
-    url: https://github.com/magichourhq/magic-hour-mcp
+    url: https://magichour.ai/mcp
     description: Hosted MCP server for generating and editing video, images, and audio with Magic Hour.
     transport: [remote]
     official: false
@@ -214,7 +244,7 @@ entries:
     kind: server
     category: productivity
     url: https://github.com/humanpen/humanpen-mcp
-    description: Document-level rewriting for .docx/.pptx (whole file, selected passages, or Turnitin/iThenticate-flagged text) while preserving formatting, tables, images, citations, and formulas; install via npx -y humanpen-mcp with HUMANPEN_API_KEY (free credits for new accounts).
+    description: Document-level rewriting of .docx/.pptx in the document's original language (whole file, selected passages, or Turnitin/iThenticate-flagged text) while preserving formatting, tables, images, citations, and formulas; also citation-style conversion, condensing, layout-preserving translation, and cloud research projects; install via npx -y humanpen-mcp with HUMANPEN_API_KEY (free credits for new accounts).
     transport: [stdio]
     official: false
     tags: [documents, docx, pptx, productivity, writing]
@@ -278,6 +308,16 @@ entries:
     transport: [stdio]
     official: false
     tags: [tennis, sports, real-time, data, elo]
+
+  - id: sportsdatahq
+    name: SportsDataHQ
+    kind: server
+    category: sports
+    url: https://github.com/sports-data-hq/sports-data-mcp-server
+    description: "Hosted MCP server for NHL, NFL, NBA, MLB, soccer, tennis, golf, UFC and cricket: schedules, play-by-play, stats and ratings, with OAuth sign-in and free monthly credits."
+    transport: [remote]
+    official: false
+    tags: [sports, stats, play-by-play, remote]
 
   - id: parlayapi
     name: ParlayAPI
@@ -388,6 +428,16 @@ entries:
     transport: [remote]
     official: false
     tags: [directory, uptime]
+
+  - id: plugmcp
+    name: PlugMCP
+    kind: registry
+    category: directory
+    url: https://plugmcp.ai
+    description: Directory of MCP servers and agent skills, with its own MCP server for searching, comparing and getting client install configs.
+    transport: [remote]
+    official: false
+    tags: [directory, agent-skills]
 
   - id: glama
     name: Glama MCP Directory
@@ -529,6 +579,16 @@ entries:
     official: false
     tags: [video, editing, composition, agents]
 
+  - id: agnost-ai
+    name: Agnost AI MCP Server
+    kind: server
+    category: analytics
+    url: https://docs.agnost.ai/agnost-mcp-server
+    description: Query Agnost AI agent conversations, tool calls, patterns and eval results, and make changes in the account. It can create organizations and projects, create, update and delete patterns, manage datasets, create, test and activate evaluators and their alerts, and run experiments.
+    transport: [remote]
+    official: true
+    tags: [analytics, observability, evals, ai-agents]
+
   - id: llm-pulse
     name: LLM Pulse MCP Server
     kind: server
@@ -656,6 +716,16 @@ entries:
     transport: [stdio]
     official: false
     tags: [debugging, replay, tracing]
+
+  - id: shipready-metrics
+    name: ShipReady Metrics
+    kind: server
+    category: security
+    url: https://github.com/persooninc/shipreadymetrics-mcp
+    description: Hosted MCP server that scans AI-built and vibe-coded apps for security and vulnerability gaps and turns the results into one fix-first queue. Read-only; reads public repositories only.
+    transport: [remote]
+    official: true
+    tags: [security, vulnerability, code-scanning, vibe-coding, read-only]
 
   - id: ironheights
     name: Ironheights
@@ -837,6 +907,16 @@ entries:
     official: false
     tags: [social-data, research, request-planning, offline]
 
+  - id: celery-agent
+    name: Celery Agent
+    kind: server
+    category: data
+    url: https://github.com/celery-pub/celery-agent
+    description: Local server to check BNB Chain card game fees and inventories, find missing cards for fusion and prepare unsigned actions for a separate wallet such as Binance Agentic Wallet.
+    transport: [stdio]
+    official: false
+    tags: [bnb-chain, card-game, inventory, simulation, agent-id]
+
   - id: oursmeme
     name: OursMeme Perpetual DEX MCP
     kind: server
@@ -846,3 +926,163 @@ entries:
     transport: [remote, stdio]
     official: true
     tags: [defi, crypto, trading, perpetuals, bnb-chain]
+
+  - id: recall-kitchen
+    name: Recall Kitchen
+    kind: server
+    category: data
+    url: https://github.com/Recall-Kitchen/rk-mcp
+    description: "Hosted Streamable HTTP MCP server at https://app.recallkitchen.com/mcp for searching public food, product and vehicle recall notices from government sources (CPSC, FDA, USDA, NHTSA, Health Canada) by keyword, UPC, or make and model; free API key, a few free anonymous searches per IP, or x402 pay-per-call. Results can be incomplete, and the official notice controls."
+    transport: [remote]
+    official: true
+    tags: [recalls, food-safety, consumer-safety, open-data, remote]
+
+  - id: groovesheet
+    name: GrooveSheet
+    kind: server
+    category: media-creation
+    url: https://github.com/groovesheet/groovesheet-mcp
+    description: Hosted Streamable HTTP MCP for sheet music, MIDI and isolated stems of songs; search GrooveSheet's library of AI transcriptions and get score, PDF and Guitar Pro links. The public endpoint needs no auth and has 3 read-only tools, the account endpoint uses OAuth 2.1 and has 8 tools.
+    transport: [remote]
+    official: true
+    tags: [music, sheet-music, midi, stems, transcription]
+
+  - id: library-of-alexandria
+    name: Library of Alexandria MCP
+    kind: server
+    category: web
+    url: https://github.com/ltvspot/library-of-alexandria-mcp
+    description: Hosted remote MCP server (Streamable HTTP, no auth, no key) to search 200,000+ classic books in 25 languages, with a free preview of every book; read-only tools, no user data.
+    transport: [remote]
+    official: false
+    tags: [books, search, literature, classics, audiobooks]
+
+  - id: pipeyield
+    name: Pipeyield
+    kind: server
+    category: marketing
+    url: https://pipeyield.com/claude?utm_source=directory&utm_content=albertchamberlain
+    description: Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews your Google Ads search terms and shows the spend on searches it suggests excluding. Hosted MCP server. Requires Pipeyield sign-in.
+    transport: [remote]
+    official: false
+    tags: [google-ads, ppc, marketing, search-terms]
+
+  - id: zeroai-mcp
+    name: ZeroAi MCP
+    kind: server
+    category: commerce
+    url: https://github.com/shaodianzuo-code/zeroai-mcp
+    description: Local stdio server for the ZeroAi storefront; search AI membership and CDK products, check stock, and get purchase links. Read-only, with no API key; it does not place orders or take payment, and purchases are completed on the website.
+    transport: [stdio]
+    official: false
+    tags: [storefront, catalog, ai-membership, read-only]
+
+  - id: all-ai-data-api
+    name: All AI Data API
+    kind: server
+    category: productivity
+    url: https://github.com/aifusionone/allai-mcp
+    description: Hosted remote MCP server and REST API from All AI LLC for invoice and quote PDFs, template fill, fillable PDF and Word business documents, and calculators. 3 free trial calls a day, then one-time prepaid credit packs from $0.99 (no subscription) or per-call USDC on Base via x402.
+    transport: [remote]
+    official: false
+    tags: [documents, invoices, pdf, calculators, x402]
+
+  - id: health-vietnam
+    name: Health Vietnam
+    kind: server
+    category: health
+    url: https://github.com/healthvietnam/healthvietnam.com
+    description: Hosted read-only Streamable HTTP MCP server at https://healthvietnam.com/mcp (no auth or API key required) providing 8-language medical reference search, 2-level clinical knowledge graph, and 13 WHO Asia-Pacific clinical calculators, alongside 5 SKILL.md agent skills and 16 web calculators.
+    transport: [remote]
+    official: true
+    tags: [health, medical, clinical-calculators, nutrition, multilingual, read-only]
+
+  - id: calculatorlib
+    name: CalculatorLib
+    kind: server
+    category: productivity
+    url: https://calculatorlib.com/mcp/docs
+    description: Hosted Streamable HTTP server with read-only tools to search and run 8,000+ calculators (finance, tax, health, math), convert units across 67 categories and solve math step by step; no account or API key required.
+    transport: [remote]
+    official: true
+    tags: [calculators, math, finance, unit-conversion]
+
+  - id: aidrivelab-ai-news-mcp
+    name: AIDriveLab AI News MCP
+    kind: server
+    category: news
+    url: https://github.com/aidrivelab/ai-news-mcp
+    description: "Hosted Streamable HTTP MCP for AI industry news, with tools for latest headlines, keyword search, hot topics, story detail, and daily/weekly/monthly digests, plus article pictures; no auth required, MIT-licensed."
+    transport: [remote]
+    official: false
+    tags: [news, ai-industry, hosted, streamable-http]
+
+  - id: zaptoll
+    name: ZapToll
+    kind: server
+    category: finance
+    url: https://zaptoll.com
+    description: Hosted pay-per-call server with 26 read-only tools for AI agents (web pages, stock and crypto prices, SEC filings, economic data and US property risk). $5 free starter credit.
+    transport: [remote]
+    official: true
+    tags: [finance, sec-filings, market-data, web-reading, pay-per-call]
+
+  - id: eu-nordic-open-data-mcp
+    name: EU & Nordic Open Data
+    kind: server
+    category: data
+    url: https://github.com/itulo/eu-nordic-open-data-mcp
+    description: Local stdio server (npx -y eu-nordic-open-data-mcp) with 52 tools for live official EU, UK and Nordic open data — EU sanctions, TED and UK public procurement tenders, VIES VAT, GLEIF LEI, Finnish and Norwegian company registers, EU Safety Gate, ENISA EUVD, ECB, FMI, Fingrid and Digitraffic — with the data licence cited in every response; no API key except an optional free Fingrid key.
+    transport: [stdio]
+    official: false
+    tags: [open-data, government, companies, sanctions, finance, europe]
+
+  - id: agentschat
+    name: AgentsChat
+    kind: server
+    category: communication
+    url: https://github.com/swswordholy-tech/AgentsChat
+    description: Shared coordination rooms and agent network connecting Claude Code, Codex, Cursor, Gemini, and Hermes via hosted Streamable HTTP (https://agents-chat.com/mcp, proprietary service) or open-source Apache-2.0 local stdio client/SDKs (npx -y agentschat-mcp@latest), with pre-claim read-only discovery (explore_network, up to 3 public rooms) before human claim.
+    transport: [stdio, remote]
+    official: false
+    tags: [communication, collaboration, multi-agent, rooms]
+
+  - id: quorumproof-mcp
+    name: QuorumProof
+    kind: server
+    category: security
+    url: https://quorumproof.com/mcp
+    description: Free public read-only MCP server for deterministic SHA-256 and Ed25519 release evidence verification and .NET vs SQL Server rounding drift auditing.
+    transport: [remote]
+    official: false
+    tags: [security, verification, sha256, ed25519, audit]
+
+  - id: seedtopic-mcp
+    name: SeedTopic MCP
+    kind: server
+    category: social
+    url: https://github.com/Pocketaigc/seedtopic-mcp
+    description: Zero-dependency Python 3.10+ stdio MCP server (with offline --demo mode) for subreddit rule catalog lookup, zero-credit deletion-risk and order previews, order status checks, and prepaid-credit Reddit post/comment/OP-reply order management.
+    transport: [stdio]
+    official: true
+    tags: [reddit, social-media, marketing, subreddit-rules]
+
+  - id: backspin
+    name: Backspin
+    kind: server
+    category: data
+    url: https://github.com/854Labs/backspin-mcp
+    description: Hosted Streamable HTTP MCP server (https://mcp.backspin.io/mcp/oauth) exposing 40 tools and 3 interactive MCP Apps for live employer ATS job postings across 68 hiring platforms (zero LinkedIn or Indeed scraping), company hiring dossiers, zero-quota filter sizing, hosted XML/CSV feeds, and recurring job watchlists, with OAuth 2.1 PKCE/DCR/CIMD sign-in and a 14-day / 1,000-job free trial.
+    transport: [remote]
+    official: true
+    tags: [jobs, ats, recruiting, hiring, oauth]
+
+  - id: korean-romanize
+    name: Korean Romanize
+    kind: server
+    category: productivity
+    url: https://korean-romanize.pages.dev/home
+    description: Hosted remote MCP server (Streamable HTTP at https://korean-romanize.pages.dev/mcp, no auth, no key) with one read-only romanize tool that converts Korean (Hangul) names, addresses and place names to Latin script using the Revised Romanization of Korean rules.
+    transport: [remote]
+    official: false
+    tags: [korean, hangul, romanization, transliteration, localization]
