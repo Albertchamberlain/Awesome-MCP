@@ -1046,3 +1046,13 @@ entries:
     transport: [remote]
     official: false
     tags: [security, verification, sha256, ed25519, audit]
+
+  - id: seedtopic-mcp
+    name: SeedTopic MCP
+    kind: server
+    category: social
+    url: https://github.com/Pocketaigc/seedtopic-mcp
+    description: Zero-dependency Python 3.10+ stdio MCP server (with offline --demo mode) for subreddit rule catalog lookup, zero-credit deletion-risk and order previews, order status checks, and prepaid-credit Reddit post/comment/OP-reply order management.
+    transport: [stdio]
+    official: true
+    tags: [reddit, social-media, marketing, subreddit-rules]

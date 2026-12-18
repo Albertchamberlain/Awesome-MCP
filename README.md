@@ -280,6 +280,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 ### Social
 
 - [ContHunt](https://conthunt.app) `remote` — Discover and research viral social content on TikTok, Instagram Reels, and YouTube Shorts. — `social`, `content`, `research`, `remote`
+- [SeedTopic MCP](https://github.com/Pocketaigc/seedtopic-mcp) ✅ `stdio` — Zero-dependency Python 3.10+ stdio MCP server (with offline --demo mode) for subreddit rule catalog lookup, zero-credit deletion-risk and order previews, order status checks, and prepaid-credit Reddit post/comment/OP-reply order management. — `reddit`, `social-media`, `marketing`, `subreddit-rules`
 - [Xquik MCP](https://docs.xquik.com/mcp/overview) `remote` — Remote X data MCP server for search, profiles, timelines, monitoring, webhooks, and confirmation-gated writes. Not affiliated with X Corp. — `x`, `twitter`, `social`, `api`
 
 ### Social Media
