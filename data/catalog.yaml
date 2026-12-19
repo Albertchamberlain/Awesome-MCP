@@ -1017,6 +1017,16 @@ entries:
     official: true
     tags: [health, medical, clinical-calculators, nutrition, multilingual, read-only]
 
+  - id: openingsfirst
+    name: OpeningsFirst
+    kind: server
+    category: productivity
+    url: https://github.com/arpitpatel25/openingsfirst-mcp
+    description: Hosted Streamable HTTP job-search server (https://openingsfirst.com/mcp, OAuth sign-in) with tools to search new jobs from company career pages in the US and India, open a job in full, look up role pay and skills data and US visa sponsors, and keep saved searches, applications and contacts.
+    transport: [remote]
+    official: true
+    tags: [jobs, job-search, careers, remote]
+
   - id: calculatorlib
     name: CalculatorLib
     kind: server
