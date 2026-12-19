@@ -239,6 +239,16 @@ entries:
     official: true
     tags: [google, files]
 
+  - id: humanpen-mcp
+    name: HumanPen MCP
+    kind: server
+    category: productivity
+    url: https://github.com/humanpen/humanpen-mcp
+    description: Document-level rewriting of .docx/.pptx in the document's original language (whole file, selected passages, or Turnitin/iThenticate-flagged text) while preserving formatting, tables, images, citations, and formulas; also citation-style conversion, condensing, layout-preserving translation, and cloud research projects; install via npx -y humanpen-mcp with HUMANPEN_API_KEY (free credits for new accounts).
+    transport: [stdio]
+    official: false
+    tags: [documents, docx, pptx, productivity, writing]
+
   - id: slack
     name: Slack Server
     kind: server
@@ -268,6 +278,16 @@ entries:
     transport: [stdio]
     official: true
     tags: [reasoning, planning]
+
+  - id: getleads
+    name: GetLeads
+    kind: server
+    category: marketing
+    url: https://www.getleads.io/mcp/
+    description: Official hosted MCP server for AI agents to search and export B2B contacts and companies, count matches, find decision makers, and enrich records; OAuth 2.1 or API key authentication, with 1,000 free starter credits.
+    transport: [remote]
+    official: true
+    tags: [b2b-data, lead-generation, sales, enrichment, remote]
 
   - id: notfair
     name: NotFair
@@ -438,6 +458,16 @@ entries:
     transport: [remote]
     official: false
     tags: [directory, hosting]
+
+  - id: nks-hub-catalog
+    name: NKS Hub Catalog
+    kind: registry
+    category: directory
+    url: https://katalog.nks-hub.cz/en/
+    description: Editor-reviewed web catalog of websites and developer tools in English, Czech and Slovak with an AI and MCP servers category; its open-source MCP server entries are also published as the CC0 dataset open-lists/awesome-mcp-servers.
+    transport: [remote]
+    official: false
+    tags: [directory, open-source]
 
   - id: official-registry
     name: MCP Registry (Official)
@@ -1086,3 +1116,53 @@ entries:
     transport: [remote]
     official: false
     tags: [korean, hangul, romanization, transliteration, localization]
+
+  - id: keenable
+    name: Keenable
+    kind: server
+    category: web
+    url: https://github.com/keenableai/keenable-mcp
+    description: Hosted MCP server for live web search and page fetch as clean markdown for AI agents, with an npx stdio bridge (@keenable/mcp).
+    transport: [remote, stdio]
+    official: true
+    tags: [search, web-search, fetch, markdown]
+
+  - id: holosol-superrpc
+    name: Holosol SuperRPC
+    kind: server
+    category: developer-tools
+    url: https://github.com/staccDOTsol/holosol-iaas
+    description: "Remote Streamable HTTP MCP server and open-source multi-chain RPC gateway (SPDX: MIT) for Solana and 13 EVM chains. No signup; 5 free opt-in read calls per 10 minutes, then pay-per-request x402 billing in USDC, SOL, or each EVM chain's native gas token (USDT and other listed stablecoins also accepted)."
+    transport: [remote]
+    official: false
+    tags: [blockchain, rpc, solana, evm, x402]
+
+  - id: scrapingrabbit-mcp
+    name: ScrapingRabbit
+    kind: server
+    category: data
+    url: https://github.com/scrapingrabbit/scrapingrabbit-mcp
+    description: "Local stdio MCP server (npx scrapingrabbit-mcp) with 153 read-only tools that return public web data as JSON: YouTube transcripts and comments, Google search, Maps, News, Trends and Scholar, TikTok, Instagram and X profiles, Amazon and Walmart products, and domain and SEO checks; needs a ScrapingRabbit API key (1,000 free credits, then paid)."
+    transport: [stdio]
+    official: false
+    tags: [web-scraping, youtube, google, ecommerce]
+
+  - id: webrouter
+    name: WebRouter
+    kind: server
+    category: web
+    url: https://github.com/Nimbleway/webrouter
+    description: Open-source stdio MCP server for keyless web search and page extraction. Discovers provider credentials at startup, which can enable billed calls without a default spend cap. The optional full profile adds browser controls, live data and vendor API access ([configuration and safeguards](https://docs.webrouter.net/mcp-server)).
+    transport: [stdio]
+    official: false
+    tags: [search, extract, scraping, keyless]
+
+  - id: structmint-automation-mcp
+    name: StructMint Automation MCP
+    kind: server
+    category: productivity
+    url: https://stqnbapxao-source.github.io/structmint-blue-ocean-benchmarks/
+    description: Remote Streamable HTTP MCP gateway (proprietary hosted Cloudflare Worker) exposing 13 pay-per-event Apify Actors (PDF tables/OCR, Whisper transcription, bulk media downloads, CSV/Excel dedupe, font fallback, size-chart parity, floor routing, drawing and contract checks) plus a free CSV preview tool.
+    transport: [remote]
+    official: false
+    tags: [automation, pdf, audio, localization, contracts, apify]
