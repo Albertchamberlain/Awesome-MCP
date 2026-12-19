@@ -648,6 +648,16 @@ entries:
     official: false
     tags: [memory, knowledge, context, rust]
 
+  - id: sqlite-graph-memory
+    name: sqlite-graph-memory
+    kind: server
+    category: ai
+    url: https://github.com/tonydzi/sqlite-graph-memory
+    description: Read-only recall over a local folder of markdown notes (an Obsidian vault works) that also follows your existing wikilinks to related notes; local SQLite index, never edits the notes, downloads its embedding model from Hugging Face when it is not cached, MIT.
+    transport: [stdio]
+    official: false
+    tags: [memory, knowledge, obsidian, markdown]
+
   - id: careclinic
     name: CareClinic Health Tracker
     kind: server
