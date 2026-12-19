@@ -1126,3 +1126,13 @@ entries:
     transport: [remote]
     official: false
     tags: [blockchain, rpc, solana, evm, x402]
+
+  - id: scrapingrabbit-mcp
+    name: ScrapingRabbit
+    kind: server
+    category: data
+    url: https://github.com/scrapingrabbit/scrapingrabbit-mcp
+    description: "Local stdio MCP server (npx scrapingrabbit-mcp) with 153 read-only tools that return public web data as JSON: YouTube transcripts and comments, Google search, Maps, News, Trends and Scholar, TikTok, Instagram and X profiles, Amazon and Walmart products, and domain and SEO checks; needs a ScrapingRabbit API key (1,000 free credits, then paid)."
+    transport: [stdio]
+    official: false
+    tags: [web-scraping, youtube, google, ecommerce]
