@@ -1156,3 +1156,13 @@ entries:
     transport: [remote]
     official: false
     tags: [automation, pdf, audio, localization, contracts, apify]
+
+  - id: auroraoval-mcp
+    name: AuroraOval
+    kind: server
+    category: data
+    url: https://auroraoval.com/docs
+    description: Free hosted Streamable HTTP remote MCP server (https://auroraoval.com/mcp, no auth, 60 req/min) fusing 10 NOAA SWPC solar wind and Kp feeds with hourly cloud cover across 500+ viewing hubs.
+    transport: [remote]
+    official: true
+    tags: [aurora, space-weather, noaa, weather, remote]
