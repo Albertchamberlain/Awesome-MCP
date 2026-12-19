@@ -1156,3 +1156,13 @@ entries:
     transport: [remote]
     official: false
     tags: [automation, pdf, audio, localization, contracts, apify]
+
+  - id: parcelpermit-mcp
+    name: ParcelPermit
+    kind: server
+    category: data
+    url: https://parcelpermit.com/docs
+    description: Free hosted Streamable HTTP remote MCP server (https://parcelpermit.com/mcp) exposing read-only U.S. municipal building permit lookups, contractor filing histories, and zoning summaries.
+    transport: [remote]
+    official: true
+    tags: [building-permits, real-estate, zoning, open-data, remote]
