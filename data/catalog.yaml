@@ -1076,3 +1076,13 @@ entries:
     transport: [remote]
     official: false
     tags: [korean, hangul, romanization, transliteration, localization]
+
+  - id: finedata-mcp
+    name: FineData MCP Server
+    kind: server
+    category: web
+    url: https://github.com/quality-network/finedata-mcp
+    description: Web scraping and structured data extraction with JavaScript rendering, captcha solving and proxies; local stdio or remote Streamable HTTP.
+    transport: [stdio, remote]
+    official: false
+    tags: [scraping, extraction, web]
