@@ -19,6 +19,16 @@ categories:
     description: Libraries for building MCP servers and clients
 
 entries:
+  - id: appweft
+    name: App Weft
+    kind: server
+    category: developer-tools
+    url: https://github.com/vishalbg02/AppWeft
+    description: Local stdio server for passing selected files and questions between signed-in Claude Code and Codex clients and saving their replies in a project.
+    transport: [stdio]
+    official: false
+    tags: [claude-code, codex, code-review]
+
   - id: communicate-developer-docs
     name: Communicate Developer Docs MCP
     kind: server
