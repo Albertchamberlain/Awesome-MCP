@@ -1136,3 +1136,13 @@ entries:
     transport: [stdio]
     official: false
     tags: [web-scraping, youtube, google, ecommerce]
+
+  - id: webrouter
+    name: WebRouter
+    kind: server
+    category: web
+    url: https://github.com/Nimbleway/webrouter
+    description: Open-source stdio MCP server for keyless web search and page extraction. Discovers provider credentials at startup, which can enable billed calls without a default spend cap. The optional full profile adds browser controls, live data and vendor API access ([configuration and safeguards](https://docs.webrouter.net/mcp-server)).
+    transport: [stdio]
+    official: false
+    tags: [search, extract, scraping, keyless]
