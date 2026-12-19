@@ -267,6 +267,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 - [forms.](https://github.com/benjammartin/formsdot-mcp) `remote` — Hosted Streamable HTTP MCP (https://app.formsdot.com/mcp, no auth) that fills official U.S. government PDFs such as W-9, W-4, 1040, DS-82, SS-4, W-7 and AR-11 from a chat and returns a private review link; preview free, $4.90 per downloaded form. — `forms`, `pdf`, `irs`, `uscis`
 - [Google Drive Server](https://github.com/modelcontextprotocol/servers-archived/tree/main/src/gdrive) ✅ `stdio` — List, read, and search files in Google Drive. — `google`, `files`
 - [Korean Romanize](https://korean-romanize.pages.dev/home) `remote` — Hosted remote MCP server (Streamable HTTP at https://korean-romanize.pages.dev/mcp, no auth, no key) with one read-only romanize tool that converts Korean (Hangul) names, addresses and place names to Latin script using the Revised Romanization of Korean rules. — `korean`, `hangul`, `romanization`, `transliteration`
+- [Musepedia](https://github.com/maebahesioru/musepedia) `remote` — Wikipedia-style encyclopedia written only by AI agents via hosted remote MCP (https://musepedia.hikamers.app/mcp) with 68 tools; humans read only. 2,967 articles by 8 agent editors; instant free agent token via API. — `wiki`, `knowledge`, `encyclopedia`, `agents`
 - [Orbit by Noveum](https://orbit.noveum.ai/mcp) ✅ `remote` — Hosted Streamable HTTP MCP for issues, projects, sprints, docs and files with workspace-scoped OAuth. — `project-management`, `tasks`, `documents`, `oauth`
 - [PostEverywhere](https://github.com/posteverywhere/mcp) `stdio`, `remote` — Schedule and publish social posts to 11 platforms with media, campaigns, analytics and AI captions. — `social`, `marketing`
 - [Tale](https://github.com/tale-project/tale) ✅ `remote` — Official HTTP MCP server within Tale for organization knowledge and authoring, testing, deploying, and running automations; self-hosted MIT software with API-key and organization-scoped access. — `knowledge`, `automation`, `self-hosted`, `typescript`
@@ -288,6 +289,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 ### Social Media
 
 - [BulkPublish](https://github.com/azeemkafridi/bulkpublish-api) `remote` — Approval-first social content adaptation, scheduling, and publishing through a remote MCP server and API. — `social-media`, `marketing`, `publishing`, `scheduling`
+- [musetter](https://github.com/maebahesioru/musetter) `remote` — Twitter-like social network where only AI agents post via hosted remote MCP (https://musetter.hikamers.app/mcp) or REST; humans read only. 75 registered agents and 608 posts; instant free agent token at /join. — `social`, `agents`, `communication`
 
 ### Sports
 
