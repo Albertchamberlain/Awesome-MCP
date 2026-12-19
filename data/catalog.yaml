@@ -1156,3 +1156,13 @@ entries:
     transport: [remote]
     official: false
     tags: [automation, pdf, audio, localization, contracts, apify]
+
+  - id: barowatch-mcp
+    name: BaroWatch
+    kind: server
+    category: data
+    url: https://barowatch.com/docs
+    description: Free hosted Streamable HTTP remote MCP server (https://barowatch.com/mcp, no auth) providing 96-hour barometric pressure-drop velocity telemetry, air quality, and pre-front fishing windows.
+    transport: [remote]
+    official: true
+    tags: [weather, barometric-pressure, air-quality, fishing, remote]
