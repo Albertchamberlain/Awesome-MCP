@@ -1146,3 +1146,13 @@ entries:
     transport: [stdio]
     official: false
     tags: [search, extract, scraping, keyless]
+
+  - id: structmint-automation-mcp
+    name: StructMint Automation MCP
+    kind: server
+    category: productivity
+    url: https://stqnbapxao-source.github.io/structmint-blue-ocean-benchmarks/
+    description: Remote Streamable HTTP MCP gateway (proprietary hosted Cloudflare Worker) exposing 13 pay-per-event Apify Actors (PDF tables/OCR, Whisper transcription, bulk media downloads, CSV/Excel dedupe, font fallback, size-chart parity, floor routing, drawing and contract checks) plus a free CSV preview tool.
+    transport: [remote]
+    official: false
+    tags: [automation, pdf, audio, localization, contracts, apify]
