@@ -1156,3 +1156,13 @@ entries:
     transport: [remote]
     official: false
     tags: [automation, pdf, audio, localization, contracts, apify]
+
+  - id: dotverdict-mcp
+    name: DOT Verdict
+    kind: server
+    category: data
+    url: https://dotverdict.com/docs
+    description: Free hosted Streamable HTTP remote MCP server (https://dotverdict.com/mcp, no auth) for U.S. FMCSA motor carrier census and authority checks, DOL OSHA citations, and USCG PSIX vessel lookups.
+    transport: [remote]
+    official: true
+    tags: [fmcsa, osha, uscg, compliance, remote]
