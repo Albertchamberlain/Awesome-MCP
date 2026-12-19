@@ -1116,3 +1116,13 @@ entries:
     transport: [remote, stdio]
     official: true
     tags: [search, web-search, fetch, markdown]
+
+  - id: holosol-superrpc
+    name: Holosol SuperRPC
+    kind: server
+    category: developer-tools
+    url: https://github.com/staccDOTsol/holosol-iaas
+    description: "Remote Streamable HTTP MCP server and open-source multi-chain RPC gateway (SPDX: MIT) for Solana and 13 EVM chains. No signup; 5 free opt-in read calls per 10 minutes, then pay-per-request x402 billing in USDC, SOL, or each EVM chain's native gas token (USDT and other listed stablecoins also accepted)."
+    transport: [remote]
+    official: false
+    tags: [blockchain, rpc, solana, evm, x402]
