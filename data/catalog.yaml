@@ -1156,3 +1156,13 @@ entries:
     transport: [remote]
     official: false
     tags: [automation, pdf, audio, localization, contracts, apify]
+
+  - id: fax-for-agents
+    name: Fax for Agents
+    kind: server
+    category: communication
+    url: https://github.com/faxforagents/mcp
+    description: Send and receive faxes through the Fax for Agents API. Each fax gets an exact quote and waits for a person's approval, and the agent reads the delivery evidence. Free test mode.
+    transport: [stdio, remote]
+    official: true
+    tags: [fax, communication, agents, remote]
