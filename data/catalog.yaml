@@ -1077,6 +1077,16 @@ entries:
     official: false
     tags: [news, ai-industry, hosted, streamable-http]
 
+  - id: bitpont
+    name: Bitpont
+    kind: server
+    category: finance
+    url: https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/
+    description: "Check token contracts by network and compare swap or cross-chain bridge quotes over Streamable HTTP at `https://www.bitpont.com/api/v1/mcp`."
+    transport: [remote]
+    official: true
+    tags: [defi, swaps, bridges, token-discovery]
+
   - id: zaptoll
     name: ZapToll
     kind: server
