@@ -1186,3 +1186,13 @@ entries:
     transport: [remote]
     official: false
     tags: [fact-checking, citations, packages, receipts, fda, cms, 340b, government, remote]
+
+  - id: sealedin-mcp
+    name: SealedIn MCP
+    kind: server
+    category: ai
+    url: https://github.com/sealedin/sealedin.github.io/tree/main/mcp
+    description: Discover models, prices and documentation for a privacy-focused AI router without registration, including uncensored models and abliterated routes; public discovery is free and read-only.
+    transport: [stdio, remote]
+    official: true
+    tags: [ai, models, privacy, no-signup, uncensored, abliterated]
