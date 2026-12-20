@@ -1176,3 +1176,13 @@ entries:
     transport: [remote]
     official: true
     tags: [travel, open-data, read-only, remote, calculators]
+
+  - id: ghost-reports
+    name: Ghost Reports
+    kind: server
+    category: security
+    url: https://ghostreports.com
+    description: "Hosted read-only remote MCP servers (Streamable HTTP) from one vendor: the Ghost Reports fact-check API at https://ghostreports.com/mcp, which checks packages, vulnerabilities, papers, citations, statutes, companies and OFAC wallet matches against public sources and returns a receipt with source URLs, timestamps and SHA-256 hashes, plus vertical data endpoints for FDA drug patents and exclusivity (cliffs.ghostreports.com/mcp), CMS nursing home, home health and hospice data (care.ghostreports.com/mcp), FDA drug site inspections and recalls (plants.ghostreports.com/mcp), the HRSA 340B register (340b.ghostreports.com/mcp) and federal contract notices and recompetes (fedfeed.ghostreports.com/mcp). Free tier without a key: 5 checks in total on the fact-check API, then $0.005-$0.02 per successful check; 10 calls a day on the patent endpoint and 5 calls a day on the other vertical endpoints; free Federal Early Warning Feed calls see items delayed 24 hours. Paid: prepaid credit packs from $10 or x402 per call for the fact-check API; vertical plans $99-$499 a month."
+    transport: [remote]
+    official: false
+    tags: [fact-checking, citations, packages, receipts, fda, cms, 340b, government, remote]
