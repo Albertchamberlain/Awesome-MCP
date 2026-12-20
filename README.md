@@ -187,6 +187,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 
 ### Commerce
 
+- [Open Shop](https://buyopenshop.com/for-agents) `remote` — Hosted remote MCP server for the Open Shop online replacement-parts store; search products, check fit for garage door remotes, key fobs, filters and batteries, quote orders, and create checkout links. — `ecommerce`, `storefront`, `shopping`, `replacement-parts`
 - [PlushSource MCP](https://github.com/quickman924/plushsource-mcp) `stdio` — Local stdio server for the PlushSource directory of custom plush manufacturers; search and compare published MOQ, lead times, OEM/ODM and certifications. Facts are recorded as stated by the manufacturers, and a listing is not an endorsement. No API key or network calls. — `plush`, `manufacturing`, `sourcing`, `directory`
 - [ZeroAi MCP](https://github.com/shaodianzuo-code/zeroai-mcp) `stdio` — Local stdio server for the ZeroAi storefront; search AI membership and CDK products, check stock, and get purchase links. Read-only, with no API key; it does not place orders or take payment, and purchases are completed on the website. — `storefront`, `catalog`, `ai-membership`, `read-only`
 
