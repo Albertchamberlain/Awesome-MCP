@@ -171,6 +171,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 - [SandBase CLI](https://github.com/sandbaseai/cli) `stdio` — Local MCP bridge for discovering and running 2,000+ AI models and APIs from 25 supported clients. — `ai`, `models`, `api`, `cli`
 - [Screenpipe](https://github.com/screenpipe/screenpipe/tree/main/packages/screenpipe-mcp) ✅ `stdio` — Search locally captured screen text and audio history for recall, meeting notes, and work summaries through the official MCP server; requires the Screenpipe recorder and local API key, with source available under the Screenpipe Commercial License and optional cloud services that can transmit context off-device. — `memory`, `context`, `recall`, `screen`
 - [Sequential Thinking](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking) ✅ `stdio` — Structured step-by-step reasoning tool for complex problems. — `reasoning`, `planning`
+- [sqlite-graph-memory](https://github.com/tonydzi/sqlite-graph-memory) `stdio` — Read-only recall over a local folder of markdown notes (an Obsidian vault works) through one memory_recall tool that also follows your existing wikilinks at query time; the search index is local NumPy and pickle files (no SQL graph), SQLite is used only for optional A/B telemetry, needs the [lite] or [embeddings] extra and downloads its embedding models from Hugging Face when they are not cached, MIT. — `memory`, `knowledge`, `obsidian`, `markdown`
 
 ### Analytics
 
