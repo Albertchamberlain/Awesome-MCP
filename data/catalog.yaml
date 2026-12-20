@@ -1196,3 +1196,13 @@ entries:
     transport: [stdio, remote]
     official: true
     tags: [ai, models, privacy, no-signup, uncensored, abliterated]
+
+  - id: traxy
+    name: traxy
+    kind: server
+    category: marketing
+    url: https://github.com/traxy-ai/traxy-plugin
+    description: Hosted remote MCP server (Streamable HTTP, OAuth) at https://api.traxy.ai/api/v1/mcp for B2B teams to find ICP-matched B2B leads and prepare LinkedIn and email outbound, with traxy skills for Claude Code, Cursor and Codex. traxy is the AI GTM engine for B2B teams.
+    transport: [remote]
+    official: false
+    tags: [b2b-leads, icp-prospecting, linkedin, email-outbound, gtm, sales, marketing, remote]
