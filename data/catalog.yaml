@@ -1196,3 +1196,13 @@ entries:
     transport: [stdio, remote]
     official: true
     tags: [ai, models, privacy, no-signup, uncensored, abliterated]
+
+  - id: asoapi
+    name: ASOAPI
+    kind: server
+    category: marketing
+    url: https://github.com/Weld00/open-aso
+    description: "App Store intelligence MCP server and CLI for daily top grossing and breakout charts across 8+ markets, 1-star review pain-point mining, and keyword data; remote Streamable HTTP endpoint at https://asoapi.dev/mcp with X-API-Key auth and 100 free credits."
+    transport: [stdio, remote]
+    official: true
+    tags: [app-store, aso, analytics, marketing]
