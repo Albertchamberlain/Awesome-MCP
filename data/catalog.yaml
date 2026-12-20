@@ -1196,3 +1196,13 @@ entries:
     transport: [stdio, remote]
     official: true
     tags: [ai, models, privacy, no-signup, uncensored, abliterated]
+
+  - id: open-shop
+    name: Open Shop
+    kind: server
+    category: commerce
+    url: https://buyopenshop.com/for-agents
+    description: Hosted remote MCP server for the Open Shop online replacement-parts store; search products, check fit for garage door remotes, key fobs, filters and batteries, quote orders, and create checkout links.
+    transport: [remote]
+    official: false
+    tags: [ecommerce, storefront, shopping, replacement-parts, remote]
