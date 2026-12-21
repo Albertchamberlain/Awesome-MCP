@@ -648,6 +648,16 @@ entries:
     official: false
     tags: [memory, knowledge, context, rust]
 
+  - id: sqlite-graph-memory
+    name: sqlite-graph-memory
+    kind: server
+    category: ai
+    url: https://github.com/tonydzi/sqlite-graph-memory
+    description: Read-only recall over a local folder of markdown notes (an Obsidian vault works) through one memory_recall tool that also follows your existing wikilinks at query time; the search index is local NumPy and pickle files (no SQL graph), SQLite is used only for optional A/B telemetry, needs the [lite] or [embeddings] extra and downloads its embedding models from Hugging Face when they are not cached, MIT.
+    transport: [stdio]
+    official: false
+    tags: [memory, knowledge, obsidian, markdown]
+
   - id: careclinic
     name: CareClinic Health Tracker
     kind: server
