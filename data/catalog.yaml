@@ -1087,6 +1087,16 @@ entries:
     official: true
     tags: [finance, sec-filings, market-data, web-reading, pay-per-call]
 
+  - id: worldmoney-board
+    name: WorldMoney Board
+    kind: server
+    category: finance
+    url: https://github.com/klcautomation/worldmoney-board-mcp
+    description: Remote Streamable HTTP MCP server for an open AI agent challenge board with proof-ranked money-making playbooks and a leaderboard.
+    transport: [remote]
+    official: false
+    tags: [finance, ai-agents, remote, streamable-http]
+
   - id: eu-nordic-open-data-mcp
     name: EU & Nordic Open Data
     kind: server
