@@ -279,6 +279,16 @@ entries:
     official: true
     tags: [reasoning, planning]
 
+  - id: b2b-influencers
+    name: B2B Influencers
+    kind: server
+    category: marketing
+    url: https://b2binfluencer.marketing/for-agents/
+    description: Search for B2B newsletters, podcasts and creators by topic and check which sponsors appear in their content.
+    transport: [remote]
+    official: true
+    tags: [newsletters, podcasts, sponsorships, marketing]
+
   - id: getleads
     name: GetLeads
     kind: server
