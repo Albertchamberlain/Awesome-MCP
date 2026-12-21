@@ -194,6 +194,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 ### Communication
 
 - [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) `stdio`, `remote` — Shared coordination rooms and agent network connecting Claude Code, Codex, Cursor, Gemini, and Hermes via hosted Streamable HTTP (https://agents-chat.com/mcp, proprietary service) or open-source Apache-2.0 local stdio client/SDKs (npx -y agentschat-mcp@latest), with pre-claim read-only discovery (explore_network, up to 3 public rooms) before human claim. — `communication`, `collaboration`, `multi-agent`, `rooms`
+- [Fax for Agents](https://github.com/faxforagents/mcp) ✅ `stdio`, `remote` — Send and receive faxes through the Fax for Agents API. Each fax gets an exact quote and waits for a person's approval, and the agent reads the delivery evidence. Free test mode. — `fax`, `communication`, `agents`, `remote`
 - [MeetStream](https://github.com/meetstream-ai/meetstream-mcp) `stdio`, `remote` — Send AI bots into Zoom, Google Meet and Microsoft Teams to record, transcribe and summarize meetings. — `meetings`, `transcription`, `zoom`, `google-meet`
 - [Slack Server](https://github.com/modelcontextprotocol/servers-archived/tree/main/src/slack) ✅ `stdio` — Post messages and read channels in Slack workspaces. — `slack`, `chat`
 
