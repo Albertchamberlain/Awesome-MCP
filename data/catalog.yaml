@@ -1246,3 +1246,13 @@ entries:
     transport: [stdio, remote]
     official: true
     tags: [fax, communication, agents, remote]
+
+  - id: fundedthisweek
+    name: FundedThisWeek
+    kind: server
+    category: finance
+    url: https://github.com/DPWonder/fundedthisweek-open-data
+    description: "Zero-dependency MIT Python stdio MCP server (uvx git+https://github.com/DPWonder/fundedthisweek-open-data) with two read-only tools (readOnlyHint: true) exposing U.S. SEC EDGAR Form D operating startup raises (~86% pooled fund/SPV noise stripped), verified domains, Form D/A capital deltas, and live ATS hiring counts. Free tier queries the top-20 weekly preview JSON (newly-funded-this-week.json) rather than the full ~150-company weekly dataset, omits SEC corporate officer names, and lags the paid weekday 6:30 AM ET Pro ($49/mo) and Team ($99/mo) feeds by 4-5 days."
+    transport: [stdio]
+    official: true
+    tags: [sec-edgar, startup-funding, form-d, finance, data]
