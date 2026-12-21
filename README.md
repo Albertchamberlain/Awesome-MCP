@@ -272,6 +272,10 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 
 - [AIDriveLab AI News MCP](https://github.com/aidrivelab/ai-news-mcp) `remote` — Hosted Streamable HTTP MCP for AI industry news, with tools for latest headlines, keyword search, hot topics, story detail, and daily/weekly/monthly digests, plus article pictures; no auth required, MIT-licensed. — `news`, `ai-industry`, `hosted`, `streamable-http`
 
+### Observability
+
+- [NeoMundi Measurement MCP](https://github.com/neomundi-io/neomundi-measurement-mcp) ✅ `stdio` — Node.js stdio server that measures AI application responses through the hosted NeoMundi API using an API key. — `observability`, `evaluation`, `ai-measurement`
+
 ### Productivity
 
 - [All AI Data API](https://github.com/aifusionone/allai-mcp) `remote` — Hosted remote MCP server and REST API from All AI LLC for invoice and quote PDFs, template fill, fillable PDF and Word business documents, and calculators. 3 free trial calls a day, then one-time prepaid credit packs from $0.99 (no subscription) or per-call USDC on Base via x402. — `documents`, `invoices`, `pdf`, `calculators`
