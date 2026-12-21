@@ -1266,3 +1266,13 @@ entries:
     transport: [remote]
     official: true
     tags: [analytics, seo, ai-traffic, web-analytics]
+
+  - id: axivault-mcp-toolkit
+    name: AxiVault Security & DeFi MCP
+    kind: server
+    category: security
+    url: https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit
+    description: "MIT-licensed Python 3.10+ stdlib stdio server with free local/keyless read-only security tools (Cancun/Pectra EVM & EIP-7702 bytecode disassembler, offline MCP tool-poisoning & JSONL Base64 scanner, keyless OSV.dev + FIRST.org EPSS CVE gate, and SSRF-safe HTTP 402 preflight verifier) plus free preview_x402_sample previews; optional proprietary hosted Streamable HTTP gateway (https://x402.0xyyf.com/mcp) exposes x402 pay-per-call Web3 security & DeFi feeds ($0.05 Base USDC/call when a signed PAYMENT-SIGNATURE / X-PAYMENT header is attached)."
+    transport: [stdio, remote]
+    official: true
+    tags: [security, evm, supply-chain, mcp-security, defi, x402, read-only]
