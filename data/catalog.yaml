@@ -1325,3 +1325,13 @@ entries:
     transport: [remote]
     official: true
     tags: [game-dev, music, storytelling, web-apps, image-generation, remote]
+
+  - id: nova-research-civai
+    name: Nova Research (CIVAI)
+    kind: server
+    category: productivity
+    url: https://github.com/civai-technologies/research-agent-mcp-by-nova-civai
+    description: "Hosted, proprietary Streamable HTTP MCP server run by CIVAI with four read-only tools: deep web research, research report generation, live Google search with summaries, and a clarifying reply. Tool discovery is open; tool calls need a Nova account (OAuth or API key) and use paid Nova credits. The linked MIT repository holds client packaging only."
+    transport: [remote]
+    official: true
+    tags: [research, search, reports, oauth]
