@@ -229,6 +229,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 ### Developer Tools
 
 - [Agentlas OS](https://github.com/agentlas-ai/Agentlas-OS) `stdio` — Local-first agent OS for portable agent and team packages over MCP. — `coding`, `agents`, `runtime`
+- [App Weft](https://github.com/vishalbg02/AppWeft) `stdio` — Local stdio server for passing selected files and questions between signed-in Claude Code and Codex clients and saving their replies in a project. — `claude-code`, `codex`, `code-review`
 - [ax](https://github.com/Necmttn/ax) `stdio` — Local-first telemetry and memory graph for AI coding agents. — `coding`, `telemetry`, `local-first`
 - [Communicate Developer Docs MCP](https://communicate.so/developers) ✅ `remote` — Hosted Streamable HTTP server with three read-only tools for Communicate developer documentation, OpenAPI summaries, and support contact information; no account or API key required and no customer data access. — `documentation`, `api`, `developer-tools`
 - [Coop](https://github.com/coopwork-ai/coop) `remote` — Self-hosted Streamable HTTP server that several people connect their own AI agents to, sharing one project's files, commands, tasks, notes and file-clash warnings. — `collaboration`, `multi-agent`, `self-hosted`, `developer-tools`
