@@ -294,6 +294,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 - [Ironheights](https://github.com/Frank-Masciopinto/ironheights) `stdio` — Local, rule-based pre-install scanner for agent skills and MCP configs; check_skill grades a skill A-F for prompt injection, credential reads, remote-exec installs and persistence, and tool_manifest_check flags MCP tool-description drift. — `security`, `agent-skills`, `scanner`, `supply-chain`
 - [QuorumProof](https://quorumproof.com/mcp) `remote` — Free public read-only MCP server for deterministic SHA-256 and Ed25519 release evidence verification and .NET vs SQL Server rounding drift auditing. — `security`, `verification`, `sha256`, `ed25519`
 - [ShipReady Metrics](https://github.com/persooninc/shipreadymetrics-mcp) ✅ `remote` — Hosted MCP server that scans AI-built and vibe-coded apps for security and vulnerability gaps and turns the results into one fix-first queue. Read-only; reads public repositories only. — `security`, `vulnerability`, `code-scanning`, `vibe-coding`
+- [ZeroLog Firmware Index](https://firmware-index.zerolog.ch/) `remote` — Hosted read-only Streamable HTTP MCP server (https://firmware-index.zerolog.ch/mcp) for server, storage, networking, and UPS firmware versions, vendor security advisories, and CISA KEV status without an account or API key. — `security`, `firmware`, `advisories`, `kev`
 
 ### Social
 
