@@ -1082,7 +1082,7 @@ entries:
     kind: server
     category: finance
     url: https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/
-    description: "Check token contracts by network and compare swap or cross-chain bridge quotes over Streamable HTTP at `https://www.bitpont.com/api/v1/mcp`."
+    description: "Look up token contracts and quotes across swaps, bridges, lending and derivatives, prepare orders and Safe proposals, and submit signed transactions over Streamable HTTP at `https://www.bitpont.com/api/v1/mcp`."
     transport: [remote]
     official: true
     tags: [defi, swaps, bridges, token-discovery]
