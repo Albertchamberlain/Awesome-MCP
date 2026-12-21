@@ -184,6 +184,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 ### Browser
 
 - [Agent QA](https://github.com/vostride/agent-qa) `stdio` — MCP tools to author, validate, run, and inspect natural-language web, Android, and iOS tests; source-available under FSL-1.1-ALv2. — `testing`, `automation`, `web`, `mobile`
+- [Computer Use Mini](https://github.com/joenayer/computer-use-mini) `remote` — Background-first Chrome extension, OS accessibility, and PTY MCP server in a single Rust binary — controls your signed-in browser without stealing focus. — `browser`, `desktop`, `automation`, `rust`
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) `stdio` — Browser automation via Playwright — navigate, click, screenshot, extract content. — `browser`, `automation`, `microsoft`
 - [Puppeteer Server](https://github.com/modelcontextprotocol/servers-archived/tree/main/src/puppeteer) ✅ `stdio` — Headless Chrome automation for scraping and interaction. — `browser`, `chrome`
 
