@@ -1266,3 +1266,13 @@ entries:
     transport: [remote]
     official: true
     tags: [analytics, seo, ai-traffic, web-analytics]
+
+  - id: au-compliance-mcp
+    name: AU Compliance MCP
+    kind: server
+    category: data
+    url: https://theaiconsultancy.com.au/mcp-server/
+    description: Validates Australian Business Numbers by checksum, checks GST invoice arithmetic and retrieves public Australian data for agents.
+    transport: [stdio, remote]
+    official: false
+    tags: [australia, compliance, open-data]
