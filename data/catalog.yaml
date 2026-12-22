@@ -1266,3 +1266,12 @@ entries:
     transport: [remote]
     official: true
     tags: [analytics, seo, ai-traffic, web-analytics]
+  - id: quickads
+    name: QuickAds
+    kind: server
+    category: marketing
+    url: https://www.quickads.ai/mcp
+    description: Official hosted MCP server (https://api.brandbooster.ai/mcp-quickads, research-only https://api.brandbooster.ai/mcp-discover) for ad research on Meta, TikTok, YouTube, Google and LinkedIn ads that already ran, with brand ad mix, competitors, similar ads and video transcripts, plus image and video ad creation; OAuth 2.1 sign-in, research free with an account, creation uses paid credits.
+    transport: [remote]
+    official: true
+    tags: [advertising, ad-library, competitor-research, youtube-ads, marketing, remote]
