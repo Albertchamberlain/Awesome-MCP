@@ -1266,3 +1266,13 @@ entries:
     transport: [remote]
     official: true
     tags: [analytics, seo, ai-traffic, web-analytics]
+
+  - id: trustabl-agent-reliability-analyzer
+    name: Trustabl Agent Reliability Analyzer
+    kind: server
+    category: security
+    url: https://github.com/trustabl/agent-reliability-analyzer
+    description: "Local stdio MCP server (`trustabl mcp`) that scans AI agent and MCP server code for reliability and security misconfigurations with deterministic rules, then applies the suggested fixes as targeted edits. Runs entirely on your machine: no account, no code upload, no LLM."
+    transport: [stdio]
+    official: true
+    tags: [security, static-analysis, agent-reliability, sarif]
