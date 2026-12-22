@@ -1266,3 +1266,13 @@ entries:
     transport: [remote]
     official: true
     tags: [analytics, seo, ai-traffic, web-analytics]
+
+  - id: all-ai-forms-catalog
+    name: ALL AI FORMS Catalog
+    kind: server
+    category: productivity
+    url: https://allaiforms.com
+    description: Free, read-only hosted remote MCP server and JSON API from All AI LLC for searching a catalog of U.S. state and federal forms, templates, contracts, letters and workflow guides, with 5 tools and no key required.
+    transport: [remote]
+    official: false
+    tags: [forms, templates, documents, legal, read-only]
