@@ -360,6 +360,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 - [NKS Hub Catalog](https://katalog.nks-hub.cz/en/) `remote` — Editor-reviewed web catalog of websites and developer tools in English, Czech and Slovak with an AI and MCP servers category; its open-source MCP server entries are also published as the CC0 dataset open-lists/awesome-mcp-servers. — `directory`, `open-source`
 - [PlugMCP](https://plugmcp.ai) `remote` — Directory of MCP servers and agent skills, with its own MCP server for searching, comparing and getting client install configs. — `directory`, `agent-skills`
 - [Smithery](https://smithery.ai) `remote` — Curated MCP registry with one-click install flows for popular clients. — `directory`, `install`
+- [WebMCPly MCP Directory](https://webmcply.com/mcp-directory) `remote` — Searchable directory of MCP servers for AI agents organized by category, capability, and setup details. — `directory`, `search`
 
 <!-- CATALOG:REGISTRIES:END -->
 
