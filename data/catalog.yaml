@@ -1266,3 +1266,13 @@ entries:
     transport: [remote]
     official: true
     tags: [analytics, seo, ai-traffic, web-analytics]
+
+  - id: ai-fusion-one
+    name: AI Fusion One
+    kind: server
+    category: data
+    url: https://github.com/aifusionone/aifusionone-mcp
+    description: Hosted remote MCP server and REST API from All AI LLC for pay-per-call, source-attributed lookups, verification evidence and public-data checks such as SEC EDGAR filings, sanctions screening, email and website checks, recalls and weather alerts. 3 free trial calls a day, then pay per call with x402 USDC on Base or prepaid card credits.
+    transport: [remote]
+    official: false
+    tags: [data, public-data, verification, sec-edgar, x402]
