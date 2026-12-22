@@ -419,6 +419,16 @@ entries:
     official: false
     tags: [directory, install]
 
+  - id: webmcply-mcp-directory
+    name: WebMCPly MCP Directory
+    kind: registry
+    category: directory
+    url: https://webmcply.com/mcp-directory
+    description: Searchable directory of MCP servers for AI agents organized by category, capability, and setup details.
+    transport: [remote]
+    official: false
+    tags: [directory, search]
+
   - id: mcp-so
     name: MCP.so
     kind: registry
