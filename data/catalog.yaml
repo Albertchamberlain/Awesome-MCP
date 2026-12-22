@@ -1266,3 +1266,13 @@ entries:
     transport: [remote]
     official: true
     tags: [analytics, seo, ai-traffic, web-analytics]
+
+  - id: nano-currency-mcp-server
+    name: Nano Currency MCP Server
+    kind: server
+    category: finance
+    url: https://github.com/kilkelly/nano-currency-mcp-server
+    description: MIT Node.js stdio MCP server that sends Nano (XNO) from an agent-held account through a Nano node RPC, reads account and block info, and builds x402 PAYMENT-SIGNATURE headers for the Nano exact scheme; each send is capped at 0.01 XNO unless the user raises the cap in env.
+    transport: [stdio]
+    official: false
+    tags: [payments, crypto, nano, x402]
