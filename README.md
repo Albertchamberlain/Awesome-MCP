@@ -257,6 +257,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 
 ### Marketing
 
+- [Autotouch AI MCP](https://www.autotouch.ai/docs/api/connect-chatgpt-claude) ✅ `remote` — Hosted Streamable HTTP MCP server (https://app.autotouch.ai/api/connected-apps/mcp) for B2B account research, 5-provider verified email and mobile waterfall enrichment, Research Tables, CRM sync (Attio, HubSpot), and multichannel outbound sequences with OAuth authentication and 50 free trial credits. — `sales`, `b2b`, `crm`, `enrichment`
 - [GetLeads](https://www.getleads.io/mcp/) ✅ `remote` — Official hosted MCP server for AI agents to search and export B2B contacts and companies, count matches, find decision makers, and enrich records; OAuth 2.1 or API key authentication, with 1,000 free starter credits. — `b2b-data`, `lead-generation`, `sales`, `enrichment`
 - [NotFair](https://github.com/nowork-studio/NotFair) `stdio` — Open-source Claude Code skills for SEO, GEO, and paid ads — connects to Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP for live account data. — `seo`, `google-ads`, `meta-ads`, `marketing`
 - [Pipeyield](https://pipeyield.com/claude?utm_source=directory&utm_content=albertchamberlain) `remote` — Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews your Google Ads search terms and shows the spend on searches it suggests excluding. Hosted MCP server. Requires Pipeyield sign-in. — `google-ads`, `ppc`, `marketing`, `search-terms`

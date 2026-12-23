@@ -1266,3 +1266,13 @@ entries:
     transport: [remote]
     official: true
     tags: [analytics, seo, ai-traffic, web-analytics]
+
+  - id: autotouch-ai-mcp
+    name: Autotouch AI MCP
+    kind: server
+    category: marketing
+    url: https://www.autotouch.ai/docs/api/connect-chatgpt-claude
+    description: Hosted Streamable HTTP MCP server (https://app.autotouch.ai/api/connected-apps/mcp) for B2B account research, 5-provider verified email and mobile waterfall enrichment, Research Tables, CRM sync (Attio, HubSpot), and multichannel outbound sequences with OAuth authentication and 50 free trial credits.
+    transport: [remote]
+    official: true
+    tags: [sales, b2b, crm, enrichment, outreach, remote, streamable-http]
