@@ -589,6 +589,16 @@ entries:
     official: false
     tags: [agents, runtime, sandbox, sessions, audit, self-hosted]
 
+  - id: martllm
+    name: MartLLM
+    kind: server
+    category: media-creation
+    url: https://github.com/AL-Global-Org/martllm-claude-plugin
+    description: "Hosted Streamable HTTP MCP server at https://martllm.com/mcp/public for a paid model marketplace (image, video, music, speech, text) and product-page-to-JSON tools, so an agent can render product shots and short ad video from a product URL. Every call is quoted with a per-call cost ceiling before it runs, a failed job is not billed, and credit does not expire. Pay-as-you-go, no free tier; the public endpoint needs no key for read-only tools."
+    transport: [remote]
+    official: false
+    tags: [media, image-generation, video, ecommerce, ads, marketplace, remote]
+
   - id: orkas-videostudio
     name: OrkasVideoStudio
     kind: server
