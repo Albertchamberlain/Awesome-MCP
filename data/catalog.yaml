@@ -1266,3 +1266,13 @@ entries:
     transport: [remote]
     official: true
     tags: [analytics, seo, ai-traffic, web-analytics]
+
+  - id: giddh
+    name: Giddh
+    kind: server
+    category: finance
+    url: https://giddh.com/
+    description: Hosted MCP server for Giddh, a cloud-based accounting and financial management platform, offering documentation search and authenticated Giddh API calls for accounting, invoicing, GST, inventory and reports.
+    transport: [remote]
+    official: true
+    tags: [accounting, finance, gst, invoicing, oauth]
