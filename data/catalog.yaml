@@ -1266,3 +1266,13 @@ entries:
     transport: [remote]
     official: true
     tags: [analytics, seo, ai-traffic, web-analytics]
+
+  - id: getascraper-india-jobs
+    name: India Jobs MCP
+    kind: server
+    category: data
+    url: https://apify.com/getascraper/india-job-inventory-feed
+    description: Hosted Streamable HTTP MCP server on Apify that searches India job boards including Naukri, Instahyre, Internshala, CutShort and Apna, and can flag new or closed jobs. Apify OAuth or Bearer token ($5/mo free credit, pay per result above).
+    transport: [remote]
+    official: false
+    tags: [jobs, india, recruiting, remote, apify]
