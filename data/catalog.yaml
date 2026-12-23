@@ -1087,6 +1087,16 @@ entries:
     official: true
     tags: [finance, sec-filings, market-data, web-reading, pay-per-call]
 
+  - id: sliphaul
+    name: SlipHaul
+    kind: server
+    category: commerce
+    url: https://github.com/agrandrey-sys/sliphaul-examples
+    description: Hosted pay-per-call server with 14 freight paperwork tools for trucking carriers and AI agents (invoice packets, detention claims, carrier checks, IFTA prep, claims drafts and toll matching); tool calls need a prepaid API key.
+    transport: [remote]
+    official: true
+    tags: [trucking, freight, logistics, documents, pay-per-call]
+
   - id: eu-nordic-open-data-mcp
     name: EU & Nordic Open Data
     kind: server
