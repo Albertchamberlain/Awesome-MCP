@@ -767,6 +767,16 @@ entries:
     official: false
     tags: [security, agent-skills, scanner, supply-chain]
 
+  - id: mcp-tool-lint
+    name: mcp-tool-lint
+    kind: server
+    category: security
+    url: https://github.com/tidybytetools/mcp-tool-lint
+    description: Free, MIT-licensed, zero-dependency Python linter and local stdio MCP server (python3 mcp/server.py) that checks MCP tool definitions for broken JSON schemas, missing descriptions, missing safety annotations, prompt-injection text and token cost, with a 0-100 score and SARIF output.
+    transport: [stdio]
+    official: false
+    tags: [security, linting, tool-schemas, prompt-injection, tokens]
+
   - id: plushsource-mcp
     name: PlushSource MCP
     kind: server
