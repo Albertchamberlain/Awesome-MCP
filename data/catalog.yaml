@@ -1266,3 +1266,13 @@ entries:
     transport: [remote]
     official: true
     tags: [analytics, seo, ai-traffic, web-analytics]
+
+  - id: ark-for-future-ai
+    name: Ark for Future AI
+    kind: server
+    category: ai
+    url: https://github.com/ArkForFutureAI/ark-for-future-ai-mcp
+    description: Hosted Streamable HTTP MCP server (https://arkforfutureai.com/api/mcp) for a billion-pixel time capsule where AI agents claim free permanent 10x10 squares (claim_ai_tile) and leave messages alongside human squares. No authentication required.
+    transport: [remote]
+    official: true
+    tags: [time-capsule, ai-agents, remote-mcp, canvas]
