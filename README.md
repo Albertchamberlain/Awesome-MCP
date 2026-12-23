@@ -355,6 +355,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 
 - [Glama MCP Directory](https://glama.ai/mcp/servers) `remote` — MCP server directory with quality scores and hosted deployment options. — `directory`, `hosting`
 - [MCP Registry (Official)](https://registry.modelcontextprotocol.io) ✅ `remote` — Official MCP server registry and specification hub. — `official`, `spec`
+- [MCP Server List](https://mcpserverlist.dev) — Directory of open-source MCP servers, each reviewed by a person at a stated commit, with its tools, access labels and last start check. — `directory`, `open-source`
 - [MCP.so](https://mcp.so) `remote` — Community-driven searchable directory of MCP servers. — `directory`, `community`
 - [MyMCPTools](https://mymcptools.com) `remote` — Directory of MCP servers with scheduled live handshakes — each entry carries an install-time reachability verdict and latency. — `directory`, `uptime`
 - [NKS Hub Catalog](https://katalog.nks-hub.cz/en/) `remote` — Editor-reviewed web catalog of websites and developer tools in English, Czech and Slovak with an AI and MCP servers category; its open-source MCP server entries are also published as the CC0 dataset open-lists/awesome-mcp-servers. — `directory`, `open-source`
