@@ -1017,6 +1017,16 @@ entries:
     official: false
     tags: [google-ads, ppc, marketing, search-terms]
 
+  - id: redcopilot
+    name: RedCopilot
+    kind: server
+    category: marketing
+    url: https://redcopilot.certifiedkarma.com/reddit-mcp/
+    description: Hosted Streamable HTTP MCP server (https://api.certifiedkarma.com/mcp, OAuth 2.1) with seven read-only Reddit tools for marketing research, covering trending posts per subreddit, keyword search of recent posts and comments, subreddit activity and busiest hours, subreddit discovery and public user history. Nothing is posted to Reddit; MCP tool calls need a paid plan.
+    transport: [remote]
+    official: true
+    tags: [reddit, market-research, social-listening, read-only]
+
   - id: zeroai-mcp
     name: ZeroAi MCP
     kind: server
