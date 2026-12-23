@@ -1266,3 +1266,13 @@ entries:
     transport: [remote]
     official: true
     tags: [analytics, seo, ai-traffic, web-analytics]
+
+  - id: customermates
+    name: Customermates
+    kind: server
+    category: productivity
+    url: https://customermates.com/en/docs/mcp
+    description: Hosted Streamable HTTP MCP server (https://customermates.com/api/v1/mcp) of the Customermates CRM. Reads and writes contacts, organizations, deals, dated next steps and a knowledge base with the permissions of the signed-in user; OAuth or API key. Source-available and self-hostable; free plan for one person with 250 records, 30 requests per minute and 200 per day.
+    transport: [remote]
+    official: true
+    tags: [crm, sales, contacts, follow-up, self-hosted, remote]
