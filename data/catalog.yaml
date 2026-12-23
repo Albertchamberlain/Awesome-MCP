@@ -519,6 +519,16 @@ entries:
     official: true
     tags: [debug, devtools]
 
+  - id: taskade-cli
+    name: Taskade CLI
+    kind: framework
+    category: tooling
+    url: https://github.com/taskade/cli
+    description: Connects Claude Code, Codex, Grok Build (formerly Cursor) or VS Code to the hosted Taskade MCP server, shows the change first, and shows why a connection fails.
+    transport: [remote]
+    official: true
+    tags: [cli, setup, devtools]
+
   - id: pocket-drives
     name: Pocket Drives
     kind: server

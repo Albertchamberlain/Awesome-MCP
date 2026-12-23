@@ -376,6 +376,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 ### Tooling
 
 - [MCP Inspector](https://github.com/modelcontextprotocol/inspector) ✅ `stdio` — Visual debugging tool for testing MCP servers during development. — `debug`, `devtools`
+- [Taskade CLI](https://github.com/taskade/cli) ✅ `remote` — Connects Claude Code, Codex, Grok Build (formerly Cursor) or VS Code to the hosted Taskade MCP server, shows the change first, and shows why a connection fails. — `cli`, `setup`, `devtools`
 
 <!-- CATALOG:SDKS:END -->
 
