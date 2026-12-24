@@ -1167,6 +1167,16 @@ entries:
     official: false
     tags: [blockchain, rpc, solana, evm, x402]
 
+  - id: moltnode
+    name: MoltNode
+    kind: server
+    category: data
+    url: https://github.com/tuantqse90/moltnode-mcp
+    description: Keyless JSON-RPC for many blockchains behind one endpoint, as a hosted Streamable HTTP MCP server at https://moltnode.ag/mcp and an MIT stdio bridge on npm (moltnode-mcp); no account or API key. It reads chain data and can relay a transaction the user already signed; it holds no keys and signs nothing.
+    transport: [remote, stdio]
+    official: false
+    tags: [blockchain, rpc, crypto, multichain]
+
   - id: scrapingrabbit-mcp
     name: ScrapingRabbit
     kind: server
