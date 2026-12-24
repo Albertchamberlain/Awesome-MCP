@@ -1272,7 +1272,7 @@ entries:
     kind: server
     category: developer-tools
     url: https://github.com/shareefsakk2/shellleap
-    description: Desktop SSH and SFTP client for Windows, Linux and macOS with a built-in local stdio MCP server, so a coding agent can use the servers saved in the app with a per-server access level (read only, ask before changes, full control) and without seeing passwords or keys.
+    description: Desktop SSH and SFTP client for Windows, Linux and macOS with a built-in local stdio MCP server, so a coding agent can use the servers saved in the app with a per-server access level (read only, ask before changes, full control).
     transport: [stdio]
     official: false
     tags: [ssh, sftp, devops, desktop]
