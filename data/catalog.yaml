@@ -1266,3 +1266,13 @@ entries:
     transport: [remote]
     official: true
     tags: [analytics, seo, ai-traffic, web-analytics]
+
+  - id: tenderline-uk
+    name: Tenderline.uk
+    kind: server
+    category: analytics
+    url: https://tenderline.uk/ai-assistant
+    description: Hosted Streamable HTTP MCP server (https://mcp.tenderline.uk/mcp) for UK public procurement intelligence: search live Find a Tender and Contracts Finder notices, profile contracting authorities and winning suppliers, look up CPV codes, and review lot-level competition with OAuth 2.1.
+    transport: [remote]
+    official: true
+    tags: [uk-procurement, tenders, ocds, analytics, public-records]
