@@ -1325,3 +1325,13 @@ entries:
     transport: [remote]
     official: true
     tags: [game-dev, music, storytelling, web-apps, image-generation, remote]
+
+  - id: grades-reviews-mcp
+    name: Grades.com Reviews MCP
+    kind: server
+    category: marketing
+    url: https://github.com/smart-sites/grades-reviews-mcp
+    description: "Official hosted Streamable HTTP MCP server (https://mcp.grades.com/mcp) for review management: 299 tools and 18 prompts to read and search a business's reviews across review sites and locations, draft and post review replies, send review requests by email or SMS, file review disputes, report what AI assistants say about the business, and manage settings and plans. OAuth 2.1 (scopes reviews:read, reviews:write, companies:read, companies:write, directory:read) or API key; Grades.com account required (paid plans from $29 per location a month, 14-day free trial)."
+    transport: [remote]
+    official: true
+    tags: [reviews, reputation-management, marketing, oauth]
