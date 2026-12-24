@@ -1266,3 +1266,13 @@ entries:
     transport: [remote]
     official: true
     tags: [analytics, seo, ai-traffic, web-analytics]
+
+  - id: magent
+    name: Magent
+    kind: server
+    category: health
+    url: https://magentlab.com/docs/mcp
+    description: Hosted Streamable HTTP MCP server (https://api.magentlab.com/mcp) and npm stdio wrapper (@magentlab/mcp) providing 842 cited clinical calculators plus ICD-10-CM, RxNorm, and LOINC code lookup, paid per call ($0.005 USDC on Base via x402). Not a medical device.
+    transport: [stdio, remote]
+    official: true
+    tags: [health, clinical-calculators, icd-10, rxnorm, loinc, medical, x402, remote]
