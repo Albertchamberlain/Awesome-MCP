@@ -243,6 +243,10 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 - [threenative-sculpt-mcp](https://github.com/ThreeNativeHQ/threenative-sculpt-mcp) `stdio` — Local stdio MCP server with twelve fail-closed tools that turn a reference image into user-owned procedural Three.js source; it validates plans, specs and capture comparisons and never generates source or launches a browser. — `threejs`, `3d`, `sculpting`, `procedural`
 - [usb-rea](https://github.com/emirmrkaljevic/usb-rea) `stdio` — Local stdio MCP server and CLI that infers a USB device protocol from a vendor-app capture and writes a pyusb driver, with packet-level evidence. — `usb`, `reverse-engineering`, `drivers`, `hardware`
 
+### Directory
+
+- [ChordSI](https://github.com/tuantqse90/chordsi) `remote` — Hosted Streamable HTTP MCP server at https://chordsi.xyz/mcp to search, read and install the MIT web3 Agent Skills in Chord's store (token safety, wallet PnL, approval and scam checks, unsigned swaps); search, read and install need no key, and metered skill calls have a free monthly allowance, then draw a prepaid credit the owner tops up with a signed stablecoin payment. — `agent-skills`, `crypto`, `defi`, `wallet-security`
+
 ### Finance
 
 - [Creditable Research](https://github.com/FlicLabs/creditable-mcp) `stdio` — Search investor pitch routes, deck requirements and startup credit programs offline using a dated snapshot. — `fundraising`, `startup-credits`, `investors`

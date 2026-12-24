@@ -479,6 +479,16 @@ entries:
     official: true
     tags: [official, spec]
 
+  - id: chordsi
+    name: ChordSI
+    kind: server
+    category: directory
+    url: https://github.com/tuantqse90/chordsi
+    description: Hosted Streamable HTTP MCP server at https://chordsi.xyz/mcp to search, read and install the MIT web3 Agent Skills in Chord's store (token safety, wallet PnL, approval and scam checks, unsigned swaps); search, read and install need no key, and metered skill calls have a free monthly allowance, then draw a prepaid credit the owner tops up with a signed stablecoin payment.
+    transport: [remote]
+    official: false
+    tags: [agent-skills, crypto, defi, wallet-security, skills]
+
   - id: mcp-python-sdk
     name: MCP Python SDK
     kind: framework
