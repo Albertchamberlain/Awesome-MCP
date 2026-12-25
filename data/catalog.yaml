@@ -1325,3 +1325,13 @@ entries:
     transport: [remote]
     official: true
     tags: [game-dev, music, storytelling, web-apps, image-generation, remote]
+
+  - id: motionprompt
+    name: MotionPrompt MCP
+    kind: server
+    category: media-creation
+    url: https://github.com/dxstudiobiz-oss/awesome-ai-video-prompts
+    description: Zero-dependency read-only stdio MCP server that searches a large AI video prompt catalog by keyword, model, category, ratio and duration and returns prompt text, source links and gallery URLs for Claude Code, Cursor, Codex and any MCP client. No API key, login or npm install; Node.js 18+.
+    transport: [stdio]
+    official: true
+    tags: [video, ai-video, prompts, creative, motion-design]
