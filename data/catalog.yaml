@@ -1266,3 +1266,13 @@ entries:
     transport: [remote]
     official: true
     tags: [analytics, seo, ai-traffic, web-analytics]
+
+  - id: blazly
+    name: Blazly
+    kind: server
+    category: marketing
+    url: https://docs.blazly.ai/docs/blazly/mcp-tools
+    description: Hosted MCP server for SEO, GEO and AI visibility work, including site audits, keyword research, AI visibility tracking, blog writing and publishing.
+    transport: [remote]
+    official: true
+    tags: [seo, geo, ai-visibility, marketing]
