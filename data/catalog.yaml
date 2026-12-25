@@ -339,6 +339,16 @@ entries:
     official: false
     tags: [sports, odds, player-props]
 
+  - id: sportscore
+    name: SportScore
+    kind: server
+    category: sports
+    url: https://github.com/Backspace-me/sportscore-mcp
+    description: Live and recent matches, match details, team schedules, standings, top scorers, player stats and knockout brackets for football, basketball, cricket and tennis, via npx or the hosted endpoint https://mcp.sportscore.com/mcp; no API key.
+    transport: [stdio, remote]
+    official: false
+    tags: [sports, football, basketball, cricket, tennis]
+
   - id: cursor
     name: Cursor
     kind: client
