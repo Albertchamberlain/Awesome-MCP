@@ -1266,3 +1266,12 @@ entries:
     transport: [remote]
     official: true
     tags: [analytics, seo, ai-traffic, web-analytics]
+  - id: clayton-cybersecurity-mcp
+    name: Clayton Cybersecurity MCP
+    kind: server
+    category: security
+    url: https://github.com/claytoncybersecurity/claytoncyber-mcp
+    description: Hosted Streamable HTTP security, DevSecOps, and passive OSINT MCP server with scoped endpoints (/mcp/secops, /mcp/devsecops, /mcp/osint, /mcp/privacy) for static IaC, cloud, CI/CD, API, and MCP config auditing plus BGP/RPKI, OpenPGP, and RDAP lookups.
+    transport: [remote]
+    official: false
+    tags: [security, devsecops, osint, compliance, cloud]
