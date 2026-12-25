@@ -1325,3 +1325,13 @@ entries:
     transport: [remote]
     official: true
     tags: [game-dev, music, storytelling, web-apps, image-generation, remote]
+
+  - id: blazly
+    name: Blazly
+    kind: server
+    category: marketing
+    url: https://docs.blazly.ai/docs/blazly/mcp-tools
+    description: "Hosted Streamable HTTP MCP server at https://app.blazly.ai/mcp for SEO, GEO and AI visibility work, including site audits, keyword research, AI visibility tracking, blog writing and publishing. A paid Blazly plan (Basic $29/mo or above) and a project API key are required; the Free plan has no MCP access."
+    transport: [remote]
+    official: true
+    tags: [seo, geo, ai-visibility, marketing]
