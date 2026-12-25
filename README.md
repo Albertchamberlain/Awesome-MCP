@@ -309,6 +309,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 
 - [Live Tennis API](https://github.com/livetennisapi/livetennisapi-mcp) `stdio` — Real-time tennis match state (score, server, three-valued break-point, retirement/walkover/completed) plus players, rankings, Elo, and fixtures. — `tennis`, `sports`, `real-time`, `data`
 - [ParlayAPI](https://github.com/JacobiusMakes/parlay-api-mcp) `stdio` — Sports odds, player props, public event discovery, and account usage; account data tools use each user's own API key and allowances, with free and paid API tiers. — `sports`, `odds`, `player-props`
+- [SportScore](https://github.com/Backspace-me/sportscore-mcp) `stdio`, `remote` — Live and recent matches, match details, team schedules, standings, top scorers, player stats and knockout brackets for football, basketball, cricket and tennis, via npx or the hosted endpoint https://mcp.sportscore.com/mcp; no API key. — `sports`, `football`, `basketball`, `cricket`
 - [SportsDataHQ](https://github.com/sports-data-hq/sports-data-mcp-server) `remote` — Hosted MCP server for NHL, NFL, NBA, MLB, soccer, tennis, golf, UFC and cricket: schedules, play-by-play, stats and ratings, with OAuth sign-in and free monthly credits. — `sports`, `stats`, `play-by-play`, `remote`
 
 ### Web
