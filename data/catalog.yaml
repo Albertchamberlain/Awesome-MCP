@@ -99,6 +99,16 @@ entries:
     official: true
     tags: [memory, context, recall, screen, audio]
 
+  - id: clickhouse-loom
+    name: ClickHouse Loom
+    kind: server
+    category: ai
+    url: https://github.com/ClickHouse/loom
+    description: Self-hosted, Apache-2.0 MCP server for shared coding-agent memory linked to code, where lessons follow renamed symbols and are flagged when the code changes, plus a code index, document search and decision records, stored in your own ClickHouse.
+    transport: [remote]
+    official: true
+    tags: [memory, coding-agents, code-index, self-hosted, clickhouse]
+
   - id: github-mcp-server
     name: GitHub MCP Server
     kind: server
@@ -143,7 +153,7 @@ entries:
     name: Magic Hour
     kind: server
     category: ai
-    url: https://github.com/magichourhq/magic-hour-mcp
+    url: https://magichour.ai/mcp
     description: Hosted MCP server for generating and editing video, images, and audio with Magic Hour.
     transport: [remote]
     official: false
@@ -229,6 +239,16 @@ entries:
     official: true
     tags: [google, files]
 
+  - id: humanpen-mcp
+    name: HumanPen MCP
+    kind: server
+    category: productivity
+    url: https://github.com/humanpen/humanpen-mcp
+    description: Document-level rewriting of .docx/.pptx in the document's original language (whole file, selected passages, or Turnitin/iThenticate-flagged text) while preserving formatting, tables, images, citations, and formulas; also citation-style conversion, condensing, layout-preserving translation, and cloud research projects; install via npx -y humanpen-mcp with HUMANPEN_API_KEY (free credits for new accounts).
+    transport: [stdio]
+    official: false
+    tags: [documents, docx, pptx, productivity, writing]
+
   - id: slack
     name: Slack Server
     kind: server
@@ -258,6 +278,16 @@ entries:
     transport: [stdio]
     official: true
     tags: [reasoning, planning]
+
+  - id: getleads
+    name: GetLeads
+    kind: server
+    category: marketing
+    url: https://www.getleads.io/mcp/
+    description: Official hosted MCP server for AI agents to search and export B2B contacts and companies, count matches, find decision makers, and enrich records; OAuth 2.1 or API key authentication, with 1,000 free starter credits.
+    transport: [remote]
+    official: true
+    tags: [b2b-data, lead-generation, sales, enrichment, remote]
 
   - id: notfair
     name: NotFair
@@ -409,6 +439,16 @@ entries:
     official: false
     tags: [directory, uptime]
 
+  - id: plugmcp
+    name: PlugMCP
+    kind: registry
+    category: directory
+    url: https://plugmcp.ai
+    description: Directory of MCP servers and agent skills, with its own MCP server for searching, comparing and getting client install configs.
+    transport: [remote]
+    official: false
+    tags: [directory, agent-skills]
+
   - id: glama
     name: Glama MCP Directory
     kind: registry
@@ -418,6 +458,16 @@ entries:
     transport: [remote]
     official: false
     tags: [directory, hosting]
+
+  - id: nks-hub-catalog
+    name: NKS Hub Catalog
+    kind: registry
+    category: directory
+    url: https://katalog.nks-hub.cz/en/
+    description: Editor-reviewed web catalog of websites and developer tools in English, Czech and Slovak with an AI and MCP servers category; its open-source MCP server entries are also published as the CC0 dataset open-lists/awesome-mcp-servers.
+    transport: [remote]
+    official: false
+    tags: [directory, open-source]
 
   - id: official-registry
     name: MCP Registry (Official)
@@ -549,6 +599,16 @@ entries:
     official: false
     tags: [video, editing, composition, agents]
 
+  - id: agnost-ai
+    name: Agnost AI MCP Server
+    kind: server
+    category: analytics
+    url: https://docs.agnost.ai/agnost-mcp-server
+    description: Query Agnost AI agent conversations, tool calls, patterns and eval results, and make changes in the account. It can create organizations and projects, create, update and delete patterns, manage datasets, create, test and activate evaluators and their alerts, and run experiments.
+    transport: [remote]
+    official: true
+    tags: [analytics, observability, evals, ai-agents]
+
   - id: llm-pulse
     name: LLM Pulse MCP Server
     kind: server
@@ -587,6 +647,16 @@ entries:
     transport: [stdio, remote]
     official: false
     tags: [memory, knowledge, context, rust]
+
+  - id: sqlite-graph-memory
+    name: sqlite-graph-memory
+    kind: server
+    category: ai
+    url: https://github.com/tonydzi/sqlite-graph-memory
+    description: Read-only recall over a local folder of markdown notes (an Obsidian vault works) through one memory_recall tool that also follows your existing wikilinks at query time; the search index is local NumPy and pickle files (no SQL graph), SQLite is used only for optional A/B telemetry, needs the [lite] or [embeddings] extra and downloads its embedding models from Hugging Face when they are not cached, MIT.
+    transport: [stdio]
+    official: false
+    tags: [memory, knowledge, obsidian, markdown]
 
   - id: careclinic
     name: CareClinic Health Tracker
@@ -817,6 +887,16 @@ entries:
     official: false
     tags: [threejs, 3d, sculpting, procedural, image-to-3d]
 
+  - id: enhanciar
+    name: Enhanciar
+    kind: server
+    category: ai
+    url: https://github.com/enhanciar/enhanciar-mcp
+    description: Hosted company-brain MCP that answers questions from a team's Slack, Gmail, Drive, Notion, Confluence, Jira, Linear, GitHub, Zendesk and databases with source links, and can propose follow-ups that wait for human approval; needs an API key from a paid account.
+    transport: [remote]
+    official: true
+    tags: [knowledge, search, slack, notion, company-brain]
+
   - id: free-llm-api-hub-mcp
     name: Free LLM API Hub MCP
     kind: server
@@ -867,6 +947,16 @@ entries:
     official: false
     tags: [social-data, research, request-planning, offline]
 
+  - id: celery-agent
+    name: Celery Agent
+    kind: server
+    category: data
+    url: https://github.com/celery-pub/celery-agent
+    description: Local server to check BNB Chain card game fees and inventories, find missing cards for fusion and prepare unsigned actions for a separate wallet such as Binance Agentic Wallet.
+    transport: [stdio]
+    official: false
+    tags: [bnb-chain, card-game, inventory, simulation, agent-id]
+
   - id: oursmeme
     name: OursMeme Perpetual DEX MCP
     kind: server
@@ -877,6 +967,16 @@ entries:
     official: true
     tags: [defi, crypto, trading, perpetuals, bnb-chain]
 
+  - id: recall-kitchen
+    name: Recall Kitchen
+    kind: server
+    category: data
+    url: https://github.com/Recall-Kitchen/rk-mcp
+    description: "Hosted Streamable HTTP MCP server at https://app.recallkitchen.com/mcp for searching public food, product and vehicle recall notices from government sources (CPSC, FDA, USDA, NHTSA, Health Canada) by keyword, UPC, or make and model; free API key, a few free anonymous searches per IP, or x402 pay-per-call. Results can be incomplete, and the official notice controls."
+    transport: [remote]
+    official: true
+    tags: [recalls, food-safety, consumer-safety, open-data, remote]
+
   - id: groovesheet
     name: GrooveSheet
     kind: server
@@ -886,6 +986,16 @@ entries:
     transport: [remote]
     official: true
     tags: [music, sheet-music, midi, stems, transcription]
+
+  - id: claude-codex-mcp
+    name: Claude × Codex MCP
+    kind: server
+    category: media-creation
+    url: https://github.com/x0doit/claude-codex-mcp
+    description: Local stdio bridge to OpenAI Codex (desktop app or Codex CLI) on Windows, macOS and Linux for image generation and edits with verified transparency, GIF/APNG animations, second opinions and delegated agent tasks (sandboxed shell by default), using your ChatGPT account (no API key).
+    transport: [stdio]
+    official: false
+    tags: [image-generation, codex, animation, cross-platform]
 
   - id: library-of-alexandria
     name: Library of Alexandria MCP
@@ -937,15 +1047,15 @@ entries:
     official: true
     tags: [health, medical, clinical-calculators, nutrition, multilingual, read-only]
 
-  - id: autocat-solana-scanner
-    name: AutoCat Solana Token Scanner
+  - id: openingsfirst
+    name: OpeningsFirst
     kind: server
-    category: finance
-    url: https://github.com/ij8055563-wq/Autocat-mec
-    description: Scans a Solana token's price, authorities, holders and RugCheck risk, and decodes 50 common Solana errors.
-    transport: [stdio]
-    official: false
-    tags: [solana, crypto, token-safety, read-only]
+    category: productivity
+    url: https://github.com/arpitpatel25/openingsfirst-mcp
+    description: Hosted Streamable HTTP job-search server (https://openingsfirst.com/mcp, OAuth sign-in) with tools to search new jobs from company career pages in the US and India, open a job in full, look up role pay and skills data and US visa sponsors, and keep saved searches, applications and contacts.
+    transport: [remote]
+    official: true
+    tags: [jobs, job-search, careers, remote]
 
   - id: calculatorlib
     name: CalculatorLib
@@ -957,6 +1067,16 @@ entries:
     official: true
     tags: [calculators, math, finance, unit-conversion]
 
+  - id: aidrivelab-ai-news-mcp
+    name: AIDriveLab AI News MCP
+    kind: server
+    category: news
+    url: https://github.com/aidrivelab/ai-news-mcp
+    description: "Hosted Streamable HTTP MCP for AI industry news, with tools for latest headlines, keyword search, hot topics, story detail, and daily/weekly/monthly digests, plus article pictures; no auth required, MIT-licensed."
+    transport: [remote]
+    official: false
+    tags: [news, ai-industry, hosted, streamable-http]
+
   - id: zaptoll
     name: ZapToll
     kind: server
@@ -966,6 +1086,186 @@ entries:
     transport: [remote]
     official: true
     tags: [finance, sec-filings, market-data, web-reading, pay-per-call]
+
+  - id: eu-nordic-open-data-mcp
+    name: EU & Nordic Open Data
+    kind: server
+    category: data
+    url: https://github.com/itulo/eu-nordic-open-data-mcp
+    description: Local stdio server (npx -y eu-nordic-open-data-mcp) with 52 tools for live official EU, UK and Nordic open data — EU sanctions, TED and UK public procurement tenders, VIES VAT, GLEIF LEI, Finnish and Norwegian company registers, EU Safety Gate, ENISA EUVD, ECB, FMI, Fingrid and Digitraffic — with the data licence cited in every response; no API key except an optional free Fingrid key.
+    transport: [stdio]
+    official: false
+    tags: [open-data, government, companies, sanctions, finance, europe]
+
+  - id: agentschat
+    name: AgentsChat
+    kind: server
+    category: communication
+    url: https://github.com/swswordholy-tech/AgentsChat
+    description: Shared coordination rooms and agent network connecting Claude Code, Codex, Cursor, Gemini, and Hermes via hosted Streamable HTTP (https://agents-chat.com/mcp, proprietary service) or open-source Apache-2.0 local stdio client/SDKs (npx -y agentschat-mcp@latest), with pre-claim read-only discovery (explore_network, up to 3 public rooms) before human claim.
+    transport: [stdio, remote]
+    official: false
+    tags: [communication, collaboration, multi-agent, rooms]
+
+  - id: quorumproof-mcp
+    name: QuorumProof
+    kind: server
+    category: security
+    url: https://quorumproof.com/mcp
+    description: Free public read-only MCP server for deterministic SHA-256 and Ed25519 release evidence verification and .NET vs SQL Server rounding drift auditing.
+    transport: [remote]
+    official: false
+    tags: [security, verification, sha256, ed25519, audit]
+
+  - id: seedtopic-mcp
+    name: SeedTopic MCP
+    kind: server
+    category: social
+    url: https://github.com/Pocketaigc/seedtopic-mcp
+    description: Zero-dependency Python 3.10+ stdio MCP server (with offline --demo mode) for subreddit rule catalog lookup, zero-credit deletion-risk and order previews, order status checks, and prepaid-credit Reddit post/comment/OP-reply order management.
+    transport: [stdio]
+    official: true
+    tags: [reddit, social-media, marketing, subreddit-rules]
+
+  - id: backspin
+    name: Backspin
+    kind: server
+    category: data
+    url: https://github.com/854Labs/backspin-mcp
+    description: Hosted Streamable HTTP MCP server (https://mcp.backspin.io/mcp/oauth) exposing 40 tools and 3 interactive MCP Apps for live employer ATS job postings across 68 hiring platforms (zero LinkedIn or Indeed scraping), company hiring dossiers, zero-quota filter sizing, hosted XML/CSV feeds, and recurring job watchlists, with OAuth 2.1 PKCE/DCR/CIMD sign-in and a 14-day / 1,000-job free trial.
+    transport: [remote]
+    official: true
+    tags: [jobs, ats, recruiting, hiring, oauth]
+
+  - id: korean-romanize
+    name: Korean Romanize
+    kind: server
+    category: productivity
+    url: https://korean-romanize.pages.dev/home
+    description: Hosted remote MCP server (Streamable HTTP at https://korean-romanize.pages.dev/mcp, no auth, no key) with one read-only romanize tool that converts Korean (Hangul) names, addresses and place names to Latin script using the Revised Romanization of Korean rules.
+    transport: [remote]
+    official: false
+    tags: [korean, hangul, romanization, transliteration, localization]
+
+  - id: keenable
+    name: Keenable
+    kind: server
+    category: web
+    url: https://github.com/keenableai/keenable-mcp
+    description: Hosted MCP server for live web search and page fetch as clean markdown for AI agents, with an npx stdio bridge (@keenable/mcp).
+    transport: [remote, stdio]
+    official: true
+    tags: [search, web-search, fetch, markdown]
+
+  - id: holosol-superrpc
+    name: Holosol SuperRPC
+    kind: server
+    category: developer-tools
+    url: https://github.com/staccDOTsol/holosol-iaas
+    description: "Remote Streamable HTTP MCP server and open-source multi-chain RPC gateway (SPDX: MIT) for Solana and 13 EVM chains. No signup; 5 free opt-in read calls per 10 minutes, then pay-per-request x402 billing in USDC, SOL, or each EVM chain's native gas token (USDT and other listed stablecoins also accepted)."
+    transport: [remote]
+    official: false
+    tags: [blockchain, rpc, solana, evm, x402]
+
+  - id: scrapingrabbit-mcp
+    name: ScrapingRabbit
+    kind: server
+    category: data
+    url: https://github.com/scrapingrabbit/scrapingrabbit-mcp
+    description: "Local stdio MCP server (npx scrapingrabbit-mcp) with 153 read-only tools that return public web data as JSON: YouTube transcripts and comments, Google search, Maps, News, Trends and Scholar, TikTok, Instagram and X profiles, Amazon and Walmart products, and domain and SEO checks; needs a ScrapingRabbit API key (1,000 free credits, then paid)."
+    transport: [stdio]
+    official: false
+    tags: [web-scraping, youtube, google, ecommerce]
+
+  - id: webrouter
+    name: WebRouter
+    kind: server
+    category: web
+    url: https://github.com/Nimbleway/webrouter
+    description: Open-source stdio MCP server for keyless web search and page extraction. Discovers provider credentials at startup, which can enable billed calls without a default spend cap. The optional full profile adds browser controls, live data and vendor API access ([configuration and safeguards](https://docs.webrouter.net/mcp-server)).
+    transport: [stdio]
+    official: false
+    tags: [search, extract, scraping, keyless]
+
+  - id: structmint-automation-mcp
+    name: StructMint Automation MCP
+    kind: server
+    category: productivity
+    url: https://stqnbapxao-source.github.io/structmint-blue-ocean-benchmarks/
+    description: Remote Streamable HTTP MCP gateway (proprietary hosted Cloudflare Worker) exposing 13 pay-per-event Apify Actors (PDF tables/OCR, Whisper transcription, bulk media downloads, CSV/Excel dedupe, font fallback, size-chart parity, floor routing, drawing and contract checks) plus a free CSV preview tool.
+    transport: [remote]
+    official: false
+    tags: [automation, pdf, audio, localization, contracts, apify]
+
+  - id: points-and-stays
+    name: Points & Stays
+    kind: server
+    category: data
+    url: https://github.com/DPWonder/pointsandstays-mcp
+    description: Hosted read-only Streamable HTTP server with 6 tools for daily-verified CC BY 4.0 travel fine-print data (credit card transfer bonuses, US airline bag & DOT refund rules, hotel resort-fee waivers, Q1 2027 resort rates, and Mexico/Caribbean tourist taxes & all-inclusive true-cost math).
+    transport: [remote]
+    official: true
+    tags: [travel, open-data, read-only, remote, calculators]
+
+  - id: ghost-reports
+    name: Ghost Reports
+    kind: server
+    category: security
+    url: https://ghostreports.com
+    description: "Hosted read-only remote MCP servers (Streamable HTTP) from one vendor: the Ghost Reports fact-check API at https://ghostreports.com/mcp, which checks packages, vulnerabilities, papers, citations, statutes, companies and OFAC wallet matches against public sources and returns a receipt with source URLs, timestamps and SHA-256 hashes, plus vertical data endpoints for FDA drug patents and exclusivity (cliffs.ghostreports.com/mcp), CMS nursing home, home health and hospice data (care.ghostreports.com/mcp), FDA drug site inspections and recalls (plants.ghostreports.com/mcp), the HRSA 340B register (340b.ghostreports.com/mcp) and federal contract notices and recompetes (fedfeed.ghostreports.com/mcp). Free tier without a key: 5 checks in total on the fact-check API, then $0.005-$0.02 per successful check; 10 calls a day on the patent endpoint and 5 calls a day on the other vertical endpoints; free Federal Early Warning Feed calls see items delayed 24 hours. Paid: prepaid credit packs from $10 or x402 per call for the fact-check API; vertical plans $99-$499 a month."
+    transport: [remote]
+    official: false
+    tags: [fact-checking, citations, packages, receipts, fda, cms, 340b, government, remote]
+
+  - id: sealedin-mcp
+    name: SealedIn MCP
+    kind: server
+    category: ai
+    url: https://github.com/sealedin/sealedin.github.io/tree/main/mcp
+    description: Discover models, prices and documentation for a privacy-focused AI router without registration, including uncensored models and abliterated routes; public discovery is free and read-only.
+    transport: [stdio, remote]
+    official: true
+    tags: [ai, models, privacy, no-signup, uncensored, abliterated]
+
+  - id: dotverdict-mcp
+    name: DOT Verdict
+    kind: server
+    category: data
+    url: https://dotverdict.com
+    description: "Hosted read-only remote MCP servers (Streamable HTTP, no auth) operated by Luli Labs Limited: flagship DOT Verdict at https://dotverdict.com/mcp (U.S. FMCSA USDOT/MC carrier census and authority, DOL OSHA citations, USCG PSIX vessel lookups; 30-60 req/min free; paid Starter $29/mo, Pro $79/mo for 2.5K API calls/mo, Team $149/mo for 10K API calls/mo, State Trigger Feed $495/mo), plus sibling vertical endpoints AuroraOval (auroraoval.com/mcp, live NOAA SWPC solar wind, Kp and clear-sky aurora scores; 60 req/min free; paid $19 one-time Trip Pass, $4.99/mo or $39/yr Pro, $99/mo or $690/season Lodge Suite), BaroWatch (barowatch.com/mcp, 96h barometric pressure drops, migraine risk and fishing windows; 60 req/min free; paid $9/mo or $49/yr Pro, $79/yr Family, $49/mo or $399/yr widget), and ParcelPermit (parcelpermit.com/mcp, U.S. municipal building permits, contractor histories and zoning; 30 req/min free, 20 records/call; paid $79/mo Pro, $199/mo Team, $495/mo Exclusive)."
+    transport: [remote]
+    official: true
+    tags: [fmcsa, osha, uscg, compliance, aurora, weather, permits, public-data, remote]
+
+  - id: fax-for-agents
+    name: Fax for Agents
+    kind: server
+    category: communication
+    url: https://github.com/faxforagents/mcp
+    description: Send and receive faxes through the Fax for Agents API. Each fax gets an exact quote and waits for a person's approval, and the agent reads the delivery evidence. Free test mode.
+    transport: [stdio, remote]
+    official: true
+    tags: [fax, communication, agents, remote]
+
+  - id: fundedthisweek
+    name: FundedThisWeek
+    kind: server
+    category: finance
+    url: https://github.com/DPWonder/fundedthisweek-open-data
+    description: "Zero-dependency MIT Python stdio MCP server (uvx git+https://github.com/DPWonder/fundedthisweek-open-data) with two read-only tools (readOnlyHint: true) exposing U.S. SEC EDGAR Form D operating startup raises (~86% pooled fund/SPV noise stripped), verified domains, Form D/A capital deltas, and live ATS hiring counts. Free tier queries the top-20 weekly preview JSON (newly-funded-this-week.json) rather than the full ~150-company weekly dataset, omits SEC corporate officer names, and lags the paid weekday 6:30 AM ET Pro ($49/mo) and Team ($99/mo) feeds by 4-5 days."
+    transport: [stdio]
+    official: true
+    tags: [sec-edgar, startup-funding, form-d, finance, data]
+
+  - id: a7s-analytics
+    name: A7s Analytics (A7s.ai)
+    kind: server
+    category: analytics
+    url: https://a7s.ai/docs/mcp
+    description: Hosted Streamable HTTP MCP server (https://a7s.ai/mcp) for web, AI crawler, Google Search Console, Cloudflare edge, and paid-plan payment revenue analytics with OAuth 2.1 PKCE or API key auth and a free tier (5 sites, 100K human PV/month, 100 MCP/API queries/month).
+    transport: [remote]
+    official: true
+    tags: [analytics, seo, ai-traffic, web-analytics]
 
   - id: testmu-embody
     name: TestMu Embody
