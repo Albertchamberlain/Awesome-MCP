@@ -258,6 +258,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 ### Marketing
 
 - [GetLeads](https://www.getleads.io/mcp/) ✅ `remote` — Official hosted MCP server for AI agents to search and export B2B contacts and companies, count matches, find decision makers, and enrich records; OAuth 2.1 or API key authentication, with 1,000 free starter credits. — `b2b-data`, `lead-generation`, `sales`, `enrichment`
+- [GSC PAP](https://github.com/aliarifsoydas/gsc-pap-claude-plugin) `remote` — Hosted Streamable HTTP MCP server (https://mcp.gscpap.com/mcp) with OAuth for read-only Google Search Console, GA4, Bing Webmaster Tools and PageSpeed data, including AI Overviews clicks and Search Console history past 16 months; free. — `seo`, `google-search-console`, `ga4`, `bing`
 - [NotFair](https://github.com/nowork-studio/NotFair) `stdio` — Open-source Claude Code skills for SEO, GEO, and paid ads — connects to Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP for live account data. — `seo`, `google-ads`, `meta-ads`, `marketing`
 - [Pipeyield](https://pipeyield.com/claude?utm_source=directory&utm_content=albertchamberlain) `remote` — Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews your Google Ads search terms and shows the spend on searches it suggests excluding. Hosted MCP server. Requires Pipeyield sign-in. — `google-ads`, `ppc`, `marketing`, `search-terms`
 
