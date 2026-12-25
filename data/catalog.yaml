@@ -1266,3 +1266,13 @@ entries:
     transport: [remote]
     official: true
     tags: [analytics, seo, ai-traffic, web-analytics]
+
+  - id: baywick-property-market
+    name: Baywick Property Market
+    kind: server
+    category: data
+    url: https://www.baywick.co.uk/developers/mcp/
+    description: Hosted read-only Streamable HTTP MCP server (https://www.baywick.co.uk/mcp/) with eight tools for recorded house sales in England and Wales, covering district comparisons, budget searches, South London resale outcomes and home estimates. Free, no account or API key.
+    transport: [remote]
+    official: true
+    tags: [real-estate, property, uk, open-data]
