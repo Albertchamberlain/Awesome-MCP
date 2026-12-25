@@ -19,6 +19,16 @@ categories:
     description: Libraries for building MCP servers and clients
 
 entries:
+  - id: toolshield-audit
+    name: ToolShield Audit
+    kind: server
+    category: security
+    url: https://github.com/lazarus426666/toolshield-audit
+    description: "Scan MCP tool definitions, agent rules, GitHub Actions workflows, Dockerfiles, and public repositories for security issues; basic scans are free, and an optional Pro deep audit is $2."
+    transport: [stdio, remote]
+    official: false
+    tags: [security, static-analysis, auditing]
+
   - id: communicate-developer-docs
     name: Communicate Developer Docs MCP
     kind: server
