@@ -1266,3 +1266,13 @@ entries:
     transport: [remote]
     official: true
     tags: [analytics, seo, ai-traffic, web-analytics]
+
+  - id: pulado-arcade-studio
+    name: Pulado Arcade Studio
+    kind: server
+    category: media-creation
+    url: https://www.pulado.com
+    description: "Hosted OAuth 2.1 remote MCP servers (Streamable HTTP) operated by Peacekeeper Enterprises, LLC with no-card free tiers: flagship Pulado Arcade Studio at https://www.pulado.com/mcp (35 tools to design, edit, play-test, and publish HTML5 arcade games; up to 3 free games, 30 signup credits, and 3 free art gens; playing/publishing/sharing free; paid founding plans $10-$99/mo), plus sibling creative and web-app endpoints CyberStory AI (https://cyberstory.ai/mcp, 8 tools for interactive fiction drafting and review submission; free tier with opening scene / free-tier models; paid $9.99-$99.99/mo), TuneSizzle (https://tunesizzle.com/mcp, 9 tools for AI songs, music videos, and release packages; 100 free signup credits no card; $1/song or packs from $10), RPG AI Selfie (https://rpgaiselfie.com/mcp, 9 tools for selfie-pool RPG portraits; free preview portrait with no card required and 30-day storage; gold packs $19-$99 or $6.99-$99.99/mo), and ion7 (https://ion7.com/mcp, 14 tools for building, previewing, and publishing Object Pascal/HTMX and PHP web apps; free to start no card; paid $20-$99/mo)."
+    transport: [remote]
+    official: true
+    tags: [game-dev, music, storytelling, web-apps, image-generation, remote]
