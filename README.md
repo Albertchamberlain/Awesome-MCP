@@ -179,6 +179,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 
 - [A7s Analytics (A7s.ai)](https://a7s.ai/docs/mcp) ✅ `remote` — Hosted Streamable HTTP MCP server (https://a7s.ai/mcp) for web, AI crawler, Google Search Console, Cloudflare edge, and paid-plan payment revenue analytics with OAuth 2.1 PKCE or API key auth and a free tier (5 sites, 100K human PV/month, 100 MCP/API queries/month). — `analytics`, `seo`, `ai-traffic`, `web-analytics`
 - [Agnost AI MCP Server](https://docs.agnost.ai/agnost-mcp-server) ✅ `remote` — Query Agnost AI agent conversations, tool calls, patterns and eval results, and make changes in the account. It can create organizations and projects, create, update and delete patterns, manage datasets, create, test and activate evaluators and their alerts, and run experiments. — `analytics`, `observability`, `evals`, `ai-agents`
+- [AskSERP](https://askserp.com/docs) `remote` — Hosted, closed-source Streamable HTTP server (https://mcp.askserp.com/mcp) for read-only Google Search Console, Google Analytics 4 and Bing Webmaster data, with OAuth Google sign-in; 15 free lookups, then a paid plan. — `seo`, `analytics`, `search-console`, `ga4`
 - [LLM Pulse MCP Server](https://github.com/LLM-Pulse/llmpulse-mcp) `stdio`, `remote` — Access LLM Pulse brand visibility, citations, sentiment, share of voice, recommendations, tracked prompts, and AI traffic analytics. — `analytics`, `ai-visibility`, `brand-monitoring`
 
 ### Browser

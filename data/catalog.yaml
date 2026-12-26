@@ -1266,3 +1266,12 @@ entries:
     transport: [remote]
     official: true
     tags: [analytics, seo, ai-traffic, web-analytics]
+
+  - id: askserp
+    name: AskSERP
+    kind: server
+    category: analytics
+    url: https://askserp.com/docs
+    description: "Hosted, closed-source Streamable HTTP server (https://mcp.askserp.com/mcp) for read-only Google Search Console, Google Analytics 4 and Bing Webmaster data, with OAuth Google sign-in; 15 free lookups, then a paid plan."
+    transport: [remote]
+    tags: [seo, analytics, search-console, ga4]
