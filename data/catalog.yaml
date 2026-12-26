@@ -1266,3 +1266,13 @@ entries:
     transport: [remote]
     official: true
     tags: [analytics, seo, ai-traffic, web-analytics]
+
+  - id: alertadata-mcp
+    name: Alertadata
+    kind: server
+    category: data
+    url: https://github.com/alertadata/alertadata-mcp
+    description: Remote Streamable HTTP MCP server (https://alertadata.com/mcp) for public tenders and contract awards, job postings from employer career pages, and the official economic calendar and central bank rates. Catalogue, dataset schemas and free samples need no token; full-data tools use the user's own Apify token, and the first 10 records of every run are free.
+    transport: [remote]
+    official: false
+    tags: [public-tenders, procurement, job-postings, economic-calendar, open-data, remote]
