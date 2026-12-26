@@ -1266,3 +1266,13 @@ entries:
     transport: [remote]
     official: true
     tags: [analytics, seo, ai-traffic, web-analytics]
+
+  - id: peeve
+    name: Peeve
+    kind: server
+    category: productivity
+    url: https://docs.peeve.ai/mcp/overview
+    description: Hosted Streamable HTTP MCP server (https://mcp.peeve.ai/mcp) for Peeve, an AI customer support agent, so an assistant can answer hand-offs, look up a customer's history, work leads, and manage the workspace. OAuth 2.1 with PKCE. Free to start.
+    transport: [remote]
+    official: true
+    tags: [customer-support, help-desk, remote, oauth]
