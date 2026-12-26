@@ -263,6 +263,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 
 ### Media Creation
 
+- [Bump Tools](https://github.com/BumpIntoPresent/bump-tools-mcp) ✅ `remote` — Hosted Streamable HTTP MCP server exposing 36 deterministic audio mastering, EBU R128 LUFS metering, BPM/key, stem prep, split sheet, royalty CSV audit, DJ library, and guitar rig tools. — `audio`, `music`, `mastering`, `lufs`
 - [Claude × Codex MCP](https://github.com/x0doit/claude-codex-mcp) `stdio` — Local stdio bridge to OpenAI Codex (desktop app or Codex CLI) on Windows, macOS and Linux for image generation and edits with verified transparency, GIF/APNG animations, second opinions and delegated agent tasks (sandboxed shell by default), using your ChatGPT account (no API key). — `image-generation`, `codex`, `animation`, `cross-platform`
 - [GrooveSheet](https://github.com/groovesheet/groovesheet-mcp) ✅ `remote` — Hosted Streamable HTTP MCP for sheet music, MIDI and isolated stems of songs; search GrooveSheet's library of AI transcriptions and get score, PDF and Guitar Pro links. The public endpoint needs no auth and has 3 read-only tools, the account endpoint uses OAuth 2.1 and has 8 tools. — `music`, `sheet-music`, `midi`, `stems`
 - [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) `stdio` — Local-first MCP toolkit for agent-authored video composition, editing, generation, and plan-based assembly. — `video`, `editing`, `composition`, `agents`

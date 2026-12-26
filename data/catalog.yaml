@@ -589,6 +589,16 @@ entries:
     official: false
     tags: [agents, runtime, sandbox, sessions, audit, self-hosted]
 
+  - id: bump-tools
+    name: Bump Tools
+    kind: server
+    category: media-creation
+    url: https://github.com/BumpIntoPresent/bump-tools-mcp
+    description: Hosted Streamable HTTP MCP server exposing 36 deterministic audio mastering, EBU R128 LUFS metering, BPM/key, stem prep, split sheet, royalty CSV audit, DJ library, and guitar rig tools.
+    transport: [remote]
+    official: true
+    tags: [audio, music, mastering, lufs]
+
   - id: orkas-videostudio
     name: OrkasVideoStudio
     kind: server
