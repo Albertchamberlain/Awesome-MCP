@@ -299,6 +299,16 @@ entries:
     official: false
     tags: [seo, google-ads, meta-ads, marketing, claude-code]
 
+  - id: tokportal
+    name: TokPortal
+    kind: server
+    category: marketing
+    url: https://github.com/tokportal/tokportal-mcp
+    description: Schedule posts and track results on TikTok and Instagram accounts operated by human managers.
+    transport: [stdio, remote]
+    official: true
+    tags: [tiktok, instagram, social-media, scheduling, analytics]
+
   - id: posteverywhere
     name: PostEverywhere
     kind: server
