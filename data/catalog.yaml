@@ -1077,6 +1077,16 @@ entries:
     official: false
     tags: [news, ai-industry, hosted, streamable-http]
 
+  - id: nyria
+    name: Nyria
+    kind: server
+    category: finance
+    url: https://github.com/Nyria-LLC/nyria-mcp
+    description: "Hosted Streamable HTTP MCP that lets AI agents send trade alerts to bots at your own broker; free paper account, paid live plans."
+    transport: [remote]
+    official: false
+    tags: [finance, trading, hosted, streamable-http]
+
   - id: zaptoll
     name: ZapToll
     kind: server
