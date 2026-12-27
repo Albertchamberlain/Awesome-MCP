@@ -1266,3 +1266,12 @@ entries:
     transport: [remote]
     official: true
     tags: [analytics, seo, ai-traffic, web-analytics]
+  - id: sato-agent
+    name: Sato Agent
+    kind: server
+    category: finance
+    url: https://github.com/satohubai/sato-agent
+    description: Turns an MCP agent into an onchain agent for token swaps, bridging and x402 payments within owner-set limits.
+    transport: [stdio]
+    official: true
+    tags: [finance, onchain, x402]
