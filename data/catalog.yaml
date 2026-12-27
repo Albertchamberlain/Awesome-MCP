@@ -1325,3 +1325,12 @@ entries:
     transport: [remote]
     official: true
     tags: [game-dev, music, storytelling, web-apps, image-generation, remote]
+  - id: statedprice
+    name: StatedPrice
+    kind: server
+    category: commerce
+    url: https://statedprice.com/for-agents
+    description: Hosted Streamable HTTP MCP server (https://statedprice.com/mcp) for comparing phone-verified upfront prices of local services (pest control, house cleaning, HVAC, dog grooming) in Chicago and Dallas-Fort Worth and starting guest checkout; no authentication required.
+    transport: [remote]
+    official: false
+    tags: [commerce, local-services, pricing, marketplace, remote]
