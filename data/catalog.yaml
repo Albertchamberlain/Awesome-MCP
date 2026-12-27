@@ -1266,3 +1266,13 @@ entries:
     transport: [remote]
     official: true
     tags: [analytics, seo, ai-traffic, web-analytics]
+
+  - id: raisekit-find-investors
+    name: "RaiseKit: Find Investors"
+    kind: server
+    category: productivity
+    url: https://github.com/pareen/raisekit-claude-plugin
+    description: Fundraising CRM for founders raising investment. Find and match investors, keep the fundraising pipeline current, prep investor meetings, and draft follow-ups that wait for the founder to approve them. Remote Streamable HTTP endpoint https://raisekit.co/api/mcp with OAuth sign-in.
+    transport: [remote]
+    official: true
+    tags: [fundraising, crm, investors, productivity, remote]
