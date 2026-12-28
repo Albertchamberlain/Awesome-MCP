@@ -289,6 +289,16 @@ entries:
     official: true
     tags: [b2b-data, lead-generation, sales, enrichment, remote]
 
+  - id: airscale
+    name: Airscale
+    kind: server
+    category: marketing
+    url: https://docs.airscale.io/mcp/airscale-mcp-server
+    description: Official hosted MCP server for B2B prospecting and data enrichment from 30+ data providers; search companies and people, find verified emails and phone numbers, and run AI lead research; OAuth 2.0 or API key authentication.
+    transport: [remote]
+    official: true
+    tags: [b2b-data, lead-generation, sales, enrichment, remote]
+
   - id: notfair
     name: NotFair
     kind: server
