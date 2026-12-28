@@ -1325,3 +1325,13 @@ entries:
     transport: [remote]
     official: true
     tags: [game-dev, music, storytelling, web-apps, image-generation, remote]
+
+  - id: overchat
+    name: Overchat
+    kind: server
+    category: media-creation
+    url: https://overchat.ai/mcp
+    description: "Hosted Streamable HTTP MCP server (https://api.overchat.ai/mcp, 22 tools) for generating and editing images and videos with 60 AI models, with OAuth 2.1 PKCE or API key auth. The Free plan ($0) gives 100 credits a day and opens only some of the models: almost all video models and most image models (`paid_only: true`) need a paid plan, from $7/mo (Nano) to $59/mo (Max)."
+    transport: [remote]
+    official: true
+    tags: [image-generation, video-generation, image-editing, media]
