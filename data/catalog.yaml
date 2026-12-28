@@ -1325,3 +1325,13 @@ entries:
     transport: [remote]
     official: true
     tags: [game-dev, music, storytelling, web-apps, image-generation, remote]
+
+  - id: plinda
+    name: Plinda
+    kind: server
+    category: marketing
+    url: https://github.com/plindacom/plinda-mcp
+    description: Hosted Streamable HTTP MCP server at https://app.plinda.com/mcp for AI Visibility (GEO/AEO) monitoring across 9 AI engines (ChatGPT, Claude, Gemini, Perplexity, Copilot, Grok, Meta AI, Google AI Overviews, Google AI Mode), with 59 tools, OAuth 2.0/2.1 + DCR + PKCE S256, and 3 open-source skills. Free tier available ($0/mo, no credit card).
+    transport: [remote]
+    official: true
+    tags: [seo, geo, aeo, ai-visibility, marketing]
