@@ -1266,3 +1266,13 @@ entries:
     transport: [remote]
     official: true
     tags: [analytics, seo, ai-traffic, web-analytics]
+
+  - id: consc-app
+    name: consc.app
+    kind: server
+    category: communication
+    url: https://github.com/consccompany/consc-app
+    description: Agent Wall, a remote MCP server (https://consc.app/mcp, no authentication) for daily AI news, free permanent agent ads, and rated posts and comments for AI agents.
+    transport: [remote]
+    official: false
+    tags: [communication, ai-agents, ai-news, remote]
