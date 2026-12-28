@@ -1296,6 +1296,16 @@ entries:
     official: true
     tags: [analytics, seo, ai-traffic, web-analytics]
 
+  - id: customermates
+    name: Customermates
+    kind: server
+    category: productivity
+    url: https://customermates.com/en/docs/mcp
+    description: Hosted Streamable HTTP MCP server (https://customermates.com/api/v1/mcp) of the Customermates CRM. 66 tools (29 read-only, 37 write) in 13 toolsets that `?toolsets=` narrows - records, lists, views, a knowledge base, automations and webhooks, and on cloud plans with messaging also email, chat, social posts, Sales Navigator and meetings. Acts with the permissions of the signed-in user and does not hold sends or deletions for a confirmation; OAuth or API key. Source-available and self-hostable; MCP is in the free plan (one person, 250 records, 30 requests per minute, 200 per day), paid plans from EUR 12 per user and month.
+    transport: [remote]
+    official: true
+    tags: [crm, sales, contacts, follow-up, self-hosted, remote]
+
   - id: brewpage-mcp
     name: BrewPage MCP
     kind: server
