@@ -1325,3 +1325,13 @@ entries:
     transport: [remote]
     official: true
     tags: [game-dev, music, storytelling, web-apps, image-generation, remote]
+
+  - id: ai-k-stock-data
+    name: AI K-Stock Data
+    kind: server
+    category: finance
+    url: https://github.com/na77tech-creator/aikstockdata
+    description: "Free, keyless remote MCP server (`https://mcp.aikstockdata.com/mcp`, 12 tools) for Korean listed equities: settled closes, DART filings with receipt minute, earnings, and post-filing market-adjusted statistics; non-commercial with attribution, no investment advice."
+    transport: [remote]
+    official: false
+    tags: [finance, korean-stocks, dart, market-data]
