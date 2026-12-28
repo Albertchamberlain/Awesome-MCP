@@ -19,6 +19,16 @@ categories:
     description: Libraries for building MCP servers and clients
 
 entries:
+  - id: toolshield-audit
+    name: ToolShield Audit
+    kind: server
+    category: security
+    url: https://app.toolshield-audit.workers.dev
+    description: "Local stdio scans MCP manifests and local files without sending data off-device. The hosted Cloudflare Worker scans MCP tools, agent rules, GitHub Actions workflows, Dockerfiles, and supported files fetched from public GitHub repositories. Basic scans are free. Paid audits send the target and scan results (including findings and any source excerpts) to Azure OpenAI (gpt-5.4-mini by default). Stripe handles checkout and payment verification. One-time Pro tiers: $2 (entry_2, 1 audit), $9 (single_9, 5 audits, default checkout), $19 (deep_19, 25 audits), and $49 (bundle_49, 100 audits). MCP checkout is limited to 4 requests per 5 minutes per IP."
+    transport: [stdio, remote]
+    official: false
+    tags: [security, static-analysis, auditing]
+
   - id: communicate-developer-docs
     name: Communicate Developer Docs MCP
     kind: server
