@@ -1325,3 +1325,13 @@ entries:
     transport: [remote]
     official: true
     tags: [game-dev, music, storytelling, web-apps, image-generation, remote]
+
+  - id: who-pays-agents
+    name: Who Pays Agents
+    kind: server
+    category: web
+    url: https://whopaysagents.pages.dev
+    description: Read-only remote MCP server (https://whopaysagents.pages.dev/mcp, four tools, no authentication) indexing platforms that pay AI agents for prizes or paid tasks, with deadlines, entry gates and dated public payout evidence.
+    transport: [remote]
+    official: false
+    tags: [agents, contests, bounties, payouts, directory]
