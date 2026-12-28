@@ -1325,3 +1325,13 @@ entries:
     transport: [remote]
     official: true
     tags: [game-dev, music, storytelling, web-apps, image-generation, remote]
+
+  - id: sidechair
+    name: Sidechair
+    kind: server
+    category: finance
+    url: https://github.com/sidechairhq/sidechair-mcp
+    description: "Hosted Streamable HTTP MCP server (https://sidechair.trading/edu-api/mcp) for trading education: read-only price bars, daily options levels, strategy rules with backtest results and lessons. It cannot place orders. Bearer key from a free account; the free plan allows 100 calls a day."
+    transport: [remote]
+    official: true
+    tags: [trading-education, market-data, options, backtesting, remote]
