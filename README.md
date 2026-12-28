@@ -262,6 +262,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 - [GSC PAP](https://github.com/aliarifsoydas/gsc-pap-claude-plugin) `remote` — Hosted Streamable HTTP MCP server (https://mcp.gscpap.com/mcp) with OAuth for read-only Google Search Console, GA4, Bing Webmaster Tools and PageSpeed data, including AI Overviews clicks and Search Console history past 16 months; free. — `seo`, `google-search-console`, `ga4`, `bing`
 - [NotFair](https://github.com/nowork-studio/NotFair) `stdio` — Open-source Claude Code skills for SEO, GEO, and paid ads — connects to Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP for live account data. — `seo`, `google-ads`, `meta-ads`, `marketing`
 - [Pipeyield](https://pipeyield.com/claude?utm_source=directory&utm_content=albertchamberlain) `remote` — Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews your Google Ads search terms and shows the spend on searches it suggests excluding. Hosted MCP server. Requires Pipeyield sign-in. — `google-ads`, `ppc`, `marketing`, `search-terms`
+- [TokPortal](https://github.com/tokportal/tokportal-mcp) ✅ `stdio`, `remote` — Schedule posts and track results on TikTok and Instagram accounts operated by human managers. — `tiktok`, `instagram`, `social-media`, `scheduling`
 
 ### Media Creation
 
