@@ -19,6 +19,15 @@ categories:
     description: Libraries for building MCP servers and clients
 
 entries:
+  - id: neomundi-measurement-mcp
+    name: NeoMundi Measurement MCP
+    kind: server
+    category: observability
+    url: https://github.com/neomundi-io/neomundi-measurement-mcp
+    description: Node.js stdio server that measures AI application responses through the hosted NeoMundi API using an API key.
+    transport: [stdio]
+    official: true
+    tags: [observability, evaluation, ai-measurement]
   - id: communicate-developer-docs
     name: Communicate Developer Docs MCP
     kind: server
