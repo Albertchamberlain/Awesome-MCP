@@ -1266,6 +1266,16 @@ entries:
     official: true
     tags: [fmcsa, osha, uscg, compliance, aurora, weather, permits, public-data, remote]
 
+  - id: agencyx
+    name: AgencyX
+    kind: server
+    category: web
+    url: https://agencyx.dev/developers
+    description: "Hosted Streamable HTTP MCP server (https://cms.agencyx.dev/api/mcp) for the AgencyX website builder: manage sites and content (pages, blog posts, forms, contacts, SEO settings), publish or delete it, and send email campaigns on paid plans. OAuth or access token; included on the Free plan (1 editor, 10 pages)."
+    transport: [remote]
+    official: true
+    tags: [website-builder, cms, publishing, remote]
+
   - id: fax-for-agents
     name: Fax for Agents
     kind: server

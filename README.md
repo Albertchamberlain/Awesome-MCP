@@ -318,6 +318,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 
 ### Web
 
+- [AgencyX](https://agencyx.dev/developers) ✅ `remote` — Hosted Streamable HTTP MCP server (https://cms.agencyx.dev/api/mcp) for the AgencyX website builder: manage sites and content (pages, blog posts, forms, contacts, SEO settings), publish or delete it, and send email campaigns on paid plans. OAuth or access token; included on the Free plan (1 editor, 10 pages). — `website-builder`, `cms`, `publishing`, `remote`
 - [BestPrice Shopping](https://github.com/TheBestCo/bestprice-mcp) ✅ `remote` — Official BestPrice.gr remote MCP server for read-only shopping in Greece, with shopping decisions, product search, live merchant offers with delivered totals, and price history; no API key. — `search`, `ecommerce`, `shopping`, `price-comparison`
 - [Brave Search MCP](https://github.com/brave/brave-search-mcp-server) `stdio` — Web search via Brave Search API. — `search`, `api`
 - [BuyWhere MCP](https://github.com/BuyWhere/buywhere-mcp) `remote` — Real-time product search and price comparison across 148M+ products from Singapore, Southeast Asia, and US marketplaces via remote streamable-HTTP. — `search`, `ecommerce`, `api`
