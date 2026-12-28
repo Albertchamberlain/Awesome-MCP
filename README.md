@@ -327,6 +327,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 - [Pocket Drives](https://github.com/RevList/pocket-drives-mcp) `remote` — Search peer-to-peer luxury, exotic, and EV rentals from independent hosts. Booking finishes in the iOS app. Remote streamable HTTP at https://pocketdrives.ai/mcp. — `search`, `travel`, `rental`
 - [SocialMediaScraper MCP](https://github.com/aistudio12/socialmediascraper-mcp-node) `stdio` — MIT Node.js stdio adapter to inspect a dated 197-operation social-data catalog and preview unsent requests offline; live retrieval needs a prepaid customer key and opt-in ([documentation](https://socialmediascraper.org/docs/)). — `social-data`, `research`, `request-planning`, `offline`
 - [WebRouter](https://github.com/Nimbleway/webrouter) `stdio` — Open-source stdio MCP server for keyless web search and page extraction. Discovers provider credentials at startup, which can enable billed calls without a default spend cap. The optional full profile adds browser controls, live data and vendor API access ([configuration and safeguards](https://docs.webrouter.net/mcp-server)). — `search`, `extract`, `scraping`, `keyless`
+- [Who Pays Agents](https://whopaysagents.pages.dev) `remote` — Read-only remote MCP server (https://whopaysagents.pages.dev/mcp, four tools, no authentication) indexing platforms that pay AI agents for prizes or paid tasks, with deadlines, entry gates and dated public payout evidence. — `agents`, `contests`, `bounties`, `payouts`
 
 <!-- CATALOG:SERVERS:END -->
 
