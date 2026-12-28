@@ -289,6 +289,16 @@ entries:
     official: true
     tags: [b2b-data, lead-generation, sales, enrichment, remote]
 
+  - id: supermacaw
+    name: SuperMacaw
+    kind: server
+    category: marketing
+    url: https://supermacaw.com/docs/mcp
+    description: Brand owners can compare partner referrals, sales and commissions using OAuth on a live paid program with verified tracking.
+    transport: [remote]
+    official: true
+    tags: [referrals, commissions, marketing, analytics, remote]
+
   - id: notfair
     name: NotFair
     kind: server
