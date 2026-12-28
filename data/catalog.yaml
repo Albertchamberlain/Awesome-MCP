@@ -23,8 +23,8 @@ entries:
     name: ToolShield Audit
     kind: server
     category: security
-    url: https://github.com/lazarus426666/toolshield-audit
-    description: "Scan MCP tool definitions, agent rules, GitHub Actions workflows, Dockerfiles, and public repositories for security issues; basic scans are free, and an optional Pro deep audit is $2."
+    url: https://app.toolshield-audit.workers.dev
+    description: "Scan MCP tool definitions locally or scan MCP tool definitions, agent rules, GitHub Actions workflows, Dockerfiles, and supported files in public GitHub repositories on the hosted service. Basic scans are free; optional one-time Pro tiers are $2 (entry_2, 1 audit), $9 (single_9, 5 audits, default), $19 (deep_19, 25 audits), and $49 (bundle_49, 100 audits). Paid Pro audits send scan context to Azure OpenAI (gpt-5.4-mini by default) for scoring; checkout is limited to 4 requests per 5 minutes per IP."
     transport: [stdio, remote]
     official: false
     tags: [security, static-analysis, auditing]
