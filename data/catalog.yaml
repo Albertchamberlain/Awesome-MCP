@@ -1154,7 +1154,7 @@ entries:
     url: https://eazyreader.ai/agents/setup
     description: Hosted remote MCP server (Streamable HTTP at https://eazyreader.ai/mcp, no sign-in) that lets an agent show Markdown in a reading view, make an Open in EazyReader link, or publish an unlisted link that expires.
     transport: [remote]
-    official: false
+    official: true
     tags: [markdown, reading, documents, productivity]
 
   - id: keenable
