@@ -259,6 +259,16 @@ entries:
     official: true
     tags: [slack, chat]
 
+  - id: donezo-inbox
+    name: Donezo Inbox
+    kind: server
+    category: communication
+    url: https://donezoinbox.com/integrations/claude-and-codex/docs/
+    description: Search and organize Gmail and Outlook messages, draft replies and use dedicated agent inboxes, with OAuth and send approval by default.
+    transport: [remote]
+    official: true
+    tags: [email, gmail, outlook]
+
   - id: puppeteer
     name: Puppeteer Server
     kind: server
