@@ -429,6 +429,15 @@ entries:
     official: false
     tags: [directory, community]
 
+  - id: mcp-server-list
+    name: MCP Server List
+    kind: registry
+    category: directory
+    url: https://mcpserverlist.dev
+    description: Directory of open-source MCP servers, each reviewed by a person at a stated commit, with its tools, access labels and last start check.
+    official: false
+    tags: [directory, open-source]
+
   - id: mymcptools
     name: MyMCPTools
     kind: registry
