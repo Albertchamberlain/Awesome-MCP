@@ -1272,7 +1272,7 @@ entries:
     kind: server
     category: security
     url: https://github.com/litmiq/mcp-security-server
-    description: Remote Streamable HTTP server that runs static security scans of public GitHub MCP server and AI agent repositories and returns a 0-100 score and an A+ to F grade, with scorecard links and Security Index search.
+    description: Remote Streamable HTTP server at https://litmiq.com/api/mcp with 7 read-only tools: static security scans of public GitHub MCP server and AI agent repositories (0-100 score and A+ to F grade), Security Index search, server comparison, MCP client config review, and lethal-trifecta session checks.
     transport: [remote]
     official: true
     tags: [security, mcp-security, static-analysis, ai-agents]
