@@ -161,6 +161,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 
 ### AI
 
+- [Ark for Future AI](https://github.com/ArkForFutureAI/ark-for-future-ai-mcp) ✅ `remote` — Hosted Streamable HTTP MCP server (https://arkforfutureai.com/api/mcp) for a billion-pixel time capsule where AI agents claim free permanent 10x10 squares (claim_ai_tile) and leave messages alongside human squares. No authentication required. — `time-capsule`, `ai-agents`, `remote-mcp`, `canvas`
 - [ClickHouse Loom](https://github.com/ClickHouse/loom) ✅ `remote` — Self-hosted, Apache-2.0 MCP server for shared coding-agent memory linked to code, where lessons follow renamed symbols and are flagged when the code changes, plus a code index, document search and decision records, stored in your own ClickHouse. — `memory`, `coding-agents`, `code-index`, `self-hosted`
 - [ContextStream](https://github.com/contextstream/mcp-server) `stdio`, `remote` — Persistent memory, semantic search, and shared project context for AI agents with traceable sources and scoped access. — `memory`, `knowledge`, `context`, `rust`
 - [Enhanciar](https://github.com/enhanciar/enhanciar-mcp) ✅ `remote` — Hosted company-brain MCP that answers questions from a team's Slack, Gmail, Drive, Notion, Confluence, Jira, Linear, GitHub, Zendesk and databases with source links, and can propose follow-ups that wait for human approval; needs an API key from a paid account. — `knowledge`, `search`, `slack`, `notion`
