@@ -1256,6 +1256,16 @@ entries:
     official: true
     tags: [ai, models, privacy, no-signup, uncensored, abliterated]
 
+  - id: dataroute
+    name: DataRoute
+    kind: server
+    category: data
+    url: https://github.com/dataroute-dev/dataroute-mcp
+    description: "Hosted MCP and local stdio bridge for public social, website, web capture and search data. The $0.10 starter credit covers only search_suggest, site_profile and site_ranks at 1 QPS. A $10–$250 prepaid pack unlocks all 20 routes."
+    transport: [remote, stdio]
+    official: true
+    tags: [public-data, social, web-capture, serp, domain-intel, remote]
+
   - id: dotverdict-mcp
     name: DOT Verdict
     kind: server
