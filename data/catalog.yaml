@@ -1325,3 +1325,13 @@ entries:
     transport: [remote]
     official: true
     tags: [game-dev, music, storytelling, web-apps, image-generation, remote]
+
+  - id: placecall
+    name: PlaceCall
+    kind: server
+    category: communication
+    url: https://github.com/voygr-tech/placecall
+    description: Hosted Streamable HTTP server (https://api.voygr.tech/mcp, proprietary service, OAuth or API key) that places real outbound phone calls to businesses in the US, UK, Canada, Australia and other supported countries, and returns the outcome and transcript. It can phone the user to join a live call (US businesses, English or Spanish). $0.10 per call that gets an answer, a refusal or a booking, with free calls to start; place_call is marked destructive for client approval, and the Claude endpoint asks the user to confirm each call. Calls are recorded where the country allows it; recordings and transcripts are kept for up to 90 days.
+    transport: [remote]
+    official: true
+    tags: [phone, voice, telephony, reservations]
