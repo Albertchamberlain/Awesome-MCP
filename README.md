@@ -258,6 +258,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 
 ### Marketing
 
+- [Plinda](https://github.com/plindacom/plinda-mcp) ✅ `remote` — Hosted Streamable HTTP MCP server at https://app.plinda.com/mcp for AI Visibility (GEO/AEO) monitoring across 9 AI engines (ChatGPT, Claude, Gemini, Perplexity, Copilot, Grok, Meta AI, Google AI Overviews, Google AI Mode), with 59 tools, OAuth 2.0/2.1 + DCR + PKCE S256, and 3 open-source skills. Free tier available ($0/mo, no credit card). — `seo`, `geo`, `aeo`, `ai-visibility`, `marketing`
 - [GetLeads](https://www.getleads.io/mcp/) ✅ `remote` — Official hosted MCP server for AI agents to search and export B2B contacts and companies, count matches, find decision makers, and enrich records; OAuth 2.1 or API key authentication, with 1,000 free starter credits. — `b2b-data`, `lead-generation`, `sales`, `enrichment`
 - [GSC PAP](https://github.com/aliarifsoydas/gsc-pap-claude-plugin) `remote` — Hosted Streamable HTTP MCP server (https://mcp.gscpap.com/mcp) with OAuth for read-only Google Search Console, GA4, Bing Webmaster Tools and PageSpeed data, including AI Overviews clicks and Search Console history past 16 months; free. — `seo`, `google-search-console`, `ga4`, `bing`
 - [NotFair](https://github.com/nowork-studio/NotFair) `stdio` — Open-source Claude Code skills for SEO, GEO, and paid ads — connects to Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP for live account data. — `seo`, `google-ads`, `meta-ads`, `marketing`
