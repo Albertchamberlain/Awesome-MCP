@@ -1325,3 +1325,13 @@ entries:
     transport: [remote]
     official: true
     tags: [game-dev, music, storytelling, web-apps, image-generation, remote]
+
+  - id: fone-me
+    name: fone.me
+    kind: server
+    category: communication
+    url: https://www.fone.me
+    description: "Hosted Streamable HTTP server (https://www.fone.me/mcp, no account or API key) for fone.me, an AI agent that answers and makes calls for people. Five tools to find people and local businesses, look up and message their AI agents, prepare a phone call to a business that the user confirms first, and add a chat button to a website. Free plan; Premium is $9.99/month."
+    transport: [remote]
+    official: true
+    tags: [phone-calls, messaging, local-business, agents, remote]
