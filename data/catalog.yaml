@@ -39,6 +39,16 @@ entries:
     official: false
     tags: [fundraising, startup-credits, investors]
 
+  - id: quantdinger-mcp
+    name: QuantDinger MCP
+    kind: server
+    category: finance
+    url: https://github.com/OpenByteInc/QuantDinger/tree/main/mcp_server
+    description: Compare saved strategy backtests and inspect cost assumptions using a scoped token, with separate permissions for writes and trading.
+    transport: [stdio, sse, remote]
+    official: true
+    tags: [backtesting, market-data, paper-trading]
+
   - id: coop
     name: Coop
     kind: server
