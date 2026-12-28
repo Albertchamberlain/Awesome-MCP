@@ -1286,3 +1286,13 @@ entries:
     transport: [stdio, remote]
     official: true
     tags: [publishing, hosting, html, markdown, secrets, remote]
+
+  - id: zerolog-firmware-index
+    name: ZeroLog Firmware Index
+    kind: server
+    category: security
+    url: https://firmware-index.zerolog.ch/
+    description: Hosted read-only Streamable HTTP MCP server (https://firmware-index.zerolog.ch/mcp) for server, storage, networking, and UPS firmware versions, vendor security advisories, and CISA KEV status without an account or API key.
+    transport: [remote]
+    official: false
+    tags: [security, firmware, advisories, kev]
