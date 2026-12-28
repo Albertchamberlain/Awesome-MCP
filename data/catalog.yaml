@@ -1325,3 +1325,13 @@ entries:
     transport: [remote]
     official: true
     tags: [game-dev, music, storytelling, web-apps, image-generation, remote]
+
+  - id: design-os-studio
+    name: DESIGN:OS Studio MCP Server
+    kind: server
+    category: media-creation
+    url: https://github.com/jangtrinh/design-os-studio
+    description: Free local-first stdio MCP server (39 tools) and headless CLI for reading, querying, editing, and exporting local .fig UI design files with a native Rust (wgpu) desktop editor.
+    transport: [stdio]
+    official: true
+    tags: [design, ui, fig, graphics, local-first, rust]
