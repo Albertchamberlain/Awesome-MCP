@@ -1325,3 +1325,13 @@ entries:
     transport: [remote]
     official: true
     tags: [game-dev, music, storytelling, web-apps, image-generation, remote]
+
+  - id: transcriptfeed-mcp
+    name: TranscriptFeed MCP
+    kind: server
+    category: data
+    url: https://github.com/transcriptfeed/transcriptfeed-mcp
+    description: "Official read-only YouTube transcript and discovery MCP server (9 tools) over hosted Streamable HTTP (https://transcriptfeed.com/mcp) or MIT stdio proxy (npx -y github:transcriptfeed/transcriptfeed-mcp#v0.1.0). Listed in the Official MCP Registry as io.github.transcriptfeed/transcriptfeed-mcp; pairs with the live Dify Marketplace plugin. Extracts timestamped captions, chapter-aware RAG chunks, sync batches (up to 100 videos), video metadata, channel videos, 0-credit RSS feeds, playlists, search, and comments. Requires a TranscriptFeed Bearer API key (100 free trial credits, then non-expiring packs from $10; 1 cr live, 0.5 cr cached, 0 cr confirmed errors, opt-in STT 6 cr/min on paid packs)."
+    transport: [stdio, remote]
+    official: true
+    tags: [youtube, transcripts, rag, search, remote, official]
