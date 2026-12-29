@@ -29,6 +29,16 @@ entries:
     official: true
     tags: [documentation, api, developer-tools]
 
+  - id: reservewatch
+    name: ReserveWatch
+    kind: server
+    category: finance
+    url: https://thereservewatch.com
+    description: Keyless read-only remote MCP server for public-ledger commodity-token supply, holders, liquidity and dated issuer attestation metadata across XRPL, Solana, Stellar and Ethereum, reported per ledger.
+    transport: [remote]
+    official: false
+    tags: [crypto, rwa, commodities, attestations]
+
   - id: creditable-research
     name: Creditable Research
     kind: server
