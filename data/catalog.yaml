@@ -1325,3 +1325,13 @@ entries:
     transport: [remote]
     official: true
     tags: [game-dev, music, storytelling, web-apps, image-generation, remote]
+
+  - id: voice-infra
+    name: Voice Infra
+    kind: server
+    category: communication
+    url: https://docs.miraiminds.co/connect-claude-chatgpt
+    description: Hosted MCP server to build and test AI phone agents in 10 Indian languages, run outbound calling campaigns and read the call transcripts.
+    transport: [remote]
+    official: true
+    tags: [voice-ai, phone-calls, campaigns, india, oauth]
