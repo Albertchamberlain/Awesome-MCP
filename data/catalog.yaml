@@ -29,6 +29,16 @@ entries:
     official: true
     tags: [documentation, api, developer-tools]
 
+  - id: altworthy
+    name: Altworthy
+    kind: server
+    category: search
+    url: https://altworthy.com/agents
+    description: Find alternatives to Big Tech apps and compare ownership, licensing and pricing with dated sources.
+    transport: [remote]
+    official: true
+    tags: [software, research, alternatives]
+
   - id: creditable-research
     name: Creditable Research
     kind: server
