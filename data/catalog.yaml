@@ -1306,6 +1306,16 @@ entries:
     official: true
     tags: [publishing, hosting, html, markdown, secrets, remote]
 
+  - id: outscraper-mcp
+    name: Outscraper MCP
+    kind: server
+    category: data
+    url: https://github.com/outscraper/outscraper-mcp-server
+    description: Official Outscraper MCP server for business listing search, Google Maps places and reviews, and company data enrichment, hosted at https://api.outscraper.com/mcp (OAuth) or run locally with npx outscraper-mcp (API key). Pay-as-you-go with free usage tiers on many services.
+    transport: [stdio, remote]
+    official: true
+    tags: [business-data, google-maps, scraping, enrichment, remote]
+
   - id: zerolog-firmware-index
     name: ZeroLog Firmware Index
     kind: server
