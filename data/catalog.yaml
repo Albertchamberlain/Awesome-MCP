@@ -1325,3 +1325,13 @@ entries:
     transport: [remote]
     official: true
     tags: [game-dev, music, storytelling, web-apps, image-generation, remote]
+
+  - id: car-listing-check
+    name: Car Listing Check (with sister endpoint Headshot Photo Check)
+    kind: server
+    category: marketing
+    url: https://github.com/TRW123123/car-listing-check-mcp
+    description: Remote MCP server (no auth, Streamable HTTP) at https://mcp.aicarvideo.com/mcp that checks dealer vehicle listing text and metadata for completeness and returns a score with prioritised fixes; photo URLs are never fetched. Sister endpoint from the same operator, Headshot Photo Check (https://mcp.profilfoto-ki.de/mcp, repo https://github.com/TRW123123/bewerbungsfoto-check-mcp), runs technical checks on profile and job-application photos.
+    transport: [remote]
+    official: false
+    tags: [automotive, listings, checklist, headshot, remote]
