@@ -1325,3 +1325,13 @@ entries:
     transport: [remote]
     official: true
     tags: [game-dev, music, storytelling, web-apps, image-generation, remote]
+
+  - id: kylrix
+    name: Kylrix
+    kind: server
+    category: security
+    url: https://github.com/Kylrix/kylrix
+    description: "Official Kylrix MCP server for zero-exposure secrets and persistent agent memory, available as local stdio via @kylrix/cli and hosted Streamable HTTP with OAuth 2.1 at https://kylrix.tech/mcp (AGPL-3.0, self-hostable). Keeps API keys and credentials behind scoped references; personal-keychain vaults are client-side encrypted, while managed accounts remain server-unwrappable until a personal factor is configured. Free tier includes personal vault, sync, persistent memory, and basic MCP/API access (30 req/min, 500/day); Pro and Teams add higher limits, team seats, unlimited workspaces, and more agent keys."
+    transport: [stdio, remote]
+    official: true
+    tags: [secrets, vault, memory, workspaces, local-first, security]
