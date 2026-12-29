@@ -628,6 +628,16 @@ entries:
     official: true
     tags: [analytics, observability, evals, ai-agents]
 
+  - id: evidova
+    name: Evidova MCP Server
+    kind: server
+    category: analytics
+    url: https://evidova.com/docs/mcp
+    description: Read quality scores, failed rules and the conversations behind them for live AI agents. Four change tools are off until a workspace admin opens them. Workspaces by invitation.
+    transport: [remote]
+    official: true
+    tags: [monitoring, evals, ai-agents, voice]
+
   - id: llm-pulse
     name: LLM Pulse MCP Server
     kind: server
