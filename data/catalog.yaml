@@ -1116,6 +1116,16 @@ entries:
     official: true
     tags: [finance, sec-filings, market-data, web-reading, pay-per-call]
 
+  - id: octobooks
+    name: Octobooks
+    kind: server
+    category: finance
+    url: https://octobooks.ai/docs/connector.html
+    description: Hosted Streamable HTTP MCP (https://mcp.octobooks.ai/octobooks/mcp) of Octobooks, full accounting software for companies and sole traders in the UK, Germany and Austria; the AI reads the books, books and proposes entries and uploads documents within the OAuth 2.1 scopes the user grants, while tax returns are prepared but never filed by the AI. 7 days free, no card needed.
+    transport: [remote]
+    official: true
+    tags: [accounting, bookkeeping, vat, tax]
+
   - id: eu-nordic-open-data-mcp
     name: EU & Nordic Open Data
     kind: server
