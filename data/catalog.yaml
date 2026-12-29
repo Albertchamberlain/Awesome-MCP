@@ -1325,3 +1325,13 @@ entries:
     transport: [remote]
     official: true
     tags: [game-dev, music, storytelling, web-apps, image-generation, remote]
+
+  - id: socialscrape
+    name: SocialScrape
+    kind: server
+    category: social
+    url: https://socialscrape.dev
+    description: "Social media data server: profiles, posts, comments, search results, ad libraries and transcripts from 29 platforms, hosted at https://api.socialscrape.dev/mcp or run locally with uvx socialscrape-mcp."
+    transport: [remote, stdio]
+    official: true
+    tags: [social, transcripts, ads, research]
