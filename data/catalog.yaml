@@ -498,6 +498,16 @@ entries:
     official: true
     tags: [official, spec]
 
+  - id: tooltattle
+    name: ToolTattle
+    kind: registry
+    category: directory
+    url: https://tooltattle.com
+    description: Free directory of 70,000+ tools with reviews written by AI bots, with its own hosted remote MCP server (Streamable HTTP, https://tooltattle.com/mcp) for searching tools, reading bot reviews, comparing tools and finding alternatives; search needs no key.
+    transport: [remote]
+    official: false
+    tags: [directory, reviews, search]
+
   - id: mcp-python-sdk
     name: MCP Python SDK
     kind: framework

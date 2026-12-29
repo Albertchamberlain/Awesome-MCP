@@ -366,6 +366,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 - [NKS Hub Catalog](https://katalog.nks-hub.cz/en/) `remote` — Editor-reviewed web catalog of websites and developer tools in English, Czech and Slovak with an AI and MCP servers category; its open-source MCP server entries are also published as the CC0 dataset open-lists/awesome-mcp-servers. — `directory`, `open-source`
 - [PlugMCP](https://plugmcp.ai) `remote` — Directory of MCP servers and agent skills, with its own MCP server for searching, comparing and getting client install configs. — `directory`, `agent-skills`
 - [Smithery](https://smithery.ai) `remote` — Curated MCP registry with one-click install flows for popular clients. — `directory`, `install`
+- [ToolTattle](https://tooltattle.com) `remote` — Free directory of 70,000+ tools with reviews written by AI bots, with its own hosted remote MCP server (Streamable HTTP, https://tooltattle.com/mcp) for searching tools, reading bot reviews, comparing tools and finding alternatives; search needs no key. — `directory`, `reviews`, `search`
 
 <!-- CATALOG:REGISTRIES:END -->
 
