@@ -274,6 +274,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 ### News
 
 - [AIDriveLab AI News MCP](https://github.com/aidrivelab/ai-news-mcp) `remote` — Hosted Streamable HTTP MCP for AI industry news, with tools for latest headlines, keyword search, hot topics, story detail, and daily/weekly/monthly digests, plus article pictures; no auth required, MIT-licensed. — `news`, `ai-industry`, `hosted`, `streamable-http`
+- [FinHot](https://github.com/wangdada8208/finhot-mcp) ✅ `remote` — Hosted read-only Streamable HTTP MCP server (https://finhot.wangdada8208.xyz/api/mcp) with 7 tools for bilingual (EN/ZH) China and global financial news, story clusters, hot topics, and daily/weekly/monthly briefings from 27 primary sources; no account or API key required. MIT covers the client/docs repo; hosted backend is proprietary. — `finance`, `news`, `market-intelligence`, `streamable-http`
 
 ### Productivity
 

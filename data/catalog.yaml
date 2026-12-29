@@ -1325,3 +1325,13 @@ entries:
     transport: [remote]
     official: true
     tags: [game-dev, music, storytelling, web-apps, image-generation, remote]
+
+  - id: finhot
+    name: FinHot
+    kind: server
+    category: news
+    url: https://github.com/wangdada8208/finhot-mcp
+    description: "Hosted read-only Streamable HTTP MCP server (https://finhot.wangdada8208.xyz/api/mcp) with 7 tools for bilingual (EN/ZH) China and global financial news, story clusters, hot topics, and daily/weekly/monthly briefings from 27 primary sources; no account or API key required. MIT covers the client/docs repo; hosted backend is proprietary."
+    transport: [remote]
+    official: true
+    tags: [finance, news, market-intelligence, streamable-http]
