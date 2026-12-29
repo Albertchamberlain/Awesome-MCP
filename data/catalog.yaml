@@ -1325,3 +1325,13 @@ entries:
     transport: [remote]
     official: true
     tags: [game-dev, music, storytelling, web-apps, image-generation, remote]
+
+  - id: vergabemeister
+    name: VergabeMeister
+    kind: server
+    category: productivity
+    url: https://github.com/krautdawg/vergabemeister-plugin
+    description: Hosted OAuth Streamable HTTP server (https://mcp.vergabemeister.de/mcp) that finds German and EU public tenders, records requirements and deadlines with quotes, and checks what is missing before submission; needs a VergabeMeister account.
+    transport: [remote]
+    official: true
+    tags: [procurement, public-tenders, germany, eu]
