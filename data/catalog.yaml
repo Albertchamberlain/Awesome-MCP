@@ -1325,3 +1325,13 @@ entries:
     transport: [remote]
     official: true
     tags: [game-dev, music, storytelling, web-apps, image-generation, remote]
+
+  - id: shuka-price
+    name: shuka-price
+    kind: server
+    category: commerce
+    url: https://github.com/xwdeshenghuo/shuka-price
+    description: Read-only MCP server for comparing AI subscription prices across sellers (ChatGPT, Claude, Gemini and more), with sources and price-check dates; free with no API key via the hosted endpoint https://shukaplanet.com/mcp or local stdio.
+    transport: [remote, stdio]
+    official: false
+    tags: [ai-subscriptions, price-comparison, commerce, read-only]
