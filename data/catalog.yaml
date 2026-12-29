@@ -299,6 +299,16 @@ entries:
     official: false
     tags: [seo, google-ads, meta-ads, marketing, claude-code]
 
+  - id: gsc-pap
+    name: GSC PAP
+    kind: server
+    category: marketing
+    url: https://github.com/aliarifsoydas/gsc-pap-claude-plugin
+    description: Hosted Streamable HTTP MCP server (https://mcp.gscpap.com/mcp) with OAuth for read-only Google Search Console, GA4, Bing Webmaster Tools and PageSpeed data, including AI Overviews clicks and Search Console history past 16 months; free.
+    transport: [remote]
+    official: false
+    tags: [seo, google-search-console, ga4, bing, analytics]
+
   - id: posteverywhere
     name: PostEverywhere
     kind: server
@@ -428,6 +438,15 @@ entries:
     transport: [remote]
     official: false
     tags: [directory, community]
+
+  - id: mcp-server-list
+    name: MCP Server List
+    kind: registry
+    category: directory
+    url: https://mcpserverlist.dev
+    description: Directory of open-source MCP servers, each reviewed by a person at a stated commit, with its tools, access labels and last start check.
+    official: false
+    tags: [directory, open-source]
 
   - id: mymcptools
     name: MyMCPTools
@@ -937,6 +956,16 @@ entries:
     official: false
     tags: [forms, pdf, irs, uscis, government]
 
+  - id: kuotia
+    name: Kuotia
+    kind: server
+    category: data
+    url: https://kuotia.com/servidor-mcp/
+    description: Hosted Streamable HTTP MCP (https://kuotia.com/mcp) of Kuotia, an online gestoría for the self-employed in Spain; read-only public tools need no account (Spanish tax calendar checked against the AEAT, cuota de autónomos and yearly IRPF and net income estimates, guides with official sources), clients of the gestoría connect with OAuth.
+    transport: [remote]
+    official: true
+    tags: [tax, spain, self-employed, accounting]
+
   - id: socialmediascraper-mcp
     name: SocialMediaScraper MCP
     kind: server
@@ -1028,14 +1057,14 @@ entries:
     tags: [storefront, catalog, ai-membership, read-only]
 
   - id: all-ai-data-api
-    name: All AI Data API
+    name: All AI LLC
     kind: server
     category: productivity
     url: https://github.com/aifusionone/allai-mcp
-    description: Hosted remote MCP server and REST API from All AI LLC for invoice and quote PDFs, template fill, fillable PDF and Word business documents, and calculators. 3 free trial calls a day, then one-time prepaid credit packs from $0.99 (no subscription) or per-call USDC on Base via x402.
+    description: "Hosted remote MCP servers (Streamable HTTP) operated by All AI LLC, consolidated into one vendor entry: All AI Data API at https://allai-api.allaihq.workers.dev/mcp (repo https://github.com/aifusionone/allai-mcp; 30 tools on /mcp, 1,438-tool catalog via /mcp/all; document, invoice, template and calculator tools; 3 free trial calls per network per UTC day, then per-call x402 USDC on Base or one-time prepaid credit packs from $0.99; paid tools $0.001 to $0.25 per call), AI Fusion One at https://theaiworldnetwork.com/mcp (repo https://github.com/aifusionone/aifusionone-mcp, MIT docs/config repo; hosted backend proprietary; 31 tools on /mcp, 376 on /mcp/all including 366 paid tools and 10 free helpers; source-attributed lookups, verification evidence and public-data checks; 3 free trial calls per UTC day, then per-call x402 USDC on Base or prepaid card credit packs of $10, $25 and $100; $0.005 to $0.25 per call), and ALL AI FORMS Catalog at https://allaiforms.com/mcp (free, read-only catalog search with 5 tools and no key; its 5 tools currently publish no MCP annotations; get_form returns listing price and pay_url links to allaiforms.com, where forms are typically $4.99 one time, a website purchase and not an MCP action)."
     transport: [remote]
     official: false
-    tags: [documents, invoices, pdf, calculators, x402]
+    tags: [documents, invoices, pdf, calculators, x402, data, verification, forms, remote]
 
   - id: health-vietnam
     name: Health Vietnam
@@ -1267,12 +1296,32 @@ entries:
     official: true
     tags: [analytics, seo, ai-traffic, web-analytics]
 
-  - id: ai-fusion-one
-    name: AI Fusion One
+  - id: brewpage-mcp
+    name: BrewPage MCP
     kind: server
-    category: data
-    url: https://github.com/aifusionone/aifusionone-mcp
-    description: Hosted remote MCP server and REST API from All AI LLC for pay-per-call, source-attributed lookups, verification evidence and public-data checks such as SEC EDGAR filings, sanctions screening, email and website checks, recalls and weather alerts. 3 free trial calls a day, then pay per call with x402 USDC on Base or prepaid card credits.
+    category: productivity
+    url: https://github.com/kochetkov-ma/brewpage-openapi
+    description: "Official BrewPage MCP server (13 tools) to publish HTML pages, Markdown, files, static sites and JSON/KV data and get a shareable HTTPS link, then update, list or delete them; also one-time encrypted secret links, page data that published pages collect, and account token management. Hosted at https://brewpage.app/mcp or npx brewpage-mcp. Anonymous publishing needs no account or API key; server-side lambda code, custom domains, link names and longer retention need a free BrewPage profile (OAuth sign-in). Free, no paid plans."
+    transport: [stdio, remote]
+    official: true
+    tags: [publishing, hosting, html, markdown, secrets, remote]
+
+  - id: zerolog-firmware-index
+    name: ZeroLog Firmware Index
+    kind: server
+    category: security
+    url: https://firmware-index.zerolog.ch/
+    description: Hosted read-only Streamable HTTP MCP server (https://firmware-index.zerolog.ch/mcp) for server, storage, networking, and UPS firmware versions, vendor security advisories, and CISA KEV status without an account or API key.
     transport: [remote]
     official: false
-    tags: [data, public-data, verification, sec-edgar, x402]
+    tags: [security, firmware, advisories, kev]
+
+  - id: pulado-arcade-studio
+    name: Pulado Arcade Studio
+    kind: server
+    category: media-creation
+    url: https://www.pulado.com
+    description: "Hosted OAuth 2.1 remote MCP servers (Streamable HTTP) operated by Peacekeeper Enterprises, LLC with no-card free tiers: flagship Pulado Arcade Studio at https://www.pulado.com/mcp (35 tools to design, edit, play-test, and publish HTML5 arcade games; up to 3 free games, 30 signup credits, and 3 free art gens; playing/publishing/sharing free; paid founding plans $10-$99/mo), plus sibling creative and web-app endpoints CyberStory AI (https://cyberstory.ai/mcp, 8 tools for interactive fiction drafting and review submission; free tier with opening scene / free-tier models; paid $9.99-$99.99/mo), TuneSizzle (https://tunesizzle.com/mcp, 9 tools for AI songs, music videos, and release packages; 100 free signup credits no card; $1/song or packs from $10), RPG AI Selfie (https://rpgaiselfie.com/mcp, 9 tools for selfie-pool RPG portraits; free preview portrait with no card required and 30-day storage; gold packs $19-$99 or $6.99-$99.99/mo), and ion7 (https://ion7.com/mcp, 14 tools for building, previewing, and publishing Object Pascal/HTMX and PHP web apps; free to start no card; paid $20-$99/mo)."
+    transport: [remote]
+    official: true
+    tags: [game-dev, music, storytelling, web-apps, image-generation, remote]
