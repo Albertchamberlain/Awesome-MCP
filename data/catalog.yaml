@@ -299,6 +299,16 @@ entries:
     official: false
     tags: [seo, google-ads, meta-ads, marketing, claude-code]
 
+  - id: gsc-pap
+    name: GSC PAP
+    kind: server
+    category: marketing
+    url: https://github.com/aliarifsoydas/gsc-pap-claude-plugin
+    description: Hosted Streamable HTTP MCP server (https://mcp.gscpap.com/mcp) with OAuth for read-only Google Search Console, GA4, Bing Webmaster Tools and PageSpeed data, including AI Overviews clicks and Search Console history past 16 months; free.
+    transport: [remote]
+    official: false
+    tags: [seo, google-search-console, ga4, bing, analytics]
+
   - id: posteverywhere
     name: PostEverywhere
     kind: server
@@ -428,6 +438,15 @@ entries:
     transport: [remote]
     official: false
     tags: [directory, community]
+
+  - id: mcp-server-list
+    name: MCP Server List
+    kind: registry
+    category: directory
+    url: https://mcpserverlist.dev
+    description: Directory of open-source MCP servers, each reviewed by a person at a stated commit, with its tools, access labels and last start check.
+    official: false
+    tags: [directory, open-source]
 
   - id: mymcptools
     name: MyMCPTools
@@ -772,7 +791,7 @@ entries:
     kind: server
     category: security
     url: https://github.com/secuveri/claude-plugin
-    description: Hosted Streamable HTTP MCP server (https://mcp.secuveri.com/mcp, OAuth sign-in) with a Claude Code plugin for identity and age verification; creates verification links with document and selfie/liveness checks, reads results and runs sanctions/PEP screening.
+    description: Hosted Streamable HTTP MCP server (https://mcp.secuveri.com/mcp, OAuth sign-in) with a Claude Code plugin for identity and age verification; creates verification links with document and selfie/liveness checks, reads results and runs sanctions/PEP screening, with a free sandbox and 50 free verifications a month.
     transport: [remote]
     official: true
     tags: [identity-verification, age-verification, kyc, aml, compliance]
@@ -946,6 +965,16 @@ entries:
     transport: [remote]
     official: false
     tags: [forms, pdf, irs, uscis, government]
+
+  - id: kuotia
+    name: Kuotia
+    kind: server
+    category: data
+    url: https://kuotia.com/servidor-mcp/
+    description: Hosted Streamable HTTP MCP (https://kuotia.com/mcp) of Kuotia, an online gestoría for the self-employed in Spain; read-only public tools need no account (Spanish tax calendar checked against the AEAT, cuota de autónomos and yearly IRPF and net income estimates, guides with official sources), clients of the gestoría connect with OAuth.
+    transport: [remote]
+    official: true
+    tags: [tax, spain, self-employed, accounting]
 
   - id: socialmediascraper-mcp
     name: SocialMediaScraper MCP
@@ -1276,3 +1305,33 @@ entries:
     transport: [remote]
     official: true
     tags: [analytics, seo, ai-traffic, web-analytics]
+
+  - id: brewpage-mcp
+    name: BrewPage MCP
+    kind: server
+    category: productivity
+    url: https://github.com/kochetkov-ma/brewpage-openapi
+    description: "Official BrewPage MCP server (13 tools) to publish HTML pages, Markdown, files, static sites and JSON/KV data and get a shareable HTTPS link, then update, list or delete them; also one-time encrypted secret links, page data that published pages collect, and account token management. Hosted at https://brewpage.app/mcp or npx brewpage-mcp. Anonymous publishing needs no account or API key; server-side lambda code, custom domains, link names and longer retention need a free BrewPage profile (OAuth sign-in). Free, no paid plans."
+    transport: [stdio, remote]
+    official: true
+    tags: [publishing, hosting, html, markdown, secrets, remote]
+
+  - id: zerolog-firmware-index
+    name: ZeroLog Firmware Index
+    kind: server
+    category: security
+    url: https://firmware-index.zerolog.ch/
+    description: Hosted read-only Streamable HTTP MCP server (https://firmware-index.zerolog.ch/mcp) for server, storage, networking, and UPS firmware versions, vendor security advisories, and CISA KEV status without an account or API key.
+    transport: [remote]
+    official: false
+    tags: [security, firmware, advisories, kev]
+
+  - id: pulado-arcade-studio
+    name: Pulado Arcade Studio
+    kind: server
+    category: media-creation
+    url: https://www.pulado.com
+    description: "Hosted OAuth 2.1 remote MCP servers (Streamable HTTP) operated by Peacekeeper Enterprises, LLC with no-card free tiers: flagship Pulado Arcade Studio at https://www.pulado.com/mcp (35 tools to design, edit, play-test, and publish HTML5 arcade games; up to 3 free games, 30 signup credits, and 3 free art gens; playing/publishing/sharing free; paid founding plans $10-$99/mo), plus sibling creative and web-app endpoints CyberStory AI (https://cyberstory.ai/mcp, 8 tools for interactive fiction drafting and review submission; free tier with opening scene / free-tier models; paid $9.99-$99.99/mo), TuneSizzle (https://tunesizzle.com/mcp, 9 tools for AI songs, music videos, and release packages; 100 free signup credits no card; $1/song or packs from $10), RPG AI Selfie (https://rpgaiselfie.com/mcp, 9 tools for selfie-pool RPG portraits; free preview portrait with no card required and 30-day storage; gold packs $19-$99 or $6.99-$99.99/mo), and ion7 (https://ion7.com/mcp, 14 tools for building, previewing, and publishing Object Pascal/HTMX and PHP web apps; free to start no card; paid $20-$99/mo)."
+    transport: [remote]
+    official: true
+    tags: [game-dev, music, storytelling, web-apps, image-generation, remote]
