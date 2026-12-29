@@ -1325,3 +1325,13 @@ entries:
     transport: [remote]
     official: true
     tags: [game-dev, music, storytelling, web-apps, image-generation, remote]
+
+  - id: paidwork-ads
+    name: Paidwork Ads
+    kind: server
+    category: marketing
+    url: https://github.com/Paidwork-com/paidwork-ads-mcp
+    description: "Official hosted Streamable HTTP MCP server (https://ads.paidwork.com/mcp) to create campaigns where real people visit, sign up, install, compare AI answers or label data, and to read the accepted results. OAuth 2.1 sign-in or API key, spending limits set by the account owner, free test mode; live campaigns use a prepaid balance (minimum top-up 50 USD)."
+    transport: [remote]
+    official: true
+    tags: [advertising, human-in-the-loop, data-labeling, crowdsourcing, remote]
