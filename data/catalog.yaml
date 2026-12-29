@@ -1057,14 +1057,14 @@ entries:
     tags: [storefront, catalog, ai-membership, read-only]
 
   - id: all-ai-data-api
-    name: All AI Data API
+    name: All AI LLC
     kind: server
     category: productivity
     url: https://github.com/aifusionone/allai-mcp
-    description: Hosted remote MCP server and REST API from All AI LLC for invoice and quote PDFs, template fill, fillable PDF and Word business documents, and calculators. 3 free trial calls a day, then one-time prepaid credit packs from $0.99 (no subscription) or per-call USDC on Base via x402.
+    description: "Hosted remote MCP servers (Streamable HTTP) operated by All AI LLC, consolidated into one vendor entry: All AI Data API at https://allai-api.allaihq.workers.dev/mcp (repo https://github.com/aifusionone/allai-mcp; 30 tools on /mcp, 1,438-tool catalog via /mcp/all; document, invoice, template and calculator tools; 3 free trial calls per network per UTC day, then per-call x402 USDC on Base or one-time prepaid credit packs from $0.99; paid tools $0.001 to $0.25 per call), AI Fusion One at https://theaiworldnetwork.com/mcp (repo https://github.com/aifusionone/aifusionone-mcp, MIT docs/config repo; hosted backend proprietary; 31 tools on /mcp, 376 on /mcp/all including 366 paid tools and 10 free helpers; source-attributed lookups, verification evidence and public-data checks; 3 free trial calls per UTC day, then per-call x402 USDC on Base or prepaid card credit packs of $10, $25 and $100; $0.005 to $0.25 per call), and ALL AI FORMS Catalog at https://allaiforms.com/mcp (free, read-only catalog search with 5 tools and no key; its 5 tools have titles and read-only annotations (readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false); get_form returns listing price and pay_url links to allaiforms.com, where forms are typically $4.99 one time, a website purchase and not an MCP action)."
     transport: [remote]
     official: false
-    tags: [documents, invoices, pdf, calculators, x402]
+    tags: [documents, invoices, pdf, calculators, x402, data, verification, forms, remote]
 
   - id: health-vietnam
     name: Health Vietnam
