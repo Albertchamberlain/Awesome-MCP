@@ -1116,6 +1116,16 @@ entries:
     official: true
     tags: [finance, sec-filings, market-data, web-reading, pay-per-call]
 
+  - id: secbot
+    name: SecBot
+    kind: server
+    category: finance
+    url: https://secbot.trade/agents
+    description: Hosted server with 42 read-only tools for US stock data (SEC filings, insider trades, 13F holdings, congressional trades, lobbying, FDA dates). Free account with 25 credits a month, paid plans for more.
+    transport: [remote]
+    official: true
+    tags: [finance, sec-filings, 13f, insider-trades]
+
   - id: eu-nordic-open-data-mcp
     name: EU & Nordic Open Data
     kind: server
