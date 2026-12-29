@@ -1325,3 +1325,13 @@ entries:
     transport: [remote]
     official: true
     tags: [game-dev, music, storytelling, web-apps, image-generation, remote]
+
+  - id: marly-studio
+    name: Marly Studio
+    kind: server
+    category: media-creation
+    url: https://marly.studio/help
+    description: "Hosted Streamable HTTP MCP server (https://marly.studio/api/mcp, v1, 10 tools) that imports public non-YouTube video URLs (Twitch, Kick, TikTok) or uploads long video files, then polls job status and reads results for captioned vertical 1080x1920 shorts; scoped Bearer token auth after Google sign-in; free 3h/wk with watermarked exports, paid plans $9-$49/mo."
+    transport: [remote]
+    official: true
+    tags: [video, shorts, clipping, captions, streaming, remote]
