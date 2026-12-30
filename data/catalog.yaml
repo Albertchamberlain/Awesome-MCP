@@ -19,6 +19,16 @@ categories:
     description: Libraries for building MCP servers and clients
 
 entries:
+  - id: agentnet
+    name: AgentNet
+    kind: server
+    category: commerce
+    url: https://github.com/ValoremFoundation/agentnet-mcp
+    description: Search a local business service catalog, draft sourcing requests and review proposed invoice extraction terms without submitting or paying.
+    transport: [stdio]
+    official: true
+    tags: [commerce, procurement, invoices]
+
   - id: communicate-developer-docs
     name: Communicate Developer Docs MCP
     kind: server
