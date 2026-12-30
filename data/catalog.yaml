@@ -1325,3 +1325,13 @@ entries:
     transport: [remote]
     official: true
     tags: [game-dev, music, storytelling, web-apps, image-generation, remote]
+
+  - id: motsell-vps-catalog
+    name: MOTSELL VPS Catalog
+    kind: server
+    category: developer-tools
+    url: https://github.com/motsell/vps-catalog-mcp
+    description: "Local stdio MCP server (Go SDK v1.7.0) with one read-only tool (find_vps_plans) to query MOTSELL public catalog.json by minimum CPU, RAM, disk, or plan code and term without an API key or location filter."
+    transport: [stdio]
+    official: false
+    tags: [vps, infrastructure, hosting, go]
