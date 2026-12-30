@@ -1325,3 +1325,13 @@ entries:
     transport: [remote]
     official: true
     tags: [game-dev, music, storytelling, web-apps, image-generation, remote]
+
+  - id: libo-mcp
+    name: Libo MCP
+    kind: server
+    category: productivity
+    url: https://github.com/AskKumptenchen/libo-mcp
+    description: Cast BaZi, Zi Wei Dou Shu, Qi Men and Liu Yao charts and calculate true solar time over Streamable HTTP with OAuth. Charts are free within rate limits and readings consume account quota.
+    transport: [remote]
+    official: false
+    tags: [astrology, bazi, time, remote]
