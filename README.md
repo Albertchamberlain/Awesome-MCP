@@ -309,6 +309,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 ### Social Media
 
 - [BulkPublish](https://github.com/azeemkafridi/bulkpublish-api) `remote` — Approval-first social content adaptation, scheduling, and publishing through a remote MCP server and API. — `social-media`, `marketing`, `publishing`, `scheduling`
+- [Content Distributor by ZHITONG](https://github.com/HUHANWEN09/zhitong-agent-plugins) ✅ `remote` — Official hosted Streamable HTTP MCP server (https://app.xingyuzhitong.com/api/agent/mcp) for multi-platform publishing across up to 14 video platforms (plus text/photo posts and analytics) with shareable review drafts (create_draft), publish pre-flight validation (dryRun: true on publish_post/quick_publish), and workspace Bearer API key auth. Web app includes a free tier (2 platforms, 1 account each); direct API and hosted MCP require a paid plan starting at Pro ($7/mo). — `social-media`, `publishing`, `video`, `scheduling`
 
 ### Sports
 

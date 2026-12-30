@@ -1325,3 +1325,13 @@ entries:
     transport: [remote]
     official: true
     tags: [game-dev, music, storytelling, web-apps, image-generation, remote]
+
+  - id: content-distributor-by-zhitong
+    name: Content Distributor by ZHITONG
+    kind: server
+    category: social-media
+    url: https://github.com/HUHANWEN09/zhitong-agent-plugins
+    description: "Official hosted Streamable HTTP MCP server (https://app.xingyuzhitong.com/api/agent/mcp) for multi-platform publishing across up to 14 video platforms (plus text/photo posts and analytics) with shareable review drafts (create_draft), publish pre-flight validation (dryRun: true on publish_post/quick_publish), and workspace Bearer API key auth. Web app includes a free tier (2 platforms, 1 account each); direct API and hosted MCP require a paid plan starting at Pro ($7/mo)."
+    transport: [remote]
+    official: true
+    tags: [social-media, publishing, video, scheduling, analytics, remote]
