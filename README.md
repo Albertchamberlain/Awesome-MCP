@@ -189,6 +189,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 
 ### Commerce
 
+- [ChargebackDesk](https://thechargebackdesk.com/assistants/mcp) ✅ `remote` — Respond to Stripe chargebacks and disputes before the deadline: see each dispute, gather evidence from your own records and review the response. It is sent from our website, by your tap or Autopilot. Hosted Streamable HTTP remote MCP server at https://app.thechargebackdesk.com/mcp with OAuth sign-in; companion plugin at https://github.com/dheerajitbhu/chargebackdesk-plugin. — `stripe`, `chargebacks`, `disputes`, `payments`
 - [PlushSource MCP](https://github.com/quickman924/plushsource-mcp) `stdio` — Local stdio server for the PlushSource directory of custom plush manufacturers; search and compare published MOQ, lead times, OEM/ODM and certifications. Facts are recorded as stated by the manufacturers, and a listing is not an endorsement. No API key or network calls. — `plush`, `manufacturing`, `sourcing`, `directory`
 - [ZeroAi MCP](https://github.com/shaodianzuo-code/zeroai-mcp) `stdio` — Local stdio server for the ZeroAi storefront; search AI membership and CDK products, check stock, and get purchase links. Read-only, with no API key; it does not place orders or take payment, and purchases are completed on the website. — `storefront`, `catalog`, `ai-membership`, `read-only`
 

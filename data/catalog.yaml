@@ -1325,3 +1325,13 @@ entries:
     transport: [remote]
     official: true
     tags: [game-dev, music, storytelling, web-apps, image-generation, remote]
+
+  - id: chargebackdesk
+    name: ChargebackDesk
+    kind: server
+    category: commerce
+    url: https://thechargebackdesk.com/assistants/mcp
+    description: "Respond to Stripe chargebacks and disputes before the deadline: see each dispute, gather evidence from your own records and review the response. It is sent from our website, by your tap or Autopilot. Hosted Streamable HTTP remote MCP server at https://app.thechargebackdesk.com/mcp with OAuth sign-in; companion plugin at https://github.com/dheerajitbhu/chargebackdesk-plugin."
+    transport: [remote]
+    official: true
+    tags: [stripe, chargebacks, disputes, payments, ecommerce, remote]
