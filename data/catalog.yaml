@@ -1076,6 +1076,16 @@ entries:
     official: true
     tags: [health, medical, clinical-calculators, nutrition, multilingual, read-only]
 
+  - id: thejobsapi
+    name: The Jobs API
+    kind: server
+    category: productivity
+    url: https://github.com/thejobsapi/mcp-server
+    description: Local job search with city autocomplete, a free daily sample of 500 US postings and optional API key access to job details and country statistics.
+    transport: [stdio]
+    official: true
+    tags: [jobs, job-search, careers, hiring]
+
   - id: openingsfirst
     name: OpeningsFirst
     kind: server
