@@ -19,6 +19,16 @@ categories:
     description: Libraries for building MCP servers and clients
 
 entries:
+  - id: spriteai
+    name: SpriteAI MCP Server
+    kind: server
+    category: game-development
+    url: https://spriteai.io/agents
+    description: Generate character animations and export sprite sheets with frame metadata over Streamable HTTP.
+    transport: [remote]
+    official: false
+    tags: [game-development, sprites, animation]
+
   - id: communicate-developer-docs
     name: Communicate Developer Docs MCP
     kind: server

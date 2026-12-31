@@ -250,6 +250,10 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 - [FundedThisWeek](https://github.com/DPWonder/fundedthisweek-open-data) ✅ `stdio` — Zero-dependency MIT Python stdio MCP server (uvx git+https://github.com/DPWonder/fundedthisweek-open-data) with two read-only tools (readOnlyHint: true) exposing U.S. SEC EDGAR Form D operating startup raises (~86% pooled fund/SPV noise stripped), verified domains, Form D/A capital deltas, and live ATS hiring counts. Free tier queries the top-20 weekly preview JSON (newly-funded-this-week.json) rather than the full ~150-company weekly dataset, omits SEC corporate officer names, and lags the paid weekday 6:30 AM ET Pro ($49/mo) and Team ($99/mo) feeds by 4-5 days. — `sec-edgar`, `startup-funding`, `form-d`, `finance`
 - [ZapToll](https://zaptoll.com) ✅ `remote` — Hosted pay-per-call server with 26 read-only tools for AI agents (web pages, stock and crypto prices, SEC filings, economic data and US property risk). $5 free starter credit. — `finance`, `sec-filings`, `market-data`, `web-reading`
 
+### Game Development
+
+- [SpriteAI MCP Server](https://spriteai.io/agents) `remote` — Generate character animations and export sprite sheets with frame metadata over Streamable HTTP. — `game-development`, `sprites`, `animation`
+
 ### Health
 
 - [CareClinic Health Tracker](https://careclinic.io/careclinic-mcp/) `remote` — Remote MCP server for symptom, mood, medication, and wellness tracking with caregiver support. — `health`, `tracking`, `wellness`, `remote`
