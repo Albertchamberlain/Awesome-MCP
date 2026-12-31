@@ -1325,3 +1325,13 @@ entries:
     transport: [remote]
     official: true
     tags: [game-dev, music, storytelling, web-apps, image-generation, remote]
+
+  - id: questionpunk
+    name: QuestionPunk
+    kind: server
+    category: productivity
+    url: https://www.questionpunk.com/features/mcp-server
+    description: Create, edit and publish QuestionPunk surveys, then read their responses, reports and cross-tabs, through a hosted server at https://app.questionpunk.com/api/v1 with OAuth sign-in. Free plan with unlimited surveys and responses and 3,000 AI credits a month; Pro from $24/mo and Business from $65/mo, billed yearly.
+    transport: [remote]
+    official: true
+    tags: [surveys, research, forms]
