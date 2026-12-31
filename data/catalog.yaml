@@ -29,6 +29,16 @@ entries:
     official: true
     tags: [documentation, api, developer-tools]
 
+  - id: sato-agent
+    name: Sato Agent
+    kind: server
+    category: finance
+    url: https://github.com/satohubai/sato-agent
+    description: Local onchain agent kit for wallet reads and reconciliation, transfers, swaps, bridges, x402 payments, checkout, gift cards, Hyperliquid perps, spot exchange orders and pausing automation.
+    transport: [stdio]
+    official: true
+    tags: [finance, onchain, x402]
+
   - id: creditable-research
     name: Creditable Research
     kind: server
