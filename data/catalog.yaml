@@ -19,6 +19,16 @@ categories:
     description: Libraries for building MCP servers and clients
 
 entries:
+  - id: liveapisec
+    name: LiveAPISec
+    kind: server
+    category: security
+    url: https://github.com/LiveApiSec/liveapisec-mcp
+    description: "API security scanning MCP server: projects, scans, findings, CI verdict, compliance mapping and certificates; read-only by default, write tools require scope and opt-in; hosted Streamable HTTP endpoint https://api.liveapisec.com/mcp and local stdio. Developer plan free (read-only); Hacker Mode dev/staging only."
+    transport: [stdio, remote]
+    official: true
+    tags: [security, api, scanning, compliance, devsecops]
+
   - id: communicate-developer-docs
     name: Communicate Developer Docs MCP
     kind: server
