@@ -229,6 +229,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 
 ### Developer Tools
 
+- [AgentFirmware](https://github.com/SweetKenneth/agentfirmware-mcp) `remote` — Hosted remote Streamable HTTP MCP server (https://agentfirmware.com/mcp) with OAuth sign-in. One-use tools for AI agents: exact math, dates, lists and text, with a receipt for every run. Free during the beta. — `developer-tools`, `agents`, `remote`
 - [Agentlas OS](https://github.com/agentlas-ai/Agentlas-OS) `stdio` — Local-first agent OS for portable agent and team packages over MCP. — `coding`, `agents`, `runtime`
 - [ax](https://github.com/Necmttn/ax) `stdio` — Local-first telemetry and memory graph for AI coding agents. — `coding`, `telemetry`, `local-first`
 - [Communicate Developer Docs MCP](https://communicate.so/developers) ✅ `remote` — Hosted Streamable HTTP server with three read-only tools for Communicate developer documentation, OpenAPI summaries, and support contact information; no account or API key required and no customer data access. — `documentation`, `api`, `developer-tools`

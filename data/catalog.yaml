@@ -1325,3 +1325,13 @@ entries:
     transport: [remote]
     official: true
     tags: [game-dev, music, storytelling, web-apps, image-generation, remote]
+
+  - id: agentfirmware
+    name: AgentFirmware
+    kind: server
+    category: developer-tools
+    url: https://github.com/SweetKenneth/agentfirmware-mcp
+    description: "Hosted remote Streamable HTTP MCP server (https://agentfirmware.com/mcp) with OAuth sign-in. One-use tools for AI agents: exact math, dates, lists and text, with a receipt for every run. Free during the beta."
+    transport: [remote]
+    official: false
+    tags: [developer-tools, agents, remote]
