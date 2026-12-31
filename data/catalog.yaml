@@ -1325,3 +1325,13 @@ entries:
     transport: [remote]
     official: true
     tags: [game-dev, music, storytelling, web-apps, image-generation, remote]
+
+  - id: thumblifyai
+    name: ThumblifyAI
+    kind: server
+    category: media-creation
+    url: https://thumblifyai.com/agents/mcp-server
+    description: Create and edit YouTube thumbnails from prompts, sketches or reference images using a paid ThumblifyAI plan with OAuth or a bearer API key.
+    transport: [remote]
+    official: true
+    tags: [youtube, thumbnails, image-generation, image-editing]
