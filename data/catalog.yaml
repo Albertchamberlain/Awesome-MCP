@@ -153,6 +153,7 @@ entries:
     name: Magic Hour
     kind: server
     category: ai
+    url: https://github.com/magichourhq/magic-hour-mcp
     url: https://magichour.ai/mcp
     description: Hosted MCP server for generating and editing video, images, and audio with Magic Hour.
     transport: [remote]
@@ -756,6 +757,7 @@ entries:
     transport: [remote]
     official: true
     tags: [search, ecommerce, shopping, price-comparison]
+
   - id: orcareplay
     name: OrcaReplay
     kind: server
@@ -766,6 +768,15 @@ entries:
     official: false
     tags: [debugging, replay, tracing]
 
+  - id: solidping
+    name: SolidPing
+    kind: server
+    category: developer-tools
+    url: https://github.com/solidping/solidping
+    description: Self-hostable uptime monitor with an MCP server to create, run and diagnose checks, read results and incidents, and update status pages; remote mode needs OAuth 2.1 or a personal token scoped read-only (`mcp:read`) or read-write (`mcp`) and leaves write confirmation to the client's destructive-tool prompt, local stdio needs no token and acts with the database credentials it runs with, and the hosted service refuses check targets on private, loopback, link-local or metadata addresses.
+    transport: [stdio, remote]
+    official: true
+    tags: [monitoring, uptime, status-page, incidents, self-hosted, go]
   - id: shipready-metrics
     name: ShipReady Metrics
     kind: server
