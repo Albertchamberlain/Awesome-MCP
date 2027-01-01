@@ -1325,3 +1325,13 @@ entries:
     transport: [remote]
     official: true
     tags: [game-dev, music, storytelling, web-apps, image-generation, remote]
+
+  - id: tenderline-uk
+    name: Tenderline.uk
+    kind: server
+    category: analytics
+    url: https://tenderline.uk/ai-assistant
+    description: "Hosted read-only Streamable HTTP MCP server (https://mcp.tenderline.uk/mcp) operated by Vivid Analytics Ltd for UK public procurement intelligence: search Find a Tender, Contracts Finder and Public Contracts Scotland notices, profile contracting authorities and winning suppliers, look up CPV codes, and review market competition with OAuth 2.1. Tenderline.uk account required: Open £0 (25 requests/day, 5 rows per list) or Pro £18/month for up to 3 people (3,000 requests/day, full lists, read-only workspace tools). Proprietary server; client configs and skills are MIT."
+    transport: [remote]
+    official: true
+    tags: [uk-procurement, tenders, ocds, analytics, public-records]
