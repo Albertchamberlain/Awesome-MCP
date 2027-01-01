@@ -618,6 +618,16 @@ entries:
     official: false
     tags: [video, editing, composition, agents]
 
+  - id: coherta
+    name: Coherta
+    kind: server
+    category: analytics
+    url: https://github.com/Coherta/cursor
+    description: Review sales campaigns, lead lists and LinkedIn engagement in a connected Coherta workspace with OAuth.
+    transport: [remote]
+    official: true
+    tags: [analytics, sales, linkedin]
+
   - id: agnost-ai
     name: Agnost AI MCP Server
     kind: server
