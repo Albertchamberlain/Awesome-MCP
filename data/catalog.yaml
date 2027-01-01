@@ -249,6 +249,16 @@ entries:
     official: false
     tags: [documents, docx, pptx, productivity, writing]
 
+  - id: supermailbox
+    name: SuperMailbox
+    kind: server
+    category: communication
+    url: https://supermailbox.app/connect-chatgpt-email
+    description: Search connected inboxes, draft replies and send mail with OAuth permissions on a paid plan or eligible trial.
+    transport: [remote]
+    official: true
+    tags: [email, imap, oauth]
+
   - id: slack
     name: Slack Server
     kind: server
