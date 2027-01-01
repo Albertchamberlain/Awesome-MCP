@@ -786,6 +786,16 @@ entries:
     official: false
     tags: [security, agent-skills, scanner, supply-chain]
 
+  - id: agents-can-buy
+    name: Agents Can Buy
+    kind: server
+    category: commerce
+    url: https://agentscanbuy.com/for-agents/
+    description: Hosted Streamable HTTP server that reads a few public pages of an online shop and returns five answers, a score and fix steps on whether AI agents can shop there. Read-only, with no API key; it never adds to a cart or buys.
+    transport: [remote]
+    official: false
+    tags: [ecommerce, agentic-commerce, audit, read-only]
+
   - id: plushsource-mcp
     name: PlushSource MCP
     kind: server
