@@ -1325,3 +1325,13 @@ entries:
     transport: [remote]
     official: true
     tags: [game-dev, music, storytelling, web-apps, image-generation, remote]
+
+  - id: opuas-football-data
+    name: OpuAs Football Data
+    kind: server
+    category: data
+    url: https://github.com/KEithwy1030/opuas-mcp
+    description: "Football (soccer) live win-probability curves, shot-level xG and pass networks for 10 competitions via 6 read-only tools (pip install opuas-mcp); sample and capabilities tools need no key. Free 1,000 requests/day, no card; paid from $29/mo. No odds/betting data. Landing: https://opuas.kaimoweb.cloud/football-data-api?utm_source=github_albert_awesome_mcp"
+    transport: [stdio]
+    official: true
+    tags: [football, soccer, sports, xg, win-probability]
