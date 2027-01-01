@@ -316,6 +316,10 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 - [ParlayAPI](https://github.com/JacobiusMakes/parlay-api-mcp) `stdio` — Sports odds, player props, public event discovery, and account usage; account data tools use each user's own API key and allowances, with free and paid API tiers. — `sports`, `odds`, `player-props`
 - [SportsDataHQ](https://github.com/sports-data-hq/sports-data-mcp-server) `remote` — Hosted MCP server for NHL, NFL, NBA, MLB, soccer, tennis, golf, UFC and cricket: schedules, play-by-play, stats and ratings, with OAuth sign-in and free monthly credits. — `sports`, `stats`, `play-by-play`, `remote`
 
+### Travel
+
+- [Shelf Travel](https://tripshelf.pages.dev/connect/) `remote` — Hosted read-only Streamable HTTP MCP server (https://tripshelf.pages.dev/mcp/all) with 7 tools for day-by-day trip plans in Korea and 21 other countries: estimated costs and travel times, duty-free rules for 17 countries, booking links and itinerary links. No account or API key. — `travel`, `itinerary`, `duty-free`, `booking`
+
 ### Web
 
 - [BestPrice Shopping](https://github.com/TheBestCo/bestprice-mcp) ✅ `remote` — Official BestPrice.gr remote MCP server for read-only shopping in Greece, with shopping decisions, product search, live merchant offers with delivered totals, and price history; no API key. — `search`, `ecommerce`, `shopping`, `price-comparison`

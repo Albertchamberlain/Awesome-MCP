@@ -1325,3 +1325,14 @@ entries:
     transport: [remote]
     official: true
     tags: [game-dev, music, storytelling, web-apps, image-generation, remote]
+
+
+  - id: shelf-travel
+    name: Shelf Travel
+    kind: server
+    category: travel
+    url: https://tripshelf.pages.dev/connect/
+    description: "Hosted read-only Streamable HTTP MCP server (https://tripshelf.pages.dev/mcp/all) with 7 tools for day-by-day trip plans in Korea and 21 other countries: estimated costs and travel times, duty-free rules for 17 countries, booking links and itinerary links. No account or API key."
+    transport: [remote]
+    official: false
+    tags: [travel, itinerary, duty-free, booking, remote]
