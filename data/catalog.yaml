@@ -1325,3 +1325,13 @@ entries:
     transport: [remote]
     official: true
     tags: [game-dev, music, storytelling, web-apps, image-generation, remote]
+
+  - id: opportify
+    name: Opportify
+    kind: server
+    category: security
+    url: https://www.opportify.ai/integrations/mcp
+    description: "Hosted OAuth MCP server (https://mcp.opportify.ai/mcp) with 8 tools that check sign-ups, leads, email addresses and IP addresses for fraud and return a risk score with reasons, one at a time or as email and IP lists. Needs an Opportify account; paid service with a 14-day free trial, no credit card required."
+    transport: [remote]
+    official: true
+    tags: [security, fraud-prevention, email-validation, ip-intelligence, remote]
