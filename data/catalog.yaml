@@ -1325,3 +1325,13 @@ entries:
     transport: [remote]
     official: true
     tags: [game-dev, music, storytelling, web-apps, image-generation, remote]
+
+  - id: public-data-desk
+    name: Public Data Desk
+    kind: server
+    category: data
+    url: https://github.com/Git2TheChoppa/public-data-desk-examples/tree/main/public-data-mcp
+    description: Local stdio MCP server for free searches of SAM.gov contract opportunities, Grants.gov grants, USAspending awards, and the CMS NPI Registry, with no account required. Optional paid tools run through the user's own Apify account after charge confirmation.
+    transport: [stdio]
+    official: false
+    tags: [government, healthcare, open-data, contracts, grants]
