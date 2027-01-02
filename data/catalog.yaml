@@ -796,6 +796,16 @@ entries:
     official: false
     tags: [plush, manufacturing, sourcing, directory]
 
+  - id: ishine-b2b-mcp
+    name: iShine B2B MCP
+    kind: server
+    category: commerce
+    url: https://github.com/WHONOTDESIGNIT/ishine-b2b-mcp
+    description: "Hosted Streamable HTTP MCP server with public B2B sourcing data for home-use IPL hair-removal and LED light-therapy devices: product specs, MOQ, certifications, order terms, return policy and a factory-pricing application path. Ten tools need no key, two submission tools forward buyer contact details to the vendor and need the buyer explicit consent, and two tools need a vendor-issued key."
+    transport: [remote]
+    official: true
+    tags: [b2b, sourcing, manufacturing, ipl]
+
   - id: usb-rea
     name: usb-rea
     kind: server

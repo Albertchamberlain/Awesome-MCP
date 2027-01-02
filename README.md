@@ -189,6 +189,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 
 ### Commerce
 
+- [iShine B2B MCP](https://github.com/WHONOTDESIGNIT/ishine-b2b-mcp) ✅ `remote` — Hosted Streamable HTTP MCP server with public B2B sourcing data for home-use IPL hair-removal and LED light-therapy devices: product specs, MOQ, certifications, order terms, return policy and a factory-pricing application path. Ten tools need no key, two submission tools forward buyer contact details to the vendor and need the buyer explicit consent, and two tools need a vendor-issued key. — `b2b`, `sourcing`, `manufacturing`, `ipl`
 - [PlushSource MCP](https://github.com/quickman924/plushsource-mcp) `stdio` — Local stdio server for the PlushSource directory of custom plush manufacturers; search and compare published MOQ, lead times, OEM/ODM and certifications. Facts are recorded as stated by the manufacturers, and a listing is not an endorsement. No API key or network calls. — `plush`, `manufacturing`, `sourcing`, `directory`
 - [ZeroAi MCP](https://github.com/shaodianzuo-code/zeroai-mcp) `stdio` — Local stdio server for the ZeroAi storefront; search AI membership and CDK products, check stock, and get purchase links. Read-only, with no API key; it does not place orders or take payment, and purchases are completed on the website. — `storefront`, `catalog`, `ai-membership`, `read-only`
 
