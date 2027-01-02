@@ -1325,3 +1325,13 @@ entries:
     transport: [remote]
     official: true
     tags: [game-dev, music, storytelling, web-apps, image-generation, remote]
+
+  - id: apify-mcp-actors
+    name: Apify MCP Actors
+    kind: server
+    category: web
+    url: https://github.com/CcFuture-lhy/apify-mcp-actors
+    description: "MIT-licensed Python dual-mode stdio MCP servers and Apify Store Actors (8 read-only tools): AI web readiness audits (A2A agent.json, MCP cards, llms.txt, 16-bot robots.txt, JSON-LD, security headers), ClinicalTrials.gov v2 + openFDA biopharma dossiers, and B2B website contact, tech stack, and redesign lead audits. Local stdio needs no API key; hosted Streamable HTTP via https://mcp.apify.com uses Apify OAuth/token."
+    transport: [stdio, remote]
+    official: false
+    tags: [apify, web-audit, llms-txt, biopharma, lead-enrichment]
