@@ -318,6 +318,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 
 ### Web
 
+- [Apify MCP Actors](https://github.com/CcFuture-lhy/apify-mcp-actors) `stdio`, `remote` — MIT-licensed Python dual-mode stdio MCP servers and Apify Store Actors (8 read-only tools): AI web readiness audits (A2A agent.json, MCP cards, llms.txt, 16-bot robots.txt, JSON-LD, security headers), ClinicalTrials.gov v2 + openFDA biopharma dossiers, and B2B website contact, tech stack, and redesign lead audits. Local stdio needs no API key; hosted Streamable HTTP via https://mcp.apify.com uses Apify OAuth/token. — `apify`, `web-audit`, `llms-txt`, `biopharma`
 - [BestPrice Shopping](https://github.com/TheBestCo/bestprice-mcp) ✅ `remote` — Official BestPrice.gr remote MCP server for read-only shopping in Greece, with shopping decisions, product search, live merchant offers with delivered totals, and price history; no API key. — `search`, `ecommerce`, `shopping`, `price-comparison`
 - [Brave Search MCP](https://github.com/brave/brave-search-mcp-server) `stdio` — Web search via Brave Search API. — `search`, `api`
 - [BuyWhere MCP](https://github.com/BuyWhere/buywhere-mcp) `remote` — Real-time product search and price comparison across 148M+ products from Singapore, Southeast Asia, and US marketplaces via remote streamable-HTTP. — `search`, `ecommerce`, `api`
