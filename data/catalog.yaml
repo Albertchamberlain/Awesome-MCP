@@ -1325,3 +1325,12 @@ entries:
     transport: [remote]
     official: true
     tags: [game-dev, music, storytelling, web-apps, image-generation, remote]
+  - id: remmap
+    name: RemMap
+    kind: server
+    category: security
+    url: https://github.com/remmapai/remmap
+    description: Local MCP server that audits AI agents, MCP configurations and agent skills for security issues and identifies context optimization opportunities.
+    transport: [stdio]
+    official: false
+    tags: [security, ai-agents, static-analysis, optimization]
