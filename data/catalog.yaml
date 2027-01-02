@@ -1325,3 +1325,13 @@ entries:
     transport: [remote]
     official: true
     tags: [game-dev, music, storytelling, web-apps, image-generation, remote]
+
+  - id: shiqu-mcp
+    name: Shiqu MCP
+    kind: server
+    category: commerce
+    url: https://www.shiqu.net/mcp
+    description: "Hosted Streamable HTTP MCP server for discovering new tech products, browsing daily, weekly and monthly rankings, searching products and reading product details; read-only tools need no token, while drafting and submitting products use OAuth 2.1."
+    transport: [remote]
+    official: true
+    tags: [product-discovery, rankings, tech-products, search, remote]
