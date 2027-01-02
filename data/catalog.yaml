@@ -19,7 +19,8 @@ categories:
     description: Libraries for building MCP servers and clients
 
 entries:
-  - id: communicate-developer-docs
+- {id: tomedes-machinetranslation-mcp, name: MachineTranslation.com MCP by Tomedes, kind: server, category: translation, url: https://github.com/Tomedes-Org/machinetranslation.com-mcp, description: SMART multi-model consensus translation for AI chats by Tomedes, transport: [remote], official: true, tags: [translation, machine-translation, localization, multilingual, tomedes]}  
+- id: communicate-developer-docs
     name: Communicate Developer Docs MCP
     kind: server
     category: developer-tools
