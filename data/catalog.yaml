@@ -1330,7 +1330,7 @@ entries:
     kind: server
     category: commerce
     url: https://statedprice.com/for-agents
-    description: Hosted Streamable HTTP MCP server (https://statedprice.com/mcp) for comparing phone-verified upfront prices of local services (pest control, house cleaning, HVAC, dog grooming) in Chicago and Dallas-Fort Worth and starting guest checkout; no authentication required.
+    description: Book local home services at stated prices; agents can quote and book with a card hold. StatedPrice covers house cleaning, pest control, HVAC tune-ups, and dog grooming in DFW and Chicago. Hosted Streamable HTTP MCP server (https://statedprice.com/mcp); no authentication required.
     transport: [remote]
     official: false
     tags: [commerce, local-services, pricing, marketplace, remote]

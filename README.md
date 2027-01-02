@@ -190,7 +190,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 ### Commerce
 
 - [PlushSource MCP](https://github.com/quickman924/plushsource-mcp) `stdio` — Local stdio server for the PlushSource directory of custom plush manufacturers; search and compare published MOQ, lead times, OEM/ODM and certifications. Facts are recorded as stated by the manufacturers, and a listing is not an endorsement. No API key or network calls. — `plush`, `manufacturing`, `sourcing`, `directory`
-- [StatedPrice](https://statedprice.com/for-agents) `remote` — Hosted Streamable HTTP MCP server (https://statedprice.com/mcp) for comparing phone-verified upfront prices of local services (pest control, house cleaning, HVAC, dog grooming) in Chicago and Dallas-Fort Worth and starting guest checkout; no authentication required. — `commerce`, `local-services`, `pricing`, `marketplace`
+- [StatedPrice](https://statedprice.com/for-agents) `remote` — Book local home services at stated prices; agents can quote and book with a card hold. StatedPrice covers house cleaning, pest control, HVAC tune-ups, and dog grooming in DFW and Chicago. Hosted Streamable HTTP MCP server (https://statedprice.com/mcp); no authentication required. — `commerce`, `local-services`, `pricing`, `marketplace`
 - [ZeroAi MCP](https://github.com/shaodianzuo-code/zeroai-mcp) `stdio` — Local stdio server for the ZeroAi storefront; search AI membership and CDK products, check stock, and get purchase links. Read-only, with no API key; it does not place orders or take payment, and purchases are completed on the website. — `storefront`, `catalog`, `ai-membership`, `read-only`
 
 ### Communication
