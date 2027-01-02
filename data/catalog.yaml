@@ -19,6 +19,16 @@ categories:
     description: Libraries for building MCP servers and clients
 
 entries:
+  - id: obop
+    name: obop
+    kind: server
+    category: productivity
+    url: https://github.com/SpaceCorps/obop
+    description: Search CRM leads, prepare sales quotes and request human approval to post invoices on a self-hosted obop instance.
+    transport: [stdio, remote]
+    official: true
+    tags: [crm, erp, invoicing, self-hosted]
+
   - id: communicate-developer-docs
     name: Communicate Developer Docs MCP
     kind: server
