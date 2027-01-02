@@ -29,6 +29,16 @@ entries:
     official: true
     tags: [documentation, api, developer-tools]
 
+  - id: mylastwill
+    name: MyLastWill
+    kind: server
+    category: finance
+    url: https://github.com/FlicLabs/mylastwill-mcp
+    description: Free 501(c)(3) nonprofit Streamable HTTP remote MCP server (https://mylastwill.org/mcp) with 15 public read-only tools for U.S. wills, codicils, 51-state will/intestacy/probate statutes, IRS charity EIN lookup, and pre-tax IRA charitable tax-alpha calculations; no account or API key required.
+    transport: [remote]
+    official: true
+    tags: [estate-planning, nonprofit, probate, finance]
+
   - id: creditable-research
     name: Creditable Research
     kind: server
