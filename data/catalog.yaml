@@ -1325,3 +1325,13 @@ entries:
     transport: [remote]
     official: true
     tags: [game-dev, music, storytelling, web-apps, image-generation, remote]
+
+  - id: mcp-desk
+    name: MCP Desk
+    kind: server
+    category: developer-tools
+    url: https://mcpdesk.ai/docs
+    description: "Hosted Streamable HTTP MCP server (https://mcp.mcpdesk.ai/oauth/mcp, OAuth) for running commands, editing files, managing processes and services, and controlling the screen on Windows, macOS and Linux machines you own. Each machine runs a closed-source MCP Desk agent that connects outbound and starts with full access; playbooks and read-only modes are available. Free for individuals (up to 5 machines through the gateway)."
+    transport: [remote]
+    official: false
+    tags: [remote-access, devops, desktop, command-line]
